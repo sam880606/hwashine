@@ -44,7 +44,8 @@
     'po13','po34','po36','po43','po64','po72',
     'pr122','pr144','pr146','pr149','pr166','pr168','pr170','pigmentred176','pr177','pr185','pr208','pr242','pr254',
     'pv19','pv23',
-    'py14','py74','py83','py110','py128','py138','py139','py150','py151','py154','py155','py180','py181','py191','py192',
+    'py14','py74','py83','py110','py128','py138','py139','py150','py151','py154','py155','py175','py180','py181','py191','py192',
+    'pbr25',
     'solvent-dyes-showcase'
   ]);
 
@@ -114,34 +115,34 @@
       prefix: '/pa-mxd6/',
       label: 'MXD6 專區',
       items: [
-        { label: 'MXD6 首頁', href: '/PA-MXD6/indexMXD6.html' },
-        { label: '關於 MXD6', href: '/PA-MXD6/about.html' },
-        { label: '產品中心', href: '/PA-MXD6/products.html' },
-        { label: '應用 / 數據', href: '/PA-MXD6/solutions.html' },
+        { label: 'MXD6 首頁', href: '/PA-MXD6/indexMXD6' },
+        { label: '關於 MXD6', href: '/PA-MXD6/about' },
+        { label: '產品中心', href: '/PA-MXD6/products' },
+        { label: '應用 / 數據', href: '/PA-MXD6/solutions' },
       ],
     },
     {
       prefix: '/fluorescent/',
       label: '螢光增白劑專區',
       items: [
-        { label: '產品總覽', href: '/fluorescent/index.html' },
-        { label: 'KCB', href: '/fluorescent/kcb.html' },
-        { label: 'OB', href: '/fluorescent/ob.html' },
-        { label: 'OB-1', href: '/fluorescent/ob-1.html' },
-        { label: 'KSN', href: '/fluorescent/ksn.html' },
-        { label: 'FP-127', href: '/fluorescent/127.html' },
+        { label: '產品總覽', href: '/fluorescent/' },
+        { label: 'KCB', href: '/fluorescent/kcb' },
+        { label: 'OB', href: '/fluorescent/ob' },
+        { label: 'OB-1', href: '/fluorescent/ob-1' },
+        { label: 'KSN', href: '/fluorescent/ksn' },
+        { label: 'FP-127', href: '/fluorescent/127' },
       ],
     },
     {
       prefix: '/en/fluorescent/',
       label: 'Optical Brighteners',
       items: [
-        { label: 'Overview', href: '/en/fluorescent/index.html' },
-        { label: 'KCB', href: '/en/fluorescent/kcb.html' },
-        { label: 'OB', href: '/en/fluorescent/ob.html' },
-        { label: 'OB-1', href: '/en/fluorescent/ob-1.html' },
-        { label: 'KSN', href: '/en/fluorescent/ksn.html' },
-        { label: 'FP-127', href: '/en/fluorescent/127.html' },
+        { label: 'Overview', href: '/en/fluorescent/' },
+        { label: 'KCB', href: '/en/fluorescent/kcb' },
+        { label: 'OB', href: '/en/fluorescent/ob' },
+        { label: 'OB-1', href: '/en/fluorescent/ob-1' },
+        { label: 'KSN', href: '/en/fluorescent/ksn' },
+        { label: 'FP-127', href: '/en/fluorescent/127' },
       ],
     },
   ];
@@ -154,9 +155,8 @@
     const links = group.items
       .map((item) => {
         const target = item.href.toLowerCase();
-        const targetNoExt = target.replace(/\.html$/, '');
-        const isIndex = target.endsWith('/index.html') && (path === group.prefix || path === target);
-        const isActive = isIndex || path === target || path === targetNoExt;
+        const isIndex = target === group.prefix && (path === group.prefix || path === group.prefix + 'index' || path === group.prefix + 'index.html');
+        const isActive = isIndex || (target !== group.prefix && (path === target || path === target + '.html'));
         return `<a href="${item.href}" class="${isActive ? 'active' : ''}">${item.label}</a>`;
       })
       .join('');
