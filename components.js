@@ -289,7 +289,7 @@
                 <h4>Product Lines</h4>
                 <ul>
                   <li><a href="/en/products?category=organic">Organic Pigments (44 Grades)</a></li>
-                  <li><a href="/en/solvent-dyes-showcase">Solvent Dyes (35 Grades)</a></li>
+                  <li><a href="/en/solvent-dyes-showcase">Solvent Dyes (36 Grades)</a></li>
                   <li><a href="/en/fluorescent/">Optical Brighteners (5 Grades)</a></li>
                   <li><a href="/en/products?category=other">MXD6 Nylon &amp; Photoinitiator TPO</a></li>
                 </ul>
