@@ -12,9 +12,9 @@
     <meta name="robots" content="index, follow">
     
     <!-- Open Graph / Social Sharing -->
-    <meta property="og:title" content="溶劑紅195 (Solvent Red 195) 深度技術報告 | 華翔興業有限公司">
-    <meta property="og:description" content="PC/PMMA 專用藍光紅。深入解析雜環結構優勢、通用別名Transparent Red BBR及應用禁忌。">
-    <meta property="og:type" content="product">
+    <meta property="og:title" content="溶劑紅195 (Solvent Red 195) 透明紅BBR 技術解析 | 華翔興業">
+    <meta property="og:description" content="CAS 164251-88-1 | PC/PMMA 專用雜環偶氮藍光紅。深入解析分子結構優勢、耐光耐熱規格、應用禁忌與食品安全邊界。">
+    <meta property="og:type" content="website">
     <meta property="og:url" content="https://hwashine.tw/solvent-red-195">
     <meta property="og:site_name" content="華翔興業有限公司 Hwashine Trading Co., Ltd.">
     <meta property="og:image" content="https://hwashine.tw/images/logo.png">
@@ -88,7 +88,7 @@
     <custom-header compact="true"></custom-header>
 <section class="hs-hero">
   <div class="hs-hero-inner">
-    <h1>Solvent Red 195PC/PMMA 專用透明紅</h1>
+    <h1>Solvent Red 195 — PC / PMMA 專用透明紅</h1>
     <p>通用名稱 Transparent Red BBR。高性能雜環偶氮染料，憑藉噻吩-吡啶結構，提供 300°C 極致耐熱性與水晶般的透明度，是汽車尾燈與高端電子外殼的首選。</p>
   </div>
 </section>
@@ -195,7 +195,7 @@
                     </p>
                     <ul class="space-y-2 text-sm text-slate-700">
                         <li class="flex items-start"><i class="fa-solid fa-fire text-brand-500 mt-1 mr-2"></i> <strong>耐熱 300°C+：</strong> 分子內氫鍵鎖定了平面構象，使其能抵抗高溫剪切。</li>
-                        <li class="flex items-start"><i class="fa-solid fa-sun text-yellow-500 mt-1 mr-2"></i> <strong>耐光 8 級：</strong> 氰基 (-CN) 的引入降低了電子雲密度，增強了抗光氧化能力。</li>
+                        <li class="flex items-start"><i class="fa-solid fa-sun text-yellow-500 mt-1 mr-2"></i> <strong>優異耐光（7–8 級）：</strong> 氰基 (-CN) 的引入降低了電子雲密度，增強了抗光氧化能力，於 PC/PMMA 中一般可達 7–8 級。</li>
                     </ul>
                 </div>
                 <div class="bg-white p-5 rounded-xl border border-slate-200">
@@ -207,6 +207,68 @@
                         <br>✅ 高濃度下的高溶解度
                     </p>
                 </div>
+            </div>
+
+            <!-- Chemical Structure SVG Card -->
+            <div class="mt-8 bg-gradient-to-b from-slate-50 to-white border border-slate-200 rounded-xl p-4 md:p-6 shadow-sm">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-4 pb-3 border-b border-slate-200">
+                    <div>
+                        <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-xs font-bold bg-brand-100 text-brand-800 border border-brand-200">
+                            <i class="fas fa-project-diagram"></i> IUPAC 標準 2D 化學結構式（SMILES 自動渲染）
+                        </span>
+                        <h3 class="text-base md:text-lg font-bold text-slate-800 mt-1.5">
+                            C.I. Solvent Red 195 (CAS 164251-88-1) 噻吩-吡啶雜環偶氮結構
+                        </h3>
+                    </div>
+                    <button id="copySmilesBtn_sr195" type="button" onclick="copy_sr195_Smiles()" class="self-start sm:self-auto inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg text-xs font-bold bg-brand-600 text-white hover:bg-brand-700 transition-colors shadow-sm">
+                        <i class="fas fa-copy"></i>
+                        <span id="copySmilesText_sr195">複製 SMILES</span>
+                    </button>
+                </div>
+                <div class="w-full bg-white rounded-lg border border-slate-100 p-4 md:p-6 flex flex-col items-center justify-center">
+                    <svg id="sr195-smiles-svg" width="560" height="280" class="w-full max-w-lg h-auto select-none" role="img" aria-label="C.I. Solvent Red 195 (CAS 164251-88-1) 噻吩-吡啶雜環偶氮結構"></svg>
+                    <img id="sr195-fallback-img" src="https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/166379/PNG?image_size=large" alt="C.I. Solvent Red 195 (CAS 164251-88-1) 噻吩-吡啶雜環偶氮結構 PubChem 化學結構式" class="hidden max-w-md w-full h-auto" />
+                    <div class="mt-3 pt-3 border-t border-slate-100 w-full flex flex-wrap justify-center gap-x-6 gap-y-1 text-xs text-slate-500 font-mono">
+                        <span>分子式：C₂₃H₂₉N₇O₄S</span>
+                        <span>分子量：499.59 g/mol</span>
+                        <span>CAS：164251-88-1</span>
+                        <span>C.I.：Solvent Red 195</span>
+                    </div>
+                </div>
+                <script src="https://cdn.jsdelivr.net/npm/smiles-drawer@2.0.1/dist/smiles-drawer.min.js"></script>
+                <script>
+                    (function () {
+                        const SMILES_STR = 'CC1=C(C(=NC(=C1N=NC2=C(C(=C(S2)C(=O)OC)C)C#N)NCCCOC)NCCCOC)C#N';
+                        window.copy_sr195_Smiles = function () {
+                            if (navigator.clipboard) {
+                                navigator.clipboard.writeText(SMILES_STR).then(() => {
+                                    const el = document.getElementById('copySmilesText_sr195');
+                                    if (el) { el.textContent = '已複製 SMILES ✓'; setTimeout(() => { el.textContent = '複製 SMILES'; }, 2000); }
+                                });
+                            }
+                        };
+                        function showFallback() {
+                            const svg = document.getElementById('sr195-smiles-svg');
+                            const img = document.getElementById('sr195-fallback-img');
+                            if (svg) svg.classList.add('hidden');
+                            if (img) img.classList.remove('hidden');
+                        }
+                        function renderStructure() {
+                            try {
+                                if (typeof SmilesDrawer === 'undefined') { showFallback(); return; }
+                                const drawer = new SmilesDrawer.SvgDrawer({ width: 560, height: 280, bondThickness: 2.0, padding: 24 });
+                                SmilesDrawer.parse(SMILES_STR, function (tree) {
+                                    drawer.draw(tree, 'sr195-smiles-svg', 'light', false);
+                                }, function () { showFallback(); });
+                            } catch (e) { showFallback(); }
+                        }
+                        if (document.readyState === 'loading') {
+                            document.addEventListener('DOMContentLoaded', renderStructure);
+                        } else {
+                            renderStructure();
+                        }
+                    })();
+                </script>
             </div>
         </section>
 
@@ -237,7 +299,7 @@
                     <div class="text-3xl font-bold text-blue-500 mb-1">40 g/l</div>
                     <p class="text-xs text-slate-500 mb-3">在二氯甲烷中 (20°C)</p>
                     <p class="text-sm text-slate-600">
-                        極佳的有機溶劑溶解性，便於母粒製備與設備清洗。乙醇中不溶 (食品安全指標)。
+                        於二氯甲烷等強極性/氯代有機溶劑中具備良好溶解度（約 40 g/L 級），便於色母備料與設備清洗；微溶或幾乎不溶於水，極性溶劑實際殘留仍視溶劑系統而異。
                     </p>
                 </div>
             </div>
@@ -261,7 +323,7 @@
                     <div class="p-6 flex flex-col md:flex-row gap-4">
                         <div class="md:w-1/4 font-bold text-purple-700"><i class="fa-solid fa-shirt mr-2"></i> 紡織纖維</div>
                         <div class="md:w-3/4 text-sm text-slate-600">
-                            <strong>PET/PA 原液著色 (Dope Dyeing)：</strong> 完全溶解於熔體，不堵塞噴絲頭，纖維色牢度極佳。
+                            <strong>PET 聚酯紡絲原液著色 (Dope Dyeing)：</strong> 在聚酯熔體中溶解分散均勻、不堵塞噴絲板。<strong>注意：</strong>不建議用於聚醯胺（PA6/PA66）高溫原液抽絲（PA 強親核胺基與還原環境易切斷偶氮鍵導致變色）。
                         </div>
                     </div>
                     <div class="p-6 flex flex-col md:flex-row gap-4">
@@ -310,13 +372,16 @@
                         </ul>
                     </div>
                     <div>
-                        <strong class="text-slate-800 block mb-1">食品接觸合規性：</strong>
-                        <p>不溶於水與乙醇，通過模擬酒類接觸測試。在符合特定遷移限值 (SML) 下，可用於食品接觸硬質包裝。</p>
+                        <strong class="text-slate-800 block mb-1">聚醯胺 (PA) 限制與食品接觸合規邊界：</strong>
+                        <p>本品含雜環偶氮鍵（-N=N-），應避免於 PA 還原性高溫熔體長時加工。針對食品接觸包裝（FCM），本頁<strong>不保證適用於乙醇或脂肪性食品模擬物</strong>；是否可用須依目標法域正面清單許可、批次純度 COA（含初級芳香胺 PAA 與重金屬）及成品遷移測試認定。</p>
                     </div>
                 </div>
             </div>
         </section>
 
+        <div class="mb-12 bg-slate-100/80 rounded-xl border border-slate-200 p-4 text-xs text-slate-600 leading-relaxed">
+            <strong class="text-slate-800">法律與技術免責聲明：</strong>本頁所載之色度、物化指標、溶解度、聚合物耐熱／耐光數據及法規／安全毒理資訊，係依據原廠參考技術資料表（TDS）、安全資料表（SDS）與公開文獻整理，僅供工程研發與前期選型評估參考，不構成具法律約束力之規格書保證或特定用途／特定法規（如食品接觸 FCM、玩具安全 EN 71-3、RoHS、REACH 等）之自動合規擔保。正式採購與量產前，請向華翔興業索取對應出貨批次之 COA 與最新版 SDS，並於買方實際工藝與成品條件下完成驗證。
+        </div>
         <!-- CTA -->
         <section class="bg-gradient-to-r from-brand-700 to-brand-900 rounded-3xl p-10 md:p-16 text-center text-white shadow-2xl relative overflow-hidden">
             <div class="relative z-10">

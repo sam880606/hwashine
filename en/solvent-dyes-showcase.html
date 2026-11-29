@@ -469,7 +469,7 @@
                   Request Sample / TDS
                 </a>
                 <a id="modalDetailLink" href="#" class="hidden hs-btn hs-btn-outline w-full py-2 text-xs">
-                  Technical Report (ZH) →
+                  Product Page (ZH) →
                 </a>
               </div>
             </div>
@@ -539,12 +539,12 @@
         ec_no: '232-318-2',
         chemical_class: '喹啉／喹酞酮系',
         chemical_class_en: 'Quinoline (Quinophthalone)',
-        physical_properties: '帶綠光黃色粉末，溶於硫酸、DMF 與吡啶，微溶於乙醇，不溶於水。',
-        physical_properties_en: 'Greenish-yellow powder; soluble in sulfuric acid, DMF and pyridine, sparingly soluble in ethanol, insoluble in water.',
-        melting_point: '230°C',
-        bulk_density: '0.21 g/ml',
+        physical_properties: '帶綠光黃色粉末，溶於硫酸、DMF 與吡啶，微溶於乙醇，極微溶於水（約 5.4 mg/L）。',
+        physical_properties_en: 'Greenish-yellow powder; soluble in sulfuric acid, DMF and pyridine, sparingly soluble in ethanol, practically insoluble in water (~5.4 mg/L).',
+        melting_point: '230–240°C',
+        bulk_density: '0.20–0.21 g/cm³',
         heat_stability: '280°C',
-        light_fastness: '6-7',
+        light_fastness: '5–6',
         migration_resistance: '4-5',
         metal_content: 'Total <200 ppm (Fe <100, As <4, Ba <4, Cr <3, Hg <0.05, Zn <10, Pb <1, Se <4, Sb <4, Cd <0.05 ppm)',
         compatible_polymers: [
@@ -552,8 +552,8 @@
           { polymer: 'ABS', status: 'recommended' },
           { polymer: 'PC', status: 'recommended' },
           { polymer: 'PMMA', status: 'recommended' },
-          { polymer: 'PET', status: 'recommended' },
-          { polymer: 'SAN', status: 'recommended' },
+          { polymer: 'PET', status: 'not recommended' },
+          { polymer: 'SAN', status: 'limited' },
           { polymer: 'Polyester Fiber', status: 'not recommended' }
         ],
         applications_zh: ['PS、ABS、PC、PMMA、SAN 等硬質透明塑膠射出著色', '油溶染料、煙霧發煙與特殊著色配方（PET 高溫抽絲易昇華，建議改用 S.Y. 114）'],
@@ -934,8 +934,9 @@
         ec_no: '244-007-9',
         chemical_class: '紫環酮系',
         chemical_class_en: 'Perinone',
-        heat_stability: '300°C',
-        light_fastness: '8',
+        melting_point: '~318°C',
+        heat_stability: '300–340°C',
+        light_fastness: '7–8',
         compatible_polymers: [
           { polymer: 'PS', status: 'recommended' },
           { polymer: 'ABS', status: 'recommended' },
@@ -1324,16 +1325,16 @@
         cas_no: '17354-14-2',
         chemical_class: '蒽醌系',
         chemical_class_en: 'Anthraquinone',
-        melting_point: '120°C',
-        heat_stability: '260–280°C',
-        light_fastness: '6-7',
+        melting_point: '108–112°C',
+        heat_stability: '270–280°C',
+        light_fastness: '5–6 (ABS 4)',
         compatible_polymers: [
           { polymer: 'PS', status: 'recommended' },
           { polymer: 'ABS', status: 'recommended' },
-          { polymer: 'PC', status: 'recommended' },
-          { polymer: 'PMMA', status: 'recommended' },
-          { polymer: 'PET', status: 'limited' },
-          { polymer: 'SAN', status: 'recommended' }
+          { polymer: 'PC', status: 'not recommended' },
+          { polymer: 'PMMA', status: 'limited' },
+          { polymer: 'PET', status: 'not recommended' },
+          { polymer: 'SAN', status: 'limited' }
         ],
         applications_zh: ['中低溫透明藍塑膠（PS、ABS、PMMA）著色（高溫 PET 抽絲／PC 建議改用 S.B. 97 或 S.B. 104）', '油品、潤滑油、液態色母與溶劑型墨水著色'],
         applications_en: ['Transparent blue for PS, ABS, PMMA (for high-temp PET spinning or PC, consider S.B. 97 / S.B. 104)', 'Fuel, lubricant, liquid masterbatch, and solvent ink coloring'],
@@ -1522,20 +1523,20 @@
         cas_no: '116-75-6',
         chemical_class: '蒽醌系',
         chemical_class_en: 'Anthraquinone',
-        melting_point: '236–242°C',
-        heat_stability: '300°C',
-        light_fastness: '7-8',
+        melting_point: '~240°C',
+        heat_stability: '300–340°C',
+        light_fastness: '6–7 (Transp up to 7–8)',
         compatible_polymers: [
           { polymer: 'PS', status: 'recommended' },
           { polymer: 'ABS', status: 'recommended' },
           { polymer: 'PC', status: 'recommended' },
-          { polymer: 'PMMA', status: 'recommended' },
-          { polymer: 'SAN', status: 'recommended' },
+          { polymer: 'PMMA', status: 'limited' },
+          { polymer: 'SAN', status: 'limited' },
           { polymer: 'PET', status: 'recommended' },
-          { polymer: 'PA6', status: 'recommended' }
+          { polymer: 'PA6', status: 'limited' }
         ],
-        applications_zh: ['PET / PA6 紡絲原液高抗昇華深藍著色', '超高溫工程塑膠射出（PC 可達 320–340°C、PA、PBT）'],
-        applications_en: ['Low-sublimation PET / PA6 fiber spin dyeing', 'Ultra-high-temp engineering plastics molding (PC up to 320–340°C, PA, PBT)'],
+        applications_zh: ['超高溫工程塑膠射出（PC 達 340°C、PETP 320°C、PS/ABS 300°C）', 'PET / PA6 原液著色配方（210°C 乾熱定型 PET 沾色 3–4 級，需依製程評估）'],
+        applications_en: ['Ultra-high-temp engineering plastics molding (PC 340°C, PETP 320°C, PS/ABS 300°C)', 'PET / PA6 spin dyeing (dry-heat 210°C PET staining 3–4; PET fiber Xenon lightfastness 4)'],
         detail_url: '/solvent-blue-104'
       },
 
@@ -1598,18 +1599,18 @@
         chemical_class: '苝系',
         chemical_class_en: 'Perylene',
         melting_point: '205–211°C',
-        heat_stability: '280–300°C',
-        light_fastness: '6-7',
+        heat_stability: '280°C',
+        light_fastness: '5–6 (Transp 6–7)',
         compatible_polymers: [
           { polymer: 'PS', status: 'recommended' },
           { polymer: 'ABS', status: 'recommended' },
           { polymer: 'SAN', status: 'recommended' },
           { polymer: 'PMMA', status: 'recommended' },
-          { polymer: 'PET', status: 'recommended' },
-          { polymer: 'PC', status: 'recommended' }
+          { polymer: 'PET', status: 'limited' },
+          { polymer: 'PC', status: 'limited' }
         ],
-        applications_zh: ['高效率聚光導光板與螢光黃綠壓克力／PC 著色（實色透明耐光可達 7–8 級）', '防偽標記、安全警示條與探傷檢測'],
-        applications_en: ['Fluorescent yellow-green PMMA/PC light guides (up to 7–8 lightfastness in full transparent shade)', 'Security marking, safety indicators, and NDT'],
+        applications_zh: ['螢光黃綠壓克力、PS、ABS 著色（實色透明耐光 6–7 級；耐熱上限約 280°C）', '防偽標記、安全警示條與探傷檢測'],
+        applications_en: ['Fluorescent yellow-green PMMA/PS/ABS (6–7 lightfastness in full transparent shade; 280°C heat ceiling)', 'Security marking, safety indicators, and NDT'],
         detail_url: '/SG5'
       },
       {
@@ -1790,7 +1791,7 @@
           ? `<span class="absolute top-2.5 left-2.5 bg-purple-600 text-white text-[10px] px-2.5 py-0.5 rounded-full z-10 font-bold tracking-wide fluorescent-glow">Fluorescent</span>`
           : '';
         const reportBadge = dye.detail_url
-          ? `<span class="absolute top-2.5 right-2.5 bg-slate-900/75 text-sky-200 text-[10px] px-2 py-0.5 rounded-full z-10 font-semibold backdrop-blur-sm border border-sky-400/30">TDS Report</span>`
+          ? `<span class="absolute top-2.5 right-2.5 bg-slate-900/75 text-sky-200 text-[10px] px-2 py-0.5 rounded-full z-10 font-semibold backdrop-blur-sm border border-sky-400/30">Product Page</span>`
           : '';
 
         const recs = getCompatibleResins(dye, true);

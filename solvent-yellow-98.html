@@ -12,9 +12,9 @@
     <meta name="robots" content="index, follow">
     
     <!-- Open Graph / Social Sharing -->
-    <meta property="og:title" content="溶劑黃98 (Solvent Yellow 98) 螢光機能染料技術報告 | 華翔興業">
+    <meta property="og:title" content="溶劑黃98 (Solvent Yellow 98) 螢光機能染料技術解析 | 華翔興業">
     <meta property="og:description" content="PMMA/PET 專用帶綠光螢光黃。深入解析硫雜蒽結構優勢、集光效應及應用指南。">
-    <meta property="og:type" content="product">
+    <meta property="og:type" content="website">
     <meta property="og:url" content="https://hwashine.tw/solvent-yellow-98">
     <meta property="og:site_name" content="華翔興業有限公司 Hwashine Trading Co., Ltd.">
     <!-- Placeholder for logo image -->
@@ -94,7 +94,7 @@
     <custom-header compact="true"></custom-header>
 <section class="hs-hero">
   <div class="hs-hero-inner">
-    <h1>Solvent Yellow 98PET/PMMA 專用螢光黃</h1>
+    <h1>Solvent Yellow 98 — PET / PMMA 專用螢光黃</h1>
     <p>通用名稱 Fluorescent Yellow 3G。高性能硫雜蒽 (Thioxanthene) 螢光染料，具備卓越的光轉換效率與 300°C 耐熱性，是安全防護纖維與集光材料的業界標準。</p>
   </div>
 </section>
@@ -148,6 +148,10 @@
                             <span class="text-slate-500">CAS Registry No.</span>
                             <span class="font-mono">12671-74-8</span>
                         </div>
+                        <div class="flex justify-between border-b border-slate-100 pb-2">
+                            <span class="text-slate-500">分子式 / 分子量</span>
+                            <span class="font-mono">C₃₆H₄₅NO₂S / 555.82 g/mol</span>
+                        </div>
                         <div>
                             <span class="text-slate-500 block mb-2 font-bold">市場通用名稱</span>
                             <ul class="grid grid-cols-1 gap-2 text-xs text-slate-600">
@@ -195,7 +199,7 @@
                 <div>
                     <h4 class="font-bold text-brand-700 mb-3">硫雜蒽結構 (Thioxanthene Structure)</h4>
                     <p class="text-sm text-slate-600 leading-relaxed mb-4">
-                        不同於常見的偶氮染料，SR98 屬於雜環 **Thioxanthene** 體系。這是一個高度剛性的三環共平面結構，電子共軛體系極其穩定。
+                        不同於常見的偶氮染料，SY98 屬於雜環 <strong>Benzothioxanthene（苯並噻噸）</strong> 體系。這是一個高度剛性的<strong>五環共平面雜環結構</strong>（苯並噻噸二羧醯亞胺，分子量 555.82），電子共軛體系極其穩定。
                     </p>
                     <ul class="space-y-2 text-sm text-slate-700">
                         <li class="flex items-start"><i class="fa-solid fa-fire text-brand-500 mt-1 mr-2"></i> <strong>極致耐熱性：</strong> 剛性分子骨架使其能承受 300°C 以上的高溫剪切，是 PET 紡絲的理想選擇。</li>
@@ -205,14 +209,76 @@
                 <div class="bg-white p-5 rounded-xl border border-slate-200">
                     <h4 class="font-bold text-blue-800 mb-3">固溶體與透明度</h4>
                     <p class="text-sm text-slate-600 leading-relaxed">
-                        溶劑黃 98 在工程塑膠 (PC, PMMA, PET) 中具有極高的溶解度。它以單分子形態分散於聚合物鏈間，形成真正的 **固溶體 (Solid Solution)**。
+                        溶劑黃 98 在工程塑膠 (PC, PMMA, PET) 中具有極高的溶解度。它以單分子形態分散於聚合物鏈間，形成真正的 <strong>固溶體 (Solid Solution)</strong>。
                         <br><br>
                         這意味著：
                         <br>✅ 無霧度，像彩色玻璃一樣清澈。
                         <br>✅ 不影響塑料原有的透明度與光澤。
-                        <br>✅ 在高濃度下依然保持高透明度。
+                        <br>✅ 在建議添加濃度範圍（0.01%–0.05%）內可維持優異透明度與螢光強度；過高濃度則需留意濃度淬滅效應。
                     </p>
                 </div>
+            </div>
+
+            <!-- Chemical Structure SVG Card -->
+            <div class="mt-8 bg-gradient-to-b from-slate-50 to-white border border-slate-200 rounded-xl p-4 md:p-6 shadow-sm">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-4 pb-3 border-b border-slate-200">
+                    <div>
+                        <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-xs font-bold bg-brand-100 text-brand-800 border border-brand-200">
+                            <i class="fas fa-project-diagram"></i> IUPAC 標準 2D 化學結構式（SMILES 自動渲染）
+                        </span>
+                        <h3 class="text-base md:text-lg font-bold text-slate-800 mt-1.5">
+                            C.I. Solvent Yellow 98 (CAS 12671-74-8) 苯並噻噸螢光雜環結構
+                        </h3>
+                    </div>
+                    <button id="copySmilesBtn_sy98" type="button" onclick="copy_sy98_Smiles()" class="self-start sm:self-auto inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg text-xs font-bold bg-brand-600 text-white hover:bg-brand-700 transition-colors shadow-sm">
+                        <i class="fas fa-copy"></i>
+                        <span id="copySmilesText_sy98">複製 SMILES</span>
+                    </button>
+                </div>
+                <div class="w-full bg-white rounded-lg border border-slate-100 p-4 md:p-6 flex flex-col items-center justify-center">
+                    <svg id="sy98-smiles-svg" width="560" height="280" class="w-full max-w-lg h-auto select-none" role="img" aria-label="C.I. Solvent Yellow 98 (CAS 12671-74-8) 苯並噻噸螢光雜環結構"></svg>
+                    <img id="sy98-fallback-img" src="https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/119733/PNG?image_size=large" alt="C.I. Solvent Yellow 98 (CAS 12671-74-8) 苯並噻噸螢光雜環結構 PubChem 化學結構式" class="hidden max-w-md w-full h-auto" />
+                    <div class="mt-3 pt-3 border-t border-slate-100 w-full flex flex-wrap justify-center gap-x-6 gap-y-1 text-xs text-slate-500 font-mono">
+                        <span>分子式：C₃₆H₄₅NO₂S</span>
+                        <span>分子量：555.82 g/mol</span>
+                        <span>CAS：12671-74-8</span>
+                        <span>C.I.：Solvent Yellow 98</span>
+                    </div>
+                </div>
+                <script src="https://cdn.jsdelivr.net/npm/smiles-drawer@2.0.1/dist/smiles-drawer.min.js"></script>
+                <script>
+                    (function () {
+                        const SMILES_STR = 'CCCCCCCCCCCCCCCCCCN1C(=O)C2=C3C(=CC=C4C3=C(C=C2)C5=CC=CC=C5S4)C1=O';
+                        window.copy_sy98_Smiles = function () {
+                            if (navigator.clipboard) {
+                                navigator.clipboard.writeText(SMILES_STR).then(() => {
+                                    const el = document.getElementById('copySmilesText_sy98');
+                                    if (el) { el.textContent = '已複製 SMILES ✓'; setTimeout(() => { el.textContent = '複製 SMILES'; }, 2000); }
+                                });
+                            }
+                        };
+                        function showFallback() {
+                            const svg = document.getElementById('sy98-smiles-svg');
+                            const img = document.getElementById('sy98-fallback-img');
+                            if (svg) svg.classList.add('hidden');
+                            if (img) img.classList.remove('hidden');
+                        }
+                        function renderStructure() {
+                            try {
+                                if (typeof SmilesDrawer === 'undefined') { showFallback(); return; }
+                                const drawer = new SmilesDrawer.SvgDrawer({ width: 560, height: 280, bondThickness: 2.0, padding: 24 });
+                                SmilesDrawer.parse(SMILES_STR, function (tree) {
+                                    drawer.draw(tree, 'sy98-smiles-svg', 'light', false);
+                                }, function () { showFallback(); });
+                            } catch (e) { showFallback(); }
+                        }
+                        if (document.readyState === 'loading') {
+                            document.addEventListener('DOMContentLoaded', renderStructure);
+                        } else {
+                            renderStructure();
+                        }
+                    })();
+                </script>
             </div>
         </section>
 
@@ -255,8 +321,8 @@
                     <div class="p-6 flex flex-col md:flex-row gap-4">
                         <div class="md:w-1/4 font-bold text-brand-700"><i class="fa-solid fa-vest-patches mr-2"></i> 安全防護纖維</div>
                         <div class="md:w-3/4 text-sm text-slate-600">
-                            <strong>高可視度警示服 (PET/PA Fiber)：</strong> 
-                            符合 EN 20471 標準的關鍵染料。利用其將紫外光轉化為可見光的特性，在昏暗環境下提供極高的可視度 (High Visibility)。
+                            <strong>高可視度警示服 (PET Fiber)：</strong> 
+                            常用於調配高可視度警示服（如 EN 20471）所需鮮豔螢光黃色系之關鍵機能染料。實際成衣是否達標仍須依染色濃度、色座標檢測及耐候老化測試整體判定（PA 高溫還原環境下亦須先試樣確認色變風險）。
                         </div>
                     </div>
                     <div class="p-6 flex flex-col md:flex-row gap-4">
@@ -312,8 +378,8 @@
                 </div>
                 <div class="space-y-4 text-sm text-slate-700">
                     <div class="bg-white p-3 rounded border border-yellow-200">
-                        <strong class="block text-slate-800 mb-1">🛡️ 重金屬含量</strong>
-                        <p>本產品嚴格控制重金屬與芳香胺含量，符合 EN71-3 (玩具安全) 與 RoHS 指令要求，適合出口產品使用。</p>
+                        <strong class="block text-slate-800 mb-1">🛡️ 法規與純度驗證說明</strong>
+                        <p>重金屬、芳香胺及受限物質含量須依實際出貨批次之檢驗報告（COA / 第三方 SGS 檢測）核實；本頁敘述不構成對 EN 71-3（玩具安全）、RoHS 或 REACH 之自動合規保證，出口成品應於實際配方下完成測試驗證。</p>
                     </div>
                     <div>
                         <strong class="text-slate-800 block mb-1">操作建議：</strong>
@@ -323,6 +389,9 @@
             </div>
         </section>
 
+        <div class="mb-12 bg-slate-100/80 rounded-xl border border-slate-200 p-4 text-xs text-slate-600 leading-relaxed">
+            <strong class="text-slate-800">法律與技術免責聲明：</strong>本頁所載之色度、物化指標、溶解度、聚合物耐熱／耐光數據及法規／安全毒理資訊，係依據原廠參考技術資料表（TDS）、安全資料表（SDS）與公開文獻整理，僅供工程研發與前期選型評估參考，不構成具法律約束力之規格書保證或特定用途／特定法規（如食品接觸 FCM、玩具安全 EN 71-3、RoHS、REACH 等）之自動合規擔保。正式採購與量產前，請向華翔興業索取對應出貨批次之 COA 與最新版 SDS，並於買方實際工藝與成品條件下完成驗證。
+        </div>
         <!-- CTA -->
         <section class="bg-gradient-to-r from-brand-600 to-brand-800 rounded-3xl p-10 md:p-16 text-center text-white shadow-2xl relative overflow-hidden">
             <div class="relative z-10">
