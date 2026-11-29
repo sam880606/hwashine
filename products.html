@@ -583,6 +583,25 @@
     @media (max-width: 640px) {
       .product-grid { grid-template-columns: 1fr; }
     }
+
+    .std-notice-bar {
+      background: #fffbeb;
+      border: 1px solid #fde68a;
+      border-radius: 10px;
+      padding: 0.75rem 1rem;
+      margin-bottom: 1.25rem;
+      font-size: 0.84rem;
+      color: #334155;
+      line-height: 1.6;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem 1rem;
+    }
+    .std-notice-bar strong { color: #92400e; }
+    .std-notice-bar a { color: #b45309 !important; font-weight: 700; text-decoration: underline; white-space: nowrap; }
+    .std-notice-bar a:hover { color: #78350f !important; }
   </style>
     <link rel="alternate" hreflang="zh-Hant" href="https://hwashine.tw/products">
     <link rel="alternate" hreflang="en" href="https://hwashine.tw/en/products">
@@ -657,6 +676,14 @@
   <div class="result-bar">
     <div class="result-count">目前顯示 <strong id="visible-count">48</strong> / 48 項產品</div>
     <button type="button" class="reset-btn" id="reset-filters">清除所有篩選</button>
+  </div>
+
+  <!-- 3.5 測試標準基準說明 -->
+  <div class="std-notice-bar">
+    <div>
+      <strong>測試標準基準：</strong>有機顏料卡片之「綜合性能／耐光」採 <strong>1–8 級藍色羊毛尺</strong>，「耐溫」採 <strong>1–5 級塑膠加工相對刻度</strong>（DIN EN 12877 5 分鐘停留基準）。塗料有氧烘烤（20–30 分鐘）與耐候灰卡（1–5 級）評估條件不同，
+    </div>
+    <a href="/test-standards-guide">查看塑膠 vs. 塗料測試標準對照指南 →</a>
   </div>
 <div id="product-grid" class="product-grid">
 

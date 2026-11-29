@@ -46,7 +46,8 @@
     'pv19','pv23',
     'py14','py74','py83','py110','py128','py138','py139','py150','py151','py154','py155','py175','py180','py181','py191','py192',
     'pbr25',
-    'solvent-dyes-showcase'
+    'solvent-dyes-showcase',
+    'test-standards-guide'
   ]);
 
   function getAlternateLangUrl(isEn) {
@@ -287,7 +288,7 @@
               <div>
                 <h4>Product Lines</h4>
                 <ul>
-                  <li><a href="/en/products?category=organic">Organic Pigments (40 Grades)</a></li>
+                  <li><a href="/en/products?category=organic">Organic Pigments (44 Grades)</a></li>
                   <li><a href="/en/solvent-dyes-showcase">Solvent Dyes (35 Grades)</a></li>
                   <li><a href="/en/fluorescent/">Optical Brighteners (5 Grades)</a></li>
                   <li><a href="/en/products?category=other">MXD6 Nylon &amp; Photoinitiator TPO</a></li>
@@ -300,6 +301,7 @@
                   <li><a href="/en/">Home</a></li>
                   <li><a href="/en/about">About Us</a></li>
                   <li><a href="/en/products">Product Catalog</a></li>
+                  <li><a href="/en/test-standards-guide">Plastics vs. Coatings Test Standards</a></li>
                   <li><a href="/en/contact">Contact &amp; Samples</a></li>
                   <li><a href="/">繁體中文版 (Traditional Chinese)</a></li>
                 </ul>
@@ -352,6 +354,7 @@
                 <li><a href="/">首頁</a></li>
                 <li><a href="/about">關於我們</a></li>
                 <li><a href="/products">產品中心</a></li>
+                <li><a href="/test-standards-guide">塑膠與塗料測試標準</a></li>
                 <li><a href="/tool.html">顏料資料分析工具</a></li>
                 <li><a href="/en/">English Version</a></li>
                 <li><a href="/contact">聯絡我們</a></li>

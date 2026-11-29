@@ -278,6 +278,7 @@
       <div class="sd-hero-links">
         <a href="/solvent-dyes" class="sd-hero-link">溶劑染料技術與選用指南 →</a>
         <a href="/solvent-black-27" class="sd-hero-link">金屬錯合溶劑黑 27（塗料／油墨專用）→</a>
+        <a href="/test-standards-guide" class="sd-hero-link">塑膠 vs. 塗料測試標準對照 →</a>
       </div>
     </div>
   </section>
@@ -343,6 +344,14 @@
       </div>
     </section>
 
+    <!-- Test Standards Baseline Banner -->
+    <div class="mb-6 rounded-xl border border-amber-200 bg-amber-50/75 px-4 py-3 text-xs sm:text-sm text-slate-700 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 shadow-sm">
+      <div>
+        <strong class="text-amber-900">測試基準說明：</strong>本頁耐熱數據預設採<strong>塑膠射出 5 分鐘標準（DIN EN 12877，PS 為主）</strong>；耐光採用<strong>藍色羊毛尺 1–8 級（透明基準）</strong>。塗料有氧烘烤（20–30 分鐘）安全上限通常低 60–100°C。
+      </div>
+      <a href="/test-standards-guide" class="shrink-0 font-bold text-amber-800 hover:text-amber-950 underline underline-offset-2 whitespace-nowrap">塗料／烤漆客戶請參閱測試標準對照指南 →</a>
+    </div>
+
     <!-- Grid Container -->
     <div id="dyesContainer" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
       <!-- Cards injected via JS -->
@@ -358,8 +367,8 @@
               <th>化學類別</th>
               <th>CAS No.</th>
               <th>C.I. No.</th>
-              <th>耐熱性</th>
-              <th>耐光性</th>
+              <th>耐熱 (塑膠 5m)</th>
+              <th>耐光 (藍標 1–8)</th>
               <th>適用樹脂</th>
               <th class="text-right">操作</th>
             </tr>
@@ -477,17 +486,18 @@
             <!-- Right Column: Specs & Compatibility -->
             <div class="md:w-[63%] space-y-5">
               <div>
-                <h3 class="text-base font-bold text-slate-900 mb-3 flex items-center gap-2">
+                <h3 class="text-base font-bold text-slate-900 mb-3 flex flex-wrap items-center gap-2">
                   <svg class="w-5 h-5 text-sky-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.384-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"></path></svg>
                   關鍵技術參數
+                  <a href="/test-standards-guide" class="ml-auto text-xs font-semibold text-amber-700 hover:underline">塗料／烤漆應用？查看標準對照 ↗</a>
                 </h3>
                 <div class="grid grid-cols-2 gap-3 bg-slate-50 p-4 rounded-xl border border-slate-200">
                   <div>
-                    <span class="text-xs text-slate-500 block">耐熱性 (Heat Stability)</span>
+                    <span class="text-xs text-slate-500 block">耐熱性 (塑膠 5 min / DIN EN 12877)</span>
                     <span id="modalHeat" class="font-bold text-slate-900 font-mono text-sm"></span>
                   </div>
                   <div>
-                    <span class="text-xs text-slate-500 block">耐光性 (Light Fastness)</span>
+                    <span class="text-xs text-slate-500 block">耐光性 (藍標 1–8 級)</span>
                     <span id="modalLight" class="font-bold text-slate-900 font-mono text-sm"></span>
                   </div>
                   <div id="modalMeltingWrapper" class="hidden">
@@ -1635,11 +1645,11 @@
 
             <div class="grid grid-cols-2 gap-2 text-xs mb-3">
               <div class="bg-slate-50 border border-slate-100 p-2 rounded-lg text-center">
-                <span class="block text-[10px] text-slate-400">耐熱性</span>
+                <span class="block text-[10px] text-slate-400">耐熱性 (塑膠 5 min)</span>
                 <span class="font-bold text-slate-800 font-mono">${dye.heat_stability}</span>
               </div>
               <div class="bg-slate-50 border border-slate-100 p-2 rounded-lg text-center">
-                <span class="block text-[10px] text-slate-400">耐光性</span>
+                <span class="block text-[10px] text-slate-400">耐光性 (藍標 1–8)</span>
                 <span class="font-bold text-slate-800 font-mono">${dye.light_fastness} 級</span>
               </div>
             </div>

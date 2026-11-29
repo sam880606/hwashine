@@ -67,6 +67,10 @@
     .tag { font-size: 0.74rem; color: #0369a1; background: rgba(2,132,199,0.1); padding: 2px 8px; border-radius: 5px; font-weight: 600; border: 1px solid rgba(2,132,199,0.25); }
     .card-cta { margin-top: 0.85rem; padding-top: 0.7rem; border-top: 1px dashed var(--hs-border-subtle); font-size: 0.8rem; font-weight: 600; color: var(--hs-brand-primary); display: flex; justify-content: space-between; align-items: center; }
     .empty-state { grid-column: 1 / -1; text-align: center; padding: 3.5rem 1rem; background: #fff; border: 1px dashed var(--hs-border-default); border-radius: 14px; color: var(--hs-text-muted); }
+    .std-notice-bar { background: #fffbeb; border: 1px solid #fde68a; border-radius: 10px; padding: 0.75rem 1rem; margin-bottom: 1.25rem; font-size: 0.84rem; color: #334155; line-height: 1.6; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.5rem 1rem; }
+    .std-notice-bar strong { color: #92400e; }
+    .std-notice-bar a { color: #b45309 !important; font-weight: 700; text-decoration: underline; white-space: nowrap; }
+    .std-notice-bar a:hover { color: #78350f !important; }
   </style>
   <meta property="og:title" content="Product Catalog | 44 Organic Pigments, Solvent Dyes &amp;amp; MXD6 — Hwa Shine">
   <meta property="og:image" content="https://hwashine.tw/images/og-brand.jpg">
@@ -123,6 +127,13 @@
   <div class="result-bar">
     <div class="result-count">Showing <strong id="visible-count">48</strong> / 48 products</div>
     <button type="button" class="reset-btn" id="reset-filters">Reset Filters</button>
+  </div>
+
+  <div class="std-notice-bar">
+    <div>
+      <strong>Test Standard Baseline:</strong> Organic pigment <em>Light</em> ratings use the <strong>1–8 Blue Wool Scale</strong>, and <em>Heat</em> bars show a <strong>1–5 relative plastics processing scale</strong> (DIN EN 12877, 5-min dwell). Coatings air-oven baking (20–30 min) and Grey Scale (1–5) weathering differ significantly.
+    </div>
+    <a href="/en/test-standards-guide">Plastics vs. Coatings Test Standards Guide →</a>
   </div>
 
   <div id="product-grid" class="product-grid"></div>

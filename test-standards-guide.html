@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" href="/favicon.ico" type="image/x-icon">
+  <title>塑膠與塗料著色劑測試標準對照指南｜耐熱・耐光與滲色 - 華翔興業</title>
+  <meta name="description" content="解析塑膠射出（DIN EN 12877 5分鐘耐熱、ISO 4892-2 藍標 1–8 級）與塗料烘烤（有氧烤爐 20–30 分鐘、灰卡耐候 1–5 級、重塗滲色）測試標準差異，協助塑膠與塗料工程師正確判讀華翔官網技術規格。">
+  <link rel="canonical" href="https://hwashine.tw/test-standards-guide">
+  <link rel="alternate" hreflang="zh-Hant" href="https://hwashine.tw/test-standards-guide">
+  <link rel="alternate" hreflang="en" href="https://hwashine.tw/en/test-standards-guide">
+  <link rel="alternate" hreflang="x-default" href="https://hwashine.tw/test-standards-guide">
+  <meta property="og:title" content="塑膠與塗料著色劑測試標準對照指南｜耐熱・耐光與滲色 - 華翔興業">
+  <meta property="og:description" content="為什麼同一支著色劑在塑膠標示 300°C、塗料卻不能這樣看？完整比較塑膠與塗料在耐熱、耐光、耐候與耐遷移滲色的評估標準與官網刻度。">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://hwashine.tw/test-standards-guide">
+  <meta property="og:image" content="https://hwashine.tw/images/og-brand.jpg">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="/assets/css/theme.css">
+  <script src="/components.js" defer></script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "TechArticle",
+        "headline": "塑膠與塗料著色劑測試標準對照指南",
+        "description": "比較塑膠射出（DIN EN 12877 五分鐘耐熱、ISO 4892-2 藍色羊毛尺 1–8 級）與塗料烘烤（有氧烤爐 20–30 分鐘、灰卡 1–5 級、重塗滲色）之測試標準差異與官網規格判讀方法。",
+        "url": "https://hwashine.tw/test-standards-guide",
+        "inLanguage": "zh-Hant-TW",
+        "datePublished": "2026-11-29",
+        "dateModified": "2026-11-29",
+        "image": "https://hwashine.tw/images/og-brand.jpg",
+        "author": {
+          "@type": "Organization",
+          "name": "華翔興業有限公司",
+          "url": "https://hwashine.tw/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "華翔興業有限公司",
+          "url": "https://hwashine.tw/"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "首頁",
+            "item": "https://hwashine.tw/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "塑膠與塗料測試標準對照指南",
+            "item": "https://hwashine.tw/test-standards-guide"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "為什麼同一支著色劑在塑膠標示耐熱 300°C，用在烤漆卻可能 180–200°C 就變色？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "塑膠耐熱（DIN EN 12877）是在密閉無氧的射出機料筒中停留僅 5 分鐘測試；而塗料烤漆是在有氧循環烘箱中連續加熱 20–30 分鐘，且同時存在溶劑與交聯樹脂的化學攻擊。兩者停留時間與氧氣接觸截然不同，塗料實務安全烘烤溫度通常比塑膠 5 分鐘數值低 60–100°C。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "華翔溶劑染料目錄與產品總表的耐熱、耐光數據是以哪種標準呈現？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "溶劑染料目錄（/solvent-dyes-showcase）預設採塑膠射出 5 分鐘標準（DIN EN 12877，PS 等透明樹脂為主），耐光採 1–8 級藍色羊毛尺（透明無 TiO2 基準）。產品總表（/products）之有機顏料卡片中，「綜合性能／耐光」採 1–8 級藍標，「耐溫」採 1–5 級塑膠加工相對刻度。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "溶劑染料在塗料中有「耐重塗滲色」問題嗎？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "是的。溶劑染料的本質是溶解於有機溶劑中，雖然在硬質塑膠（如 PS、PC、PMMA）中呈單分子固溶體不易遷移，但在雙層烤漆或濕碰濕（Wet-on-Wet）多道塗裝系統中，若面漆含有強溶劑，溶劑染料極可能溶解並滲色至上層清漆或面漆中，多層塗裝需事先進行重塗滲色測試（ISO 2812 / DIN 53230）或改選高耐溶劑有機顏料。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "藍色羊毛尺（1–8 級）與灰卡（1–5 級）有什麼差別？塗料配方該怎麼換算？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "藍色羊毛尺（1–8 級，8 級最優）是與 8 塊標準藍色羊毛布對照之耐光評級，每提升 1 級約代表耐曝光劑量加倍；灰卡（1–5 級，5 級最優）則是評定色差或滲色／沾色的變化程度。塗料實務中除了看 1–8 級耐光，也必須區分本色（Masstone）與加鈦白粉沖淡（Tint，常見 1:10 或 1/3 標準深度），並搭配灰卡確認戶外濕熱耐候色差。"
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    .ts-hero-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-top: 1.25rem;
+    }
+    .ts-hero-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding: 0.48rem 1rem;
+      border-radius: 8px;
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(148, 163, 184, 0.35);
+      color: #f8fafc !important;
+      font-size: 0.85rem;
+      font-weight: 600;
+      text-decoration: none !important;
+      transition: all 0.2s ease;
+    }
+    .ts-hero-link:hover {
+      background: rgba(56, 189, 248, 0.22);
+      border-color: #38bdf8;
+      color: #ffffff !important;
+    }
+    .ts-badge-plastics {
+      display: inline-flex;
+      align-items: center;
+      padding: 0.2rem 0.6rem;
+      border-radius: 999px;
+      font-size: 0.75rem;
+      font-weight: 700;
+      background: #e0f2fe;
+      color: #0369a1;
+      border: 1px solid #bae6fd;
+    }
+    .ts-badge-coatings {
+      display: inline-flex;
+      align-items: center;
+      padding: 0.2rem 0.6rem;
+      border-radius: 999px;
+      font-size: 0.75rem;
+      font-weight: 700;
+      background: #fef3c7;
+      color: #b45309;
+      border: 1px solid #fde68a;
+    }
+    .ts-table th {
+      white-space: nowrap;
+    }
+  </style>
+</head>
+<body class="hs-dark min-h-screen flex flex-col">
+
+  <custom-header compact="true"></custom-header>
+
+  <!-- Hero -->
+  <section class="hs-hero">
+    <div class="hs-hero-inner">
+      <div class="hs-hero-badge">TEST STANDARDS &amp; EVALUATION GUIDE</div>
+      <h1>塑膠與塗料測試標準對照指南</h1>
+      <p>解決「塑膠標示耐熱 300°C、為何烤漆 200°C 就色偏？」的選型困惑。深入對照塑膠加工與塗料塗裝在耐熱、耐光、耐候、耐遷移及滲色評估上的基準差異，協助您精準解讀華翔全站規格數據。</p>
+      <div class="ts-hero-links">
+        <a href="/solvent-dyes-showcase" class="ts-hero-link">返回溶劑染料目錄（35 款）→</a>
+        <a href="/products" class="ts-hero-link">前往產品總表（有機顏料／機能材料）→</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Content -->
+  <main class="flex-grow max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-10 w-full space-y-10">
+
+    <!-- 1. Core Alert Box -->
+    <section aria-labelledby="sec-mechanism">
+      <h2 id="sec-mechanism" class="hs-section-title">為什麼同一支著色劑，塑膠寫 300°C、塗料卻不能這樣看？</h2>
+      <p class="text-sm text-slate-600 mb-5 leading-relaxed">
+        在化工著色劑領域，<strong>耐熱溫度並非材料本身的絕對物理常數</strong>，而是與「受熱時間、氧氣存在與否、溶劑／樹脂反應活性、著色劑濃度」高度相關的條件數值。華翔官網的通用規格與 TDS 預設多採<strong>塑膠工業基準（DIN EN 12877）</strong>，若直接將塑膠 5 分鐘耐熱套用於塗料烤漆製程，往往會嚴重高估實際耐溫極限。
+      </p>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div class="hs-card p-6 border-t-4 border-t-sky-600">
+          <div class="flex items-center justify-between gap-2 mb-3">
+            <h3 class="text-lg font-bold text-slate-900">塑膠射出／押出基準</h3>
+            <span class="ts-badge-plastics">DIN EN 12877 / ISO 787-21</span>
+          </div>
+          <ul class="space-y-2.5 text-sm text-slate-600">
+            <li><strong>加熱環境：</strong>密閉射出機料筒，基本屬於<strong>低氧／無氧密閉環境</strong>，氧化降解速率較慢。</li>
+            <li><strong>停留時間：</strong>標準測試停留時間僅 <strong>5 分鐘</strong>（部分高規格會加測 10 分鐘極限）。</li>
+            <li><strong>測試基材：</strong>PS、HDPE、PC、ABS 或 PMMA，以純高分子熔體包裹著色劑。</li>
+            <li><strong>判定門檻：</strong>與基準試片對比總色差 <strong>ΔE ≤ 1.0–3.0</strong>（視樹脂與顏色深度而定）。</li>
+          </ul>
+          <div class="mt-4 pt-3 border-t border-slate-100 text-xs text-sky-800 font-semibold">
+            範例：同一支高品質著色劑在 PC 密閉射出（5 min）可達 300–340°C。
+          </div>
+        </div>
+
+        <div class="hs-card p-6 border-t-4 border-t-amber-600 bg-amber-50/25">
+          <div class="flex items-center justify-between gap-2 mb-3">
+            <h3 class="text-lg font-bold text-slate-900">塗料烘烤／烤漆基準</h3>
+            <span class="ts-badge-coatings">烘箱烤漆 / Overbake</span>
+          </div>
+          <ul class="space-y-2.5 text-sm text-slate-600">
+            <li><strong>加熱環境：</strong>開放式或熱風循環烘箱，處於<strong>充氧環境</strong>，高溫易引發有氧熱氧化。</li>
+            <li><strong>停留時間：</strong>常規烤漆時間長達 <strong>20–30 分鐘</strong>（甚至歷經雙層塗裝二次過烤 Overbake）。</li>
+            <li><strong>化學交互作用：</strong>存在極性溶劑、胺類／異氰酸酯／酸催化劑等交聯成分，高溫下溶解度上升並加速反應或昇華。</li>
+            <li><strong>實務落差：</strong>同一支有機顏料或染料在塗料系統之安全烘烤上限，通常比塑膠 5 分鐘值<strong>低 60–100°C</strong>（常落於 160–200°C 區間）。</li>
+          </ul>
+          <div class="mt-4 pt-3 border-t border-amber-200/70 text-xs text-amber-900 font-semibold">
+            提醒：線圈塗料（Coil Coating）雖可達 250–300°C PMT，但停留僅數十秒，與長時間靜態烘烤不同。
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Master Comparison Table -->
+    <section aria-labelledby="sec-comparison">
+      <h2 id="sec-comparison" class="hs-section-title">五大核心測試指標：塑膠 vs. 塗料標準總對照</h2>
+      <div class="hs-card overflow-hidden">
+        <div class="hs-table-scroll">
+          <table class="ts-table min-w-full text-sm">
+            <thead>
+              <tr>
+                <th>測試項目</th>
+                <th>塑膠工業標準 (Plastics)</th>
+                <th>塗料工業標準 (Coatings)</th>
+                <th>塗料配方與跨產業選型關鍵提醒</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="font-bold text-slate-900">耐熱性<br><span class="text-xs font-normal text-slate-500">Heat Stability</span></td>
+                <td>
+                  <strong>DIN EN 12877 / ISO 787-21</strong><br>
+                  <span class="text-xs text-slate-600">射出停留 <strong>5 min</strong>，依基材分別標示（如 PS 280°C、PC 340°C）。</span>
+                </td>
+                <td>
+                  <strong>烤漆烘箱 / Overbake 測試</strong><br>
+                  <span class="text-xs text-slate-600">有氧環境烘烤 <strong>20–30 min</strong>，評估色差 ΔE、失光與重塗耐溫。</span>
+                </td>
+                <td class="text-xs leading-relaxed">
+                  <strong>切勿直接套用塑膠溫度！</strong>同一顏料在加 TiO₂ 沖淡（低濃度）時耐熱性還會進一步下降（參見<a href="/organic-pigment-heat-stability" class="underline font-semibold">稀釋穩定性悖論</a>）。
+                </td>
+              </tr>
+              <tr>
+                <td class="font-bold text-slate-900">耐光性<br><span class="text-xs font-normal text-slate-500">Lightfastness</span></td>
+                <td>
+                  <strong>ISO 4892-2 / ISO 105-B02</strong><br>
+                  <span class="text-xs text-slate-600"><strong>1–8 級藍色羊毛尺</strong>（8 級最優）；常區分「透明原色」與「加 TiO₂ 沖淡」。</span>
+                </td>
+                <td>
+                  <strong>ISO 16474-2 / ASTM D4303</strong><br>
+                  <span class="text-xs text-slate-600">藍標 1–8 級或氙燈加速，嚴格分開 <strong>本色 (Masstone)</strong> 與 <strong>1:10 沖淡 (Tint)</strong>。</span>
+                </td>
+                <td class="text-xs leading-relaxed">
+                  TiO₂ 的光催化與反射會顯著降低淺色配方耐光；塑膠透明 7–8 級在加白沖淡後可能降至 4–6 級，建築與車用面漆必看「沖淡級數」。
+                </td>
+              </tr>
+              <tr>
+                <td class="font-bold text-slate-900">耐候性<br><span class="text-xs font-normal text-slate-500">Weathering</span></td>
+                <td>
+                  <strong>ISO 4892 / ASTM G155</strong><br>
+                  <span class="text-xs text-slate-600">多以 <strong>1–5 級灰卡</strong>評估戶外曝曬（含紫外線＋噴淋濕熱）後之變色與粉化。</span>
+                </td>
+                <td>
+                  <strong>ISO 16474-2 / QUV / Florida</strong><br>
+                  <span class="text-xs text-slate-600"><strong>1–5 級灰卡</strong>評定色差 ΔE 與保光率（60° 光澤保持率）。</span>
+                </td>
+                <td class="text-xs leading-relaxed">
+                  「耐光」≠「耐候」：耐光只測光照，耐候還包含雨水沖刷、凝露水解與冷熱衝擊。戶外耐候面漆建議選用 4–5 級高耐候等級。
+                </td>
+              </tr>
+              <tr>
+                <td class="font-bold text-slate-900">耐遷移 vs.<br>耐重塗滲色<br><span class="text-xs font-normal text-slate-500">Migration / Bleeding</span></td>
+                <td>
+                  <strong>ISO 105-A03（軟質 PVC 遷移）</strong><br>
+                  <span class="text-xs text-slate-600"><strong>1–5 級灰卡</strong>（5 級最佳）；測試著色劑是否於增塑劑中析出起霜（Blooming）或接觸沾色。</span>
+                </td>
+                <td>
+                  <strong>ISO 2812 / DIN 53230 重塗滲色</strong><br>
+                  <span class="text-xs text-slate-600"><strong>1–5 級灰卡</strong>；測試底漆或色漆於噴塗透明清漆／白面漆後，著色劑是否上浮暈染。</span>
+                </td>
+                <td class="text-xs leading-relaxed">
+                  <strong>關鍵提醒：</strong>溶劑染料（如透明木器漆或鋁箔漆常用之溶劑染料）本質可溶於酮／酯／醇溶劑，若塗料需雙層重塗，極易發生滲色，應優先選用不溶型高性能有機顏料。
+                </td>
+              </tr>
+              <tr>
+                <td class="font-bold text-slate-900">耐化學／耐酸鹼<br><span class="text-xs font-normal text-slate-500">Chemical Resistance</span></td>
+                <td>
+                  <strong>ISO 105-A03（浸泡試驗）</strong><br>
+                  <span class="text-xs text-slate-600"><strong>1–5 級</strong>評估抗酸／抗鹼變色性，亦留意尼龍（PA6/PA6.6）熔體還原性對金屬／偶氮之影響。</span>
+                </td>
+                <td>
+                  <strong>ISO 2812 / 斑點測試</strong><br>
+                  <span class="text-xs text-slate-600"><strong>1–5 級</strong>；檢驗漆膜面對鹼性水泥牆面（建築塗料）或酸雨（汽車清漆）之穩定度。</span>
+                </td>
+                <td class="text-xs leading-relaxed">
+                  含鈣／鋇色澱或鹼敏結構之顏料（如部分立索爾紅）不建議用於高鹼乳膠漆或雙液環氧系統；重塗強溶劑塗料需另測耐溶劑性（1–5 級）。
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. How to Read Hwa Shine Website Specs -->
+    <section aria-labelledby="sec-website-specs">
+      <h2 id="sec-website-specs" class="hs-section-title">華翔官網各目錄數據判讀說明</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+        <div class="hs-card p-6">
+          <div class="flex items-center justify-between mb-2">
+            <h3 class="text-base font-bold text-slate-900">1. 溶劑染料目錄 (<a href="/solvent-dyes-showcase" class="underline">/solvent-dyes-showcase</a>)</h3>
+            <span class="font-mono text-xs px-2 py-0.5 rounded bg-sky-50 text-sky-800 border border-sky-200">35 款</span>
+          </div>
+          <ul class="space-y-2 text-sm text-slate-600 leading-relaxed">
+            <li><strong>耐熱性基準：</strong>預設採 <strong>塑膠射出 5 分鐘標準（DIN EN 12877）</strong>，若僅標單一溫度（如 <code>300°C</code>）多以 <strong>PS</strong> 測試為主；如 <code>S.Y. 98</code>、<code>S.O. 60</code> 另附各別工程塑膠（PC、ABS、PET、PA6）分段耐熱表。</li>
+            <li><strong>耐光性基準：</strong>採用 <strong>1–8 級藍色羊毛尺</strong>，預設以透明著色（無 TiO₂）評估。加入 TiO₂ 遮蓋後之耐光下降幅度可點開詳情表對照。</li>
+            <li><strong>塗料客戶提醒：</strong>塑膠用高溫蒽醌／紫環酮染料若轉用於木器漆、鋁箔漆、印刷油墨或透明塗層，請先確認於目標溶劑（丁酮 MEK、乙酸乙酯、乙醇、甲苯）的溶解度，並測試烘烤時間與重塗滲色。</li>
+          </ul>
+        </div>
+
+        <div class="hs-card p-6">
+          <div class="flex items-center justify-between mb-2">
+            <h3 class="text-base font-bold text-slate-900">2. 產品總表有機顏料 (<a href="/products" class="underline">/products</a>)</h3>
+            <span class="font-mono text-xs px-2 py-0.5 rounded bg-amber-50 text-amber-800 border border-amber-200">44 款</span>
+          </div>
+          <ul class="space-y-2 text-sm text-slate-600 leading-relaxed">
+            <li><strong>「綜合性能 / 耐光」進度條（1–8 級）：</strong>對應國際 <strong>1–8 級藍色羊毛尺</strong>（7–8 級屬於高耐光／高耐候核心等級）。</li>
+            <li><strong>「耐溫」進度條（1–5 級相對塑膠刻度）：</strong>代表於聚烯烴／工程塑膠短時（5 分鐘）加工下之相對耐熱等級：
+              <span class="block mt-1 font-mono text-xs bg-slate-50 border border-slate-200 rounded p-2 text-slate-700">
+                1級 ≈ 160–180°C ｜ 2級 ≈ 200°C ｜ 3級 ≈ 220–240°C ｜ 4級 ≈ 260–280°C ｜ 5級 ≈ 280–300°C+
+              </span>
+            </li>
+            <li><strong>獨立產品頁數據：</strong>各款有機顏料內頁均提供詳細耐溫、耐溶劑、耐酸鹼（1–5 級）與本色／沖淡對照；塗料專用抗絮凝／高遮蓋型號請於個別內頁查看詳細劑型說明。</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Scale Strip -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+        <div class="bg-sky-50/70 border border-sky-200 rounded-xl p-4 text-xs text-slate-700">
+          <div class="font-bold text-sky-900 text-sm mb-1">藍色羊毛尺刻度（Blue Wool Scale, 1–8 級）</div>
+          <p class="leading-relaxed">專用於<strong>耐光性（Lightfastness）</strong>評級。<code>1 級</code>最差、<code>8 級</code>最優。每增加 1 級，造成褪色所需之光照曝光能量大約翻倍；室內製品一般建議 ≥ 6 級，戶外車用／建築建議 7–8 級。</p>
+        </div>
+        <div class="bg-amber-50/70 border border-amber-200 rounded-xl p-4 text-xs text-slate-700">
+          <div class="font-bold text-amber-900 text-sm mb-1">灰卡刻度（Grey Scale, 1–5 級）</div>
+          <p class="leading-relaxed">專用於<strong>耐遷移、耐重塗滲色、耐溶劑、耐酸鹼與耐候變色</strong>評級。<code>5 級</code>代表幾乎無變色或無沾色（最優），<code>1 級</code>代表嚴重變色或滲色。塗料雙層重塗與戶外耐候通常要求 ≥ 4–5 級。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Checklist for Coatings Formulators -->
+    <section aria-labelledby="sec-coatings-checklist">
+      <h2 id="sec-coatings-checklist" class="hs-section-title">給塗料配方工程師的 4 項選型檢核建議</h2>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+        <div class="hs-card p-5">
+          <div class="font-mono text-xs font-bold text-sky-700 mb-1">CHECK 01</div>
+          <h3 class="font-bold text-slate-900 text-sm mb-2">區分粒徑、透明型與高遮蓋型</h3>
+          <p class="text-xs text-slate-600 leading-relaxed">同一個 C.I. 編號（如 PR254、PY110、PBr25），塑膠用規格常強調易分散；汽車漆或工業面漆則可依需求選擇「小粒徑高透明型（金屬閃光底漆用）」或「大粒徑高遮蓋耐候型」。</p>
+        </div>
+        <div class="hs-card p-5">
+          <div class="font-mono text-xs font-bold text-sky-700 mb-1">CHECK 02</div>
+          <h3 class="font-bold text-slate-900 text-sm mb-2">烤漆必須實測烘烤與過烤</h3>
+          <p class="text-xs text-slate-600 leading-relaxed">切勿把塑膠 300°C（5 min）直接當作烤漆安全溫度。建議於實際樹脂＋交聯劑配方下，實測目標烘烤溫度 20–30 分鐘與二次過烤（Overbake）後的 ΔE 變化。</p>
+        </div>
+        <div class="hs-card p-5">
+          <div class="font-mono text-xs font-bold text-sky-700 mb-1">CHECK 03</div>
+          <h3 class="font-bold text-slate-900 text-sm mb-2">多層塗裝先測重塗滲色</h3>
+          <p class="text-xs text-slate-600 leading-relaxed">若為金屬烤漆或雙層塗裝（色漆＋金油清漆），需確認顏料耐溶劑性（ISO 2812 灰卡 ≥ 4–5 級）。若需要極致透明發色的木器／金屬漆，可另評估金屬錯合染料如 <a href="/solvent-black-27" class="underline font-semibold">溶劑黑 27</a>。</p>
+        </div>
+        <div class="hs-card p-5">
+          <div class="font-mono text-xs font-bold text-sky-700 mb-1">CHECK 04</div>
+          <h3 class="font-bold text-slate-900 text-sm mb-2">向我們索取塗料專用規格書</h3>
+          <p class="text-xs text-slate-600 leading-relaxed">同一顏料通常備有不同表面處理與耐絮凝／低黏度型號（例如 <a href="/products" class="underline font-semibold">PB15:4</a> 專為油墨與溶劑型塗料防絮凝設計）。歡迎聯繫工程團隊取得對應系統之 TDS 與樣品。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. FAQ -->
+    <section aria-labelledby="sec-faq">
+      <h2 id="sec-faq" class="hs-section-title">常見問題 FAQ</h2>
+      <div class="space-y-3">
+        <details class="hs-card p-5" open>
+          <summary class="font-bold text-slate-900 text-sm cursor-pointer">Q1：為什麼同一支著色劑在塑膠標示耐熱 300°C，用在烤漆卻可能 180–200°C 就變色？</summary>
+          <p class="mt-2.5 text-sm text-slate-600 leading-relaxed">塑膠耐熱（DIN EN 12877）是在密閉無氧的射出機料筒中停留僅 5 分鐘測試；而塗料烤漆是在有氧循環烘箱中連續加熱 20–30 分鐘，且同時存在溶劑與交聯樹脂的化學攻擊。兩者停留時間與氧氣接觸截然不同，塗料實務安全烘烤溫度通常比塑膠 5 分鐘數值低 60–100°C。</p>
+        </details>
+        <details class="hs-card p-5">
+          <summary class="font-bold text-slate-900 text-sm cursor-pointer">Q2：華翔溶劑染料目錄與產品總表的耐熱、耐光數據是以哪種標準呈現？</summary>
+          <p class="mt-2.5 text-sm text-slate-600 leading-relaxed">溶劑染料目錄（<a href="/solvent-dyes-showcase" class="underline">/solvent-dyes-showcase</a>）預設採塑膠射出 5 分鐘標準（DIN EN 12877，PS 等透明樹脂為主），耐光採 1–8 級藍色羊毛尺（透明無 TiO₂ 基準）。產品總表（<a href="/products" class="underline">/products</a>）之有機顏料卡片中，「綜合性能／耐光」採 1–8 級藍標，「耐溫」採 1–5 級塑膠加工相對刻度。</p>
+        </details>
+        <details class="hs-card p-5">
+          <summary class="font-bold text-slate-900 text-sm cursor-pointer">Q3：溶劑染料在塗料中有「耐重塗滲色」問題嗎？</summary>
+          <p class="mt-2.5 text-sm text-slate-600 leading-relaxed">是的。溶劑染料的本質是溶解於有機溶劑中，雖然在硬質塑膠（PS、PC、PMMA）中呈單分子固溶體不易遷移，但在雙層烤漆或濕碰濕多道塗裝系統中，若面漆含有強溶劑，溶劑染料極可能溶解並滲色至上層清漆或面漆中，多層塗裝需事先進行重塗滲色測試（ISO 2812 / DIN 53230）或改選高耐溶劑有機顏料。</p>
+        </details>
+        <details class="hs-card p-5">
+          <summary class="font-bold text-slate-900 text-sm cursor-pointer">Q4：想取得塗料／油墨系統適用的專屬數據表（TDS）與樣品該如何聯繫？</summary>
+          <p class="mt-2.5 text-sm text-slate-600 leading-relaxed">歡迎透過 <a href="/contact?type=tds" class="underline font-semibold">技術諮詢與索樣頁面</a> 告知您的目標樹脂系統（例如丙烯酸氨基烤漆、PU 漆、UV 塗料、水性乳膠漆或溶劑型油墨）、烘烤溫度／時間與耐候需求，我們的應用團隊將為您篩選塗料級或塑膠級最佳型號並提供對應 TDS 與試樣。</p>
+        </details>
+      </div>
+    </section>
+
+    <!-- 6. CTA & Legal Disclaimer -->
+    <section class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+      <div class="hs-card p-6 bg-gradient-to-br from-sky-50 to-white border-sky-200 flex flex-col justify-between">
+        <div>
+          <h2 class="text-lg font-bold text-slate-900 mb-2">需要塗料級（Coatings Grade）或油墨專用 TDS？</h2>
+          <p class="text-sm text-slate-600 leading-relaxed mb-4">請提供您的目標樹脂系統、溶劑體系、烘烤條件與耐候要求，由華翔專業團隊為您配對最合適的有機顏料或溶劑染料型號與實驗室樣品。</p>
+        </div>
+        <div class="flex flex-wrap gap-3">
+          <a href="/contact?type=tds" class="hs-btn hs-btn-primary text-sm">索取塗料／塑膠專屬 TDS →</a>
+          <a href="/performance" class="hs-btn hs-btn-outline text-sm">延伸閱讀：有機顏料性能與意義</a>
+        </div>
+      </div>
+
+      <div class="hs-card p-6 bg-slate-50/70">
+        <h2 class="text-sm font-bold text-slate-900 mb-2">法律與技術免責聲明</h2>
+        <p class="text-xs text-slate-600 leading-relaxed">
+          本指南所列各項測試標準、刻度換算與溫度落差說明（包括 DIN EN 12877、ISO 4892-2、ISO 105-A02/A03/B02 與 ISO 2812）僅作為技術教育與選型溝通之一般性參考。實際著色劑於特定樹脂、溶劑、助劑配方與烘烤／加工條件下之熱穩定性、耐光耐候與重塗表現會有顯著差異；正式量產與法規合規評估前，買方應以實際批號 COA／TDS 及自有配方試產驗證結果為最終依據。
+        </p>
+      </div>
+    </section>
+
+  </main>
+
+  <custom-footer></custom-footer>
+
+</body>
+</html>
