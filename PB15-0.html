@@ -25,44 +25,58 @@
 
     <!-- Structured Data (JSON-LD) - SEO的核心武器 -->
     <script type="application/ld+json">
-    [
-        {
-            "@context": "https://schema.org/",
-            "@type": "Product",
-            "name": "顏料藍15:0 (PB15:0) 銅酞菁藍",
-            "image": [
-                "https://hwashine.tw/images/pb15-0-sample.jpg"
-            ],
-            "description": "高品質銅酞菁藍色顏料(Pigment Blue 15:0)，具有優異的耐光性(8級)、耐熱性和耐化學性，適用於油墨與塗料工業。",
-            "brand": {
-                "@type": "Brand",
-                "name": "華翔興業"
-            },
-            "sku": "PB15:0",
-            "mpn": "74160",
-            "productID": "CAS:147-14-8",
-            "category": "Industrial Pigments"
-        },
-        {
-            "@context": "https://schema.org",
-            "@type": "FAQPage",
-            "mainEntity": [{
-                "@type": "Question",
-                "name": "顏料藍15:0 (PB15:0) 和 15:3 有什麼區別？",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "主要區別在於晶型和色相。PB15:0 是α晶型，色相偏紅光藍，不穩定，耐溶劑性較差；PB15:3 是β晶型，色相偏綠光藍(Cyan)，穩定性極佳，耐熱與耐溶劑性都優於15:0。"
-                }
-            }, {
-                "@type": "Question",
-                "name": "PB15:0 適合用於塑膠注塑嗎？",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "PB15:0 僅建議用於低溫加工的軟質PVC或LDPE。由於其為不穩定的α晶型，在高溫注塑（超過200°C）過程中容易發生晶型轉變，導致顏色變化，建議改用 PB15:1 或 PB15:3。"
-                }
-            }]
-        }
-    ]
+[
+    {
+        "@context":  "https://schema.org",
+        "@type":  "ChemicalSubstance",
+        "name":  "顏料藍15:0 (PB15:0) 銅酞菁藍",
+        "image":  [
+                      "https://hwashine.tw/images/pb15-0-sample.jpg"
+                  ],
+        "description":  "高品質銅酞菁藍色顏料(Pigment Blue 15:0)，具有優異的耐光性(8級)、耐熱性和耐化學性，適用於油墨與塗料工業。",
+        "url":  "https://hwashine.tw/PB15-0",
+        "identifier":  [
+                           {
+                               "@type":  "PropertyValue",
+                               "name":  "SKU",
+                               "value":  "PB15:0"
+                           },
+                           {
+                               "@type":  "PropertyValue",
+                               "name":  "MPN / C.I.",
+                               "value":  "74160"
+                           },
+                           {
+                               "@type":  "PropertyValue",
+                               "name":  "Product ID",
+                               "value":  "CAS:147-14-8"
+                           }
+                       ],
+        "potentialUse":  "Industrial Pigments"
+    },
+    {
+        "@context":  "https://schema.org",
+        "@type":  "FAQPage",
+        "mainEntity":  [
+                           {
+                               "@type":  "Question",
+                               "name":  "顏料藍15:0 (PB15:0) 和 15:3 有什麼區別？",
+                               "acceptedAnswer":  {
+                                                      "@type":  "Answer",
+                                                      "text":  "主要區別在於晶型和色相。PB15:0 是α晶型，色相偏紅光藍，不穩定，耐溶劑性較差；PB15:3 是β晶型，色相偏綠光藍(Cyan)，穩定性極佳，耐熱與耐溶劑性都優於15:0。"
+                                                  }
+                           },
+                           {
+                               "@type":  "Question",
+                               "name":  "PB15:0 適合用於塑膠注塑嗎？",
+                               "acceptedAnswer":  {
+                                                      "@type":  "Answer",
+                                                      "text":  "PB15:0 僅建議用於低溫加工的軟質PVC或LDPE。由於其為不穩定的α晶型，在高溫注塑（超過200°C）過程中容易發生晶型轉變，導致顏色變化，建議改用 PB15:1 或 PB15:3。"
+                                                  }
+                           }
+                       ]
+    }
+]
     </script>
 
     <!-- Tailwind CSS -->

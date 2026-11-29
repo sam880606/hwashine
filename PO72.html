@@ -23,49 +23,58 @@
 
     <!-- Structured Data (JSON-LD) -->
     <script type="application/ld+json">
-    [
-        {
-            "@context": "https://schema.org/",
-            "@type": "Product",
-            "name": "顏料橙72 (PO72) 苯并咪唑酮橙",
-            "image": [
-                "https://hwashine.tw/images/po72-sample.jpg"
-            ],
-            "description": "顏料橙72 (Pigment Orange 72) 是一種具有獨特鮮豔黃相的高性能有機顏料。結合了優異的熱穩定性(300℃)與耐光耐候性，是戶外高性能橙色顏料的最佳選擇。",
-            "brand": {
-                "@type": "Brand",
-                "name": "華翔興業"
-            },
-            "sku": "PO72",
-            "mpn": "211095",
-            "productID": "CAS:78245-94-0",
-            "category": "High Performance Pigments",
-            "additionalProperty": [
-                { "@type": "PropertyValue", "name": "Heat Resistance", "value": "300℃" },
-                { "@type": "PropertyValue", "name": "Light Fastness", "value": "8" },
-                { "@type": "PropertyValue", "name": "Chemical Class", "value": "Benzimidazolone" }
-            ]
-        },
-        {
-            "@context": "https://schema.org",
-            "@type": "FAQPage",
-            "mainEntity": [{
-                "@type": "Question",
-                "name": "PO72 與 PO64 有什麼區別？",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "兩者耐熱性相當（約300℃）。主要區別在於：PO72 色相偏黃（黃相橙），且戶外耐候性通常優於 PO64；PO64 色相偏紅（紅相橙），在抗翹曲與抗遷移方面表現極佳。"
-                }
-            }, {
-                "@type": "Question",
-                "name": "PO72 可以用於尼龍嗎？",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "不可以。儘管耐熱性足夠，但 PO72 在尼龍熔融環境下會發生化學反應導致變色。尼龍應用請唯一指定 PO68。"
-                }
-            }]
-        }
-    ]
+[
+    {
+        "@context":  "https://schema.org",
+        "@type":  "ChemicalSubstance",
+        "name":  "顏料橙72 (PO72) 苯并咪唑酮橙",
+        "image":  [
+                      "https://hwashine.tw/images/po72-sample.jpg"
+                  ],
+        "description":  "顏料橙72 (Pigment Orange 72) 是一種具有獨特鮮豔黃相的高性能有機顏料。結合了優異的熱穩定性(300℃)與耐光耐候性，是戶外高性能橙色顏料的最佳選擇。",
+        "url":  "https://hwashine.tw/PO72",
+        "identifier":  [
+                           {
+                               "@type":  "PropertyValue",
+                               "name":  "SKU",
+                               "value":  "PO72"
+                           },
+                           {
+                               "@type":  "PropertyValue",
+                               "name":  "MPN / C.I.",
+                               "value":  "211095"
+                           },
+                           {
+                               "@type":  "PropertyValue",
+                               "name":  "Product ID",
+                               "value":  "CAS:78245-94-0"
+                           }
+                       ],
+        "potentialUse":  "High Performance Pigments"
+    },
+    {
+        "@context":  "https://schema.org",
+        "@type":  "FAQPage",
+        "mainEntity":  [
+                           {
+                               "@type":  "Question",
+                               "name":  "PO72 與 PO64 有什麼區別？",
+                               "acceptedAnswer":  {
+                                                      "@type":  "Answer",
+                                                      "text":  "兩者耐熱性相當（約300℃）。主要區別在於：PO72 色相偏黃（黃相橙），且戶外耐候性通常優於 PO64；PO64 色相偏紅（紅相橙），在抗翹曲與抗遷移方面表現極佳。"
+                                                  }
+                           },
+                           {
+                               "@type":  "Question",
+                               "name":  "PO72 可以用於尼龍嗎？",
+                               "acceptedAnswer":  {
+                                                      "@type":  "Answer",
+                                                      "text":  "不可以。儘管耐熱性足夠，但 PO72 在尼龍熔融環境下會發生化學反應導致變色。尼龍應用請唯一指定 PO68。"
+                                                  }
+                           }
+                       ]
+    }
+]
     </script>
 
     <!-- Tailwind CSS -->

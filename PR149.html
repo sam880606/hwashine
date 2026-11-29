@@ -26,76 +26,104 @@
 
     <!-- Structured Data (JSON-LD) -->
     <script type="application/ld+json">
-    [
-      {
-        "@context": "https://schema.org/",
-        "@type": "Product",
-        "name": "顏料紅149 (PR149) 高耐熱無鹵苝紅 (C.I. 71137)",
-        "alternateName": ["C.I. Pigment Red 149", "Perylene Red BL", "C.I. 71137"],
-        "image": ["https://hwashine.tw/images/pr149-sample.jpg"],
-        "description": "顏料紅149 (CAS 4948-15-6, C.I. 71137, 分子式 C40H26N2O4) 為高性能苝系正紅有機顏料，具備300°C高耐熱、8級耐光、5級PVC抗遷移與無鹵素/PFAS-Free優勢，特別適合PP/PET原液紡絲、工程塑膠與汽車塗料。",
-        "brand": { "@type": "Brand", "name": "華翔興業" },
-        "sku": "PR149",
-        "mpn": "PR149-71137",
-        "productID": "CAS:4948-15-6",
-        "category": "Organic Pigments",
-        "additionalProperty": [
-          { "@type": "PropertyValue", "name": "C.I. Constitution Number", "value": "71137" },
-          { "@type": "PropertyValue", "name": "CAS Registry Number", "value": "4948-15-6" },
-          { "@type": "PropertyValue", "name": "Chemical Class", "value": "Perylene (苝系)" },
-          { "@type": "PropertyValue", "name": "Molecular Formula", "value": "C40H26N2O4" },
-          { "@type": "PropertyValue", "name": "Heat Resistance", "value": "300°C" },
-          { "@type": "PropertyValue", "name": "Light Fastness", "value": "8 (Full) / 7-8 (Tint)" }
-        ]
-      },
-      {
-        "@context": "https://schema.org",
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "首頁", "item": "https://hwashine.tw/" },
-          { "@type": "ListItem", "position": 2, "name": "有機顏料", "item": "https://hwashine.tw/products?category=organic" },
-          { "@type": "ListItem", "position": 3, "name": "顏料紅149 (PR149)", "item": "https://hwashine.tw/PR149" }
-        ]
-      },
-      {
-        "@context": "https://schema.org",
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "Q1. 為什麼 PR149 特別適合 PP、PET 細旦纖維原液紡絲？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "PR149 具有極高的著色力、優異分散性與高達 300°C 的熔體熱穩定性，在極低添加量下即可呈現飽和正紅色，不會造成紡絲組件濾網壓力急升（FPV 低），也不易在纖維表面遷移噴霜。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Q2. PR149 與 PR254（DPP 紅）在高溫塑膠與無鹵素應用上怎麼選？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "兩者耐熱皆達 300°C、耐光皆為 8 級。主要差異在於：PR149 分子結構 (C40H26N2O4) 完全不含氯、溴、氟，符合電子電器 IEC 無鹵素標準且著色力極高、透明度佳；PR254 分子含氯（非無鹵），但遮蓋力與實色飽和度更強且成本更具優勢。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Q3. PR149 在聚烯烴（HDPE）大型注塑件中是否容易翹曲？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "苝系平面多環結構在大型薄壁 HDPE 注塑件中可能具輕度至中度結晶成核翹曲傾向；若為超大尺寸周轉箱且對尺寸翹曲極度敏感，建議先做試模評估或併用低翹曲配方。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Q4. PR149 是否符合無鹵素、RoHS、REACH 與 PFAS-Free 規範？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "PR149 理論分子式為 C40H26N2O4，完全不含氯、溴、氟與重金屬，無偶氮鍵裂解風險，天然符合 PFAS-Free 與 RoHS 方向；電子級無鹵規範仍建議依批次 COA 與總鹵素檢測報告確認。"
-            }
-          }
-        ]
-      }
-    ]
+[
+    {
+        "@context":  "https://schema.org",
+        "@type":  "ChemicalSubstance",
+        "name":  "顏料紅149 (PR149) 高耐熱無鹵苝紅 (C.I. 71137)",
+        "alternateName":  [
+                              "C.I. Pigment Red 149",
+                              "Perylene Red BL",
+                              "C.I. 71137"
+                          ],
+        "image":  [
+                      "https://hwashine.tw/images/pr149-sample.jpg"
+                  ],
+        "description":  "顏料紅149 (CAS 4948-15-6, C.I. 71137, 分子式 C40H26N2O4) 為高性能苝系正紅有機顏料，具備300°C高耐熱、8級耐光、5級PVC抗遷移與無鹵素/PFAS-Free優勢，特別適合PP/PET原液紡絲、工程塑膠與汽車塗料。",
+        "url":  "https://hwashine.tw/PR149",
+        "identifier":  [
+                           {
+                               "@type":  "PropertyValue",
+                               "name":  "SKU",
+                               "value":  "PR149"
+                           },
+                           {
+                               "@type":  "PropertyValue",
+                               "name":  "MPN / C.I.",
+                               "value":  "PR149-71137"
+                           },
+                           {
+                               "@type":  "PropertyValue",
+                               "name":  "Product ID",
+                               "value":  "CAS:4948-15-6"
+                           }
+                       ],
+        "chemicalComposition":  "C40H26N2O4",
+        "potentialUse":  "Organic Pigments"
+    },
+    {
+        "@context":  "https://schema.org",
+        "@type":  "BreadcrumbList",
+        "itemListElement":  [
+                                {
+                                    "@type":  "ListItem",
+                                    "position":  1,
+                                    "name":  "首頁",
+                                    "item":  "https://hwashine.tw/"
+                                },
+                                {
+                                    "@type":  "ListItem",
+                                    "position":  2,
+                                    "name":  "有機顏料",
+                                    "item":  "https://hwashine.tw/products?category=organic"
+                                },
+                                {
+                                    "@type":  "ListItem",
+                                    "position":  3,
+                                    "name":  "顏料紅149 (PR149)",
+                                    "item":  "https://hwashine.tw/PR149"
+                                }
+                            ]
+    },
+    {
+        "@context":  "https://schema.org",
+        "@type":  "FAQPage",
+        "mainEntity":  [
+                           {
+                               "@type":  "Question",
+                               "name":  "Q1. 為什麼 PR149 特別適合 PP、PET 細旦纖維原液紡絲？",
+                               "acceptedAnswer":  {
+                                                      "@type":  "Answer",
+                                                      "text":  "PR149 具有極高的著色力、優異分散性與高達 300°C 的熔體熱穩定性，在極低添加量下即可呈現飽和正紅色，不會造成紡絲組件濾網壓力急升（FPV 低），也不易在纖維表面遷移噴霜。"
+                                                  }
+                           },
+                           {
+                               "@type":  "Question",
+                               "name":  "Q2. PR149 與 PR254（DPP 紅）在高溫塑膠與無鹵素應用上怎麼選？",
+                               "acceptedAnswer":  {
+                                                      "@type":  "Answer",
+                                                      "text":  "兩者耐熱皆達 300°C、耐光皆為 8 級。主要差異在於：PR149 分子結構 (C40H26N2O4) 完全不含氯、溴、氟，符合電子電器 IEC 無鹵素標準且著色力極高、透明度佳；PR254 分子含氯（非無鹵），但遮蓋力與實色飽和度更強且成本更具優勢。"
+                                                  }
+                           },
+                           {
+                               "@type":  "Question",
+                               "name":  "Q3. PR149 在聚烯烴（HDPE）大型注塑件中是否容易翹曲？",
+                               "acceptedAnswer":  {
+                                                      "@type":  "Answer",
+                                                      "text":  "苝系平面多環結構在大型薄壁 HDPE 注塑件中可能具輕度至中度結晶成核翹曲傾向；若為超大尺寸周轉箱且對尺寸翹曲極度敏感，建議先做試模評估或併用低翹曲配方。"
+                                                  }
+                           },
+                           {
+                               "@type":  "Question",
+                               "name":  "Q4. PR149 是否符合無鹵素、RoHS、REACH 與 PFAS-Free 規範？",
+                               "acceptedAnswer":  {
+                                                      "@type":  "Answer",
+                                                      "text":  "PR149 理論分子式為 C40H26N2O4，完全不含氯、溴、氟與重金屬，無偶氮鍵裂解風險，天然符合 PFAS-Free 與 RoHS 方向；電子級無鹵規範仍建議依批次 COA 與總鹵素檢測報告確認。"
+                                                  }
+                           }
+                       ]
+    }
+]
     </script>
 
     <script src="https://cdn.tailwindcss.com"></script>

@@ -23,49 +23,58 @@
 
     <!-- Structured Data (JSON-LD) -->
     <script type="application/ld+json">
-    [
-        {
-            "@context": "https://schema.org/",
-            "@type": "Product",
-            "name": "顏料橙13 (PO13) 聯苯胺橙",
-            "image": [
-                "https://hwashine.tw/images/po13-sample.jpg"
-            ],
-            "description": "顏料橙13 (Pigment Orange 13) 是一種經濟型的聯苯胺類二偶氮顏料。色彩鮮豔，適用於硬質PVC與印刷油墨。特別注意：其耐遷移性較差，不適用於軟質PVC。",
-            "brand": {
-                "@type": "Brand",
-                "name": "華翔興業"
-            },
-            "sku": "PO13",
-            "mpn": "21110",
-            "productID": "CAS:3520-72-7",
-            "category": "Industrial Pigments",
-            "additionalProperty": [
-                { "@type": "PropertyValue", "name": "Heat Resistance", "value": "150℃" },
-                { "@type": "PropertyValue", "name": "Migration Resistance", "value": "Poor (3)" },
-                { "@type": "PropertyValue", "name": "Chemical Class", "value": "Disazo (Diarylide)" }
-            ]
-        },
-        {
-            "@context": "https://schema.org",
-            "@type": "FAQPage",
-            "mainEntity": [{
-                "@type": "Question",
-                "name": "顏料橙13適合用於軟質PVC嗎？",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "絕對不適合。PO13 的耐遷移性較差，在含有增塑劑的軟質 PVC 中容易發生嚴重遷移（色料移動到表面或染到接觸物體），造成污染。軟質 PVC 建議改用 PO64 或 PO72。"
-                }
-            }, {
-                "@type": "Question",
-                "name": "PO13 與 PO64 的主要區別是什麼？",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "PO13 是經濟型聯苯胺顏料，耐熱與耐遷移性差；PO64 是高性能苯并咪唑酮顏料，耐熱達300℃且耐遷移性極佳，適合高端工程塑料與戶外應用。"
-                }
-            }]
-        }
-    ]
+[
+    {
+        "@context":  "https://schema.org",
+        "@type":  "ChemicalSubstance",
+        "name":  "顏料橙13 (PO13) 聯苯胺橙",
+        "image":  [
+                      "https://hwashine.tw/images/po13-sample.jpg"
+                  ],
+        "description":  "顏料橙13 (Pigment Orange 13) 是一種經濟型的聯苯胺類二偶氮顏料。色彩鮮豔，適用於硬質PVC與印刷油墨。特別注意：其耐遷移性較差，不適用於軟質PVC。",
+        "url":  "https://hwashine.tw/PO13",
+        "identifier":  [
+                           {
+                               "@type":  "PropertyValue",
+                               "name":  "SKU",
+                               "value":  "PO13"
+                           },
+                           {
+                               "@type":  "PropertyValue",
+                               "name":  "MPN / C.I.",
+                               "value":  "21110"
+                           },
+                           {
+                               "@type":  "PropertyValue",
+                               "name":  "Product ID",
+                               "value":  "CAS:3520-72-7"
+                           }
+                       ],
+        "potentialUse":  "Industrial Pigments"
+    },
+    {
+        "@context":  "https://schema.org",
+        "@type":  "FAQPage",
+        "mainEntity":  [
+                           {
+                               "@type":  "Question",
+                               "name":  "顏料橙13適合用於軟質PVC嗎？",
+                               "acceptedAnswer":  {
+                                                      "@type":  "Answer",
+                                                      "text":  "絕對不適合。PO13 的耐遷移性較差，在含有增塑劑的軟質 PVC 中容易發生嚴重遷移（色料移動到表面或染到接觸物體），造成污染。軟質 PVC 建議改用 PO64 或 PO72。"
+                                                  }
+                           },
+                           {
+                               "@type":  "Question",
+                               "name":  "PO13 與 PO64 的主要區別是什麼？",
+                               "acceptedAnswer":  {
+                                                      "@type":  "Answer",
+                                                      "text":  "PO13 是經濟型聯苯胺顏料，耐熱與耐遷移性差；PO64 是高性能苯并咪唑酮顏料，耐熱達300℃且耐遷移性極佳，適合高端工程塑料與戶外應用。"
+                                                  }
+                           }
+                       ]
+    }
+]
     </script>
 
     <!-- Tailwind CSS -->

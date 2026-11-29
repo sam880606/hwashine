@@ -23,49 +23,58 @@
 
     <!-- Structured Data (JSON-LD) -->
     <script type="application/ld+json">
-    [
-        {
-            "@context": "https://schema.org/",
-            "@type": "Product",
-            "name": "顏料黃192 (PY192) 尼龍專用黃",
-            "image": [
-                "https://hwashine.tw/images/py192-sample.jpg"
-            ],
-            "description": "顏料黃192 (Pigment Yellow 192) 是一種雜環結構的高性能有機顏料，呈現鮮豔的紅光黃色。專為尼龍(PA)及工程塑膠設計，耐熱達300℃且不與聚合物發生還原反應。",
-            "brand": {
-                "@type": "Brand",
-                "name": "華翔興業"
-            },
-            "sku": "PY192",
-            "mpn": "507300",
-            "productID": "CAS:56279-27-7",
-            "category": "High Performance Pigments",
-            "additionalProperty": [
-                { "@type": "PropertyValue", "name": "Heat Resistance", "value": "300℃" },
-                { "@type": "PropertyValue", "name": "Light Fastness", "value": "7-8" },
-                { "@type": "PropertyValue", "name": "Chemical Class", "value": "Heterocyclic" }
-            ]
-        },
-        {
-            "@context": "https://schema.org",
-            "@type": "FAQPage",
-            "mainEntity": [{
-                "@type": "Question",
-                "name": "為什麼尼龍(PA)要用 PY192？",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "尼龍在熔融狀態下具有強還原性，會破壞大多數有機顏料（如 PY150, PY180）的結構導致變色。PY192 獨特的雜環結構能抵抗這種還原作用，保持色澤鮮豔穩定。"
-                }
-            }, {
-                "@type": "Question",
-                "name": "PY192 是無鹵顏料嗎？",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "是的。PY192 分子結構中不含鹵素（氯、溴等），符合電子電器行業對「無鹵 (Low Halogen)」的嚴格規範，適合用於連接器、電子零件等應用。"
-                }
-            }]
-        }
-    ]
+[
+    {
+        "@context":  "https://schema.org",
+        "@type":  "ChemicalSubstance",
+        "name":  "顏料黃192 (PY192) 尼龍專用黃",
+        "image":  [
+                      "https://hwashine.tw/images/py192-sample.jpg"
+                  ],
+        "description":  "顏料黃192 (Pigment Yellow 192) 是一種雜環結構的高性能有機顏料，呈現鮮豔的紅光黃色。專為尼龍(PA)及工程塑膠設計，耐熱達300℃且不與聚合物發生還原反應。",
+        "url":  "https://hwashine.tw/PY192",
+        "identifier":  [
+                           {
+                               "@type":  "PropertyValue",
+                               "name":  "SKU",
+                               "value":  "PY192"
+                           },
+                           {
+                               "@type":  "PropertyValue",
+                               "name":  "MPN / C.I.",
+                               "value":  "507300"
+                           },
+                           {
+                               "@type":  "PropertyValue",
+                               "name":  "Product ID",
+                               "value":  "CAS:56279-27-7"
+                           }
+                       ],
+        "potentialUse":  "High Performance Pigments"
+    },
+    {
+        "@context":  "https://schema.org",
+        "@type":  "FAQPage",
+        "mainEntity":  [
+                           {
+                               "@type":  "Question",
+                               "name":  "為什麼尼龍(PA)要用 PY192？",
+                               "acceptedAnswer":  {
+                                                      "@type":  "Answer",
+                                                      "text":  "尼龍在熔融狀態下具有強還原性，會破壞大多數有機顏料（如 PY150, PY180）的結構導致變色。PY192 獨特的雜環結構能抵抗這種還原作用，保持色澤鮮豔穩定。"
+                                                  }
+                           },
+                           {
+                               "@type":  "Question",
+                               "name":  "PY192 是無鹵顏料嗎？",
+                               "acceptedAnswer":  {
+                                                      "@type":  "Answer",
+                                                      "text":  "是的。PY192 分子結構中不含鹵素（氯、溴等），符合電子電器行業對「無鹵 (Low Halogen)」的嚴格規範，適合用於連接器、電子零件等應用。"
+                                                  }
+                           }
+                       ]
+    }
+]
     </script>
 
     <!-- Tailwind CSS -->

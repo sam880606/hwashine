@@ -23,99 +23,93 @@
 
     <!-- Structured Data (JSON-LD): 移除誤導性的 price:0 Offer 與自編 mpn，並確保 FAQ 與頁面可見文字完全一致 -->
     <script type="application/ld+json">
-    [
-        {
-            "@context": "https://schema.org/",
-            "@type": "Product",
-            "name": "顏料橙36 (PO36) 苯並咪唑酮橙 (C.I. 11780)",
-            "alternateName": [
-                "C.I. Pigment Orange 36",
-                "Benzimidazolone Orange HL",
-                "苯並咪唑酮橙 HL",
-                "永固橙 HL",
-                "C.I. 11780"
-            ],
-            "image": [
-                "https://hwashine.tw/images/po36-sample.jpg"
-            ],
-            "description": "顏料橙36 (Pigment Orange 36, CAS 12236-62-3, EC 235-462-4) 為高性能單偶氮苯並咪唑酮類紅光橙顏料（分子式 C17H13ClN6O5）。憑藉晶格內分子間氫鍵網狀結構，具備本色與沖淡色高耐光耐候性、4-5至5級耐溶劑抗滲色性以及良好遮蓋流變表現，廣泛用於汽車塗料、戶外工業漆及取代含鉛鉬鉻紅(PR104)之無鉛配方。",
-            "brand": {
-                "@type": "Brand",
-                "name": "華翔興業"
-            },
-            "sku": "PO36",
-            "productID": "CAS:12236-62-3",
-            "category": "Organic Pigments",
-            "additionalProperty": [
-                { "@type": "PropertyValue", "name": "C.I. Generic Name", "value": "Pigment Orange 36 (PO36)" },
-                { "@type": "PropertyValue", "name": "C.I. Constitution Number", "value": "11780" },
-                { "@type": "PropertyValue", "name": "CAS Registry Number", "value": "12236-62-3" },
-                { "@type": "PropertyValue", "name": "EC / EINECS Number", "value": "235-462-4" },
-                { "@type": "PropertyValue", "name": "Chemical Class", "value": "Monoazo Benzimidazolone (單偶氮苯並咪唑酮類 / 酮腙式互變異構體)" },
-                { "@type": "PropertyValue", "name": "Molecular Formula", "value": "C17H13ClN6O5" },
-                { "@type": "PropertyValue", "name": "Molecular Weight", "value": "416.78 g/mol" },
-                { "@type": "PropertyValue", "name": "IUPAC Name", "value": "2-[(4-chloro-2-nitrophenyl)azo]-N-(2,3-dihydro-2-oxo-1H-benzimidazol-5-yl)-3-oxobutanamide" },
-                { "@type": "PropertyValue", "name": "Hue / Shade", "value": "Reddish Orange (鮮豔紅光橙)" },
-                { "@type": "PropertyValue", "name": "Light Fastness (Full / Tint)", "value": "8 / 7-8 (Blue Wool Scale)" },
-                { "@type": "PropertyValue", "name": "Weather Resistance (Full / Tint)", "value": "5 / 4-5 (Grey Scale)" },
-                { "@type": "PropertyValue", "name": "Solvent Fastness", "value": "4-5 to 5 (MEK/Esters: 5, Xylene: 4-5)" }
-            ]
-        },
-        {
-            "@context": "https://schema.org",
-            "@type": "FAQPage",
-            "mainEntity": [
-                {
-                    "@type": "Question",
-                    "name": "為什麼單偶氮結構的 PO36，能具備媲美多環高性能顏料 (HPP) 的耐候與耐溶劑表現？",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "傳統單偶氮顏料（如 PO5、PR3 等）分子量較小，在強溶劑或高溫烘烤中較易溶解並發生滲色 (Bleeding) 與遷移。PO36 的核心特點在於分子中引入了「苯並咪唑酮基團 (-NH-CO-NH-)」，且在固態晶格中主要以更穩定的「酮腙式 (Ketohydrazone)」互變異構體存在，能形成緊密的分子內與分子間氫鍵網狀結構，大幅降低在溶劑中的溶解度。這使 PO36 具備 4-5 至 5 級的耐溶劑性、耐 160-180°C 烘烤重塗不滲色，且與二氧化鈦 (TiO2) 調配成沖淡淺色時，仍能維持 7-8 級耐光與 4-5 級戶外耐候表現。"
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "在塗料與塑膠應用中，PO36 與更高階的 PO73 (DPP橙) 或 PO64 如何分工選擇？",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "實務選型主要取決於「加工溫度」與「塗膜遮蓋及成本效益」：1. 塗料與油墨領域（優先評估 PO36）：雖然 PO73 (DPP橙) 具備極高彩度與優異耐候性，但 PO73 偏透明、高添加量時較易影響流變黏度，且單價顯著較高；PO36 則兼顧高遮蓋力、高濃度下的良好流動性與高性價比，因此廣泛用於汽車漆與戶外工業漆。2. 高溫塑膠加工領域（建議改選 PO64 / PO73 / PO68）：PO36 耐熱上限約 200-220°C 且在大型 HDPE 注塑件中可能誘發翹曲；若加工溫度達 240-300°C 之聚烯烴或工程塑膠，建議改選耐溫達 300°C 的 PO64 或 PO73；若基材為尼龍 (PA6/PA66)，則建議評估 PO68。"
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "在無鉛環保要求下，如何使用 PO36 調配取代含鉛鉻的「鉬鉻紅 (PR104)」？",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "因應歐盟 RoHS 與 REACH 對鉛、六價鉻重金屬之限制，傳統工程機械、農機與安全警示漆使用的鉬鉻紅 (C.I. Pigment Red 104) 需進行無鉛化配方轉換。PO36 具備鮮豔紅光橙色相與高遮蓋特性，是常見的無鉛拼色主劑：配方師常將高遮蓋型 PO36 與無機釩酸鉍黃 (PY184)、有機喹吖啶酮紅 (PR122/PV19) 或 DPP 紅 (PR254) 搭配拼色，以兼顧塗膜遮蓋力、光澤度與戶外耐候需求。"
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "為什麼 PO36 不建議用於尼龍 (PA6 / PA66) 工程塑膠？",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "不建議使用，原因包含「熱穩定性限制」與「熔融化學環境」雙重因素：第一，尼龍 (PA6/PA66) 的熔融加工溫度通常高達 260-290°C，已明顯超出 PO36 的耐熱上限（約 200-220°C），易引發熱分解與晶型轉變；第二，尼龍熔體在高溫下具有還原性，容易破壞偶氮/腙鍵與苯並咪唑酮發色團（包含 PO36、PO64 等均易發生色相暗沉或變色）。若基材為 PA6 或 PA66，建議優先評估耐溫達 300°C 以上且結構穩定的 PO68 或無機複合顏料。"
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "PO36 在塑膠加工（軟質 PVC 與聚烯烴 PP/PE）中的溫度極限與注意事項為何？",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "1. 軟質與硬質 PVC（推薦使用）：PO36 在含增塑劑的軟質 PVC（如電線電纜皮、人造革、膠膜）中耐遷移性達 5 級，不易發生滲色或噴霜，常作為雙偶氮顏料（如 PO13、PO34）的耐候抗遷移升級方案。2. 聚烯烴 PP / HDPE（需控溫並留意翹曲）：加工溫度保守建議控制在 200-220°C 以內，過高溫度或高剪切停留過久可能導致暗沉色變；此外 PO36 在 HDPE 中具有成核效應，可能引發大型薄壁注塑件（如周轉箱、瓶蓋）翹曲變形 (Warpage)。若有高溫或低翹曲要求，建議改選 PO64 或 PO73。"
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "PO36 對於歐盟 REACH、RoHS 以及電子產品「無鹵 (Halogen-Free)」規範的符合性為何？",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "1. RoHS 與 REACH 狀態：PO36 化學結構與製程不故意添加歐盟 RoHS 指令限用之鉛、鎘、汞、六價鉻等重金屬；不屬於歐盟 REACH 法規之 SVHC 高關注度候選物質（依截至 2026 年公布清單查核），亦符合 REACH 附錄 XVII 第 43 項（附錄 8 列管禁用芳香胺）與 EN 71-3 重金屬溶出規範。如需出口歐盟之 REACH 噸位涵蓋證明，請於採購前洽詢確認批次。2. 無鹵 (Halogen-Free) 配方提示：PO36 分子式為 C17H13ClN6O5，結構中帶有 1 顆共價鍵結氯原子（理論氯含量約 8.51%）。若終端電子油墨或塗料需符合 IEC 61249-2-21 無鹵規範（總氯 Cl < 900 ppm），請依據配方中顏料添加比例核算最終乾膜總氯含量。"
-                    }
-                }
-            ]
-        }
-    ]
+[
+    {
+        "@context":  "https://schema.org",
+        "@type":  "ChemicalSubstance",
+        "name":  "顏料橙36 (PO36) 苯並咪唑酮橙 (C.I. 11780)",
+        "alternateName":  [
+                              "C.I. Pigment Orange 36",
+                              "Benzimidazolone Orange HL",
+                              "苯並咪唑酮橙 HL",
+                              "永固橙 HL",
+                              "C.I. 11780"
+                          ],
+        "image":  [
+                      "https://hwashine.tw/images/po36-sample.jpg"
+                  ],
+        "description":  "顏料橙36 (Pigment Orange 36, CAS 12236-62-3, EC 235-462-4) 為高性能單偶氮苯並咪唑酮類紅光橙顏料（分子式 C17H13ClN6O5）。憑藉晶格內分子間氫鍵網狀結構，具備本色與沖淡色高耐光耐候性、4-5至5級耐溶劑抗滲色性以及良好遮蓋流變表現，廣泛用於汽車塗料、戶外工業漆及取代含鉛鉬鉻紅(PR104)之無鉛配方。",
+        "url":  "https://hwashine.tw/PO36",
+        "identifier":  [
+                           {
+                               "@type":  "PropertyValue",
+                               "name":  "SKU",
+                               "value":  "PO36"
+                           },
+                           {
+                               "@type":  "PropertyValue",
+                               "name":  "Product ID",
+                               "value":  "CAS:12236-62-3"
+                           }
+                       ],
+        "chemicalComposition":  "C17H13ClN6O5",
+        "potentialUse":  "Organic Pigments"
+    },
+    {
+        "@context":  "https://schema.org",
+        "@type":  "FAQPage",
+        "mainEntity":  [
+                           {
+                               "@type":  "Question",
+                               "name":  "為什麼單偶氮結構的 PO36，能具備媲美多環高性能顏料 (HPP) 的耐候與耐溶劑表現？",
+                               "acceptedAnswer":  {
+                                                      "@type":  "Answer",
+                                                      "text":  "傳統單偶氮顏料（如 PO5、PR3 等）分子量較小，在強溶劑或高溫烘烤中較易溶解並發生滲色 (Bleeding) 與遷移。PO36 的核心特點在於分子中引入了「苯並咪唑酮基團 (-NH-CO-NH-)」，且在固態晶格中主要以更穩定的「酮腙式 (Ketohydrazone)」互變異構體存在，能形成緊密的分子內與分子間氫鍵網狀結構，大幅降低在溶劑中的溶解度。這使 PO36 具備 4-5 至 5 級的耐溶劑性、耐 160-180°C 烘烤重塗不滲色，且與二氧化鈦 (TiO2) 調配成沖淡淺色時，仍能維持 7-8 級耐光與 4-5 級戶外耐候表現。"
+                                                  }
+                           },
+                           {
+                               "@type":  "Question",
+                               "name":  "在塗料與塑膠應用中，PO36 與更高階的 PO73 (DPP橙) 或 PO64 如何分工選擇？",
+                               "acceptedAnswer":  {
+                                                      "@type":  "Answer",
+                                                      "text":  "實務選型主要取決於「加工溫度」與「塗膜遮蓋及成本效益」：1. 塗料與油墨領域（優先評估 PO36）：雖然 PO73 (DPP橙) 具備極高彩度與優異耐候性，但 PO73 偏透明、高添加量時較易影響流變黏度，且單價顯著較高；PO36 則兼顧高遮蓋力、高濃度下的良好流動性與高性價比，因此廣泛用於汽車漆與戶外工業漆。2. 高溫塑膠加工領域（建議改選 PO64 / PO73 / PO68）：PO36 耐熱上限約 200-220°C 且在大型 HDPE 注塑件中可能誘發翹曲；若加工溫度達 240-300°C 之聚烯烴或工程塑膠，建議改選耐溫達 300°C 的 PO64 或 PO73；若基材為尼龍 (PA6/PA66)，則建議評估 PO68。"
+                                                  }
+                           },
+                           {
+                               "@type":  "Question",
+                               "name":  "在無鉛環保要求下，如何使用 PO36 調配取代含鉛鉻的「鉬鉻紅 (PR104)」？",
+                               "acceptedAnswer":  {
+                                                      "@type":  "Answer",
+                                                      "text":  "因應歐盟 RoHS 與 REACH 對鉛、六價鉻重金屬之限制，傳統工程機械、農機與安全警示漆使用的鉬鉻紅 (C.I. Pigment Red 104) 需進行無鉛化配方轉換。PO36 具備鮮豔紅光橙色相與高遮蓋特性，是常見的無鉛拼色主劑：配方師常將高遮蓋型 PO36 與無機釩酸鉍黃 (PY184)、有機喹吖啶酮紅 (PR122/PV19) 或 DPP 紅 (PR254) 搭配拼色，以兼顧塗膜遮蓋力、光澤度與戶外耐候需求。"
+                                                  }
+                           },
+                           {
+                               "@type":  "Question",
+                               "name":  "為什麼 PO36 不建議用於尼龍 (PA6 / PA66) 工程塑膠？",
+                               "acceptedAnswer":  {
+                                                      "@type":  "Answer",
+                                                      "text":  "不建議使用，原因包含「熱穩定性限制」與「熔融化學環境」雙重因素：第一，尼龍 (PA6/PA66) 的熔融加工溫度通常高達 260-290°C，已明顯超出 PO36 的耐熱上限（約 200-220°C），易引發熱分解與晶型轉變；第二，尼龍熔體在高溫下具有還原性，容易破壞偶氮/腙鍵與苯並咪唑酮發色團（包含 PO36、PO64 等均易發生色相暗沉或變色）。若基材為 PA6 或 PA66，建議優先評估耐溫達 300°C 以上且結構穩定的 PO68 或無機複合顏料。"
+                                                  }
+                           },
+                           {
+                               "@type":  "Question",
+                               "name":  "PO36 在塑膠加工（軟質 PVC 與聚烯烴 PP/PE）中的溫度極限與注意事項為何？",
+                               "acceptedAnswer":  {
+                                                      "@type":  "Answer",
+                                                      "text":  "1. 軟質與硬質 PVC（推薦使用）：PO36 在含增塑劑的軟質 PVC（如電線電纜皮、人造革、膠膜）中耐遷移性達 5 級，不易發生滲色或噴霜，常作為雙偶氮顏料（如 PO13、PO34）的耐候抗遷移升級方案。2. 聚烯烴 PP / HDPE（需控溫並留意翹曲）：加工溫度保守建議控制在 200-220°C 以內，過高溫度或高剪切停留過久可能導致暗沉色變；此外 PO36 在 HDPE 中具有成核效應，可能引發大型薄壁注塑件（如周轉箱、瓶蓋）翹曲變形 (Warpage)。若有高溫或低翹曲要求，建議改選 PO64 或 PO73。"
+                                                  }
+                           },
+                           {
+                               "@type":  "Question",
+                               "name":  "PO36 對於歐盟 REACH、RoHS 以及電子產品「無鹵 (Halogen-Free)」規範的符合性為何？",
+                               "acceptedAnswer":  {
+                                                      "@type":  "Answer",
+                                                      "text":  "1. RoHS 與 REACH 狀態：PO36 化學結構與製程不故意添加歐盟 RoHS 指令限用之鉛、鎘、汞、六價鉻等重金屬；不屬於歐盟 REACH 法規之 SVHC 高關注度候選物質（依截至 2026 年公布清單查核），亦符合 REACH 附錄 XVII 第 43 項（附錄 8 列管禁用芳香胺）與 EN 71-3 重金屬溶出規範。如需出口歐盟之 REACH 噸位涵蓋證明，請於採購前洽詢確認批次。2. 無鹵 (Halogen-Free) 配方提示：PO36 分子式為 C17H13ClN6O5，結構中帶有 1 顆共價鍵結氯原子（理論氯含量約 8.51%）。若終端電子油墨或塗料需符合 IEC 61249-2-21 無鹵規範（總氯 Cl \u003c 900 ppm），請依據配方中顏料添加比例核算最終乾膜總氯含量。"
+                                                  }
+                           }
+                       ]
+    }
+]
     </script>
 
     <!-- Tailwind CSS (鎖定 3.4.17 版本；正式生產環境建議使用 Tailwind CLI 編譯靜態 CSS) -->

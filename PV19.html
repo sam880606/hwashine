@@ -23,49 +23,58 @@
 
     <!-- Structured Data (JSON-LD) -->
     <script type="application/ld+json">
-    [
-        {
-            "@context": "https://schema.org/",
-            "@type": "Product",
-            "name": "顏料紫19 (PV19) 喹吖啶酮紫",
-            "image": [
-                "https://hwashine.tw/images/pv19-sample.jpg"
-            ],
-            "description": "顏料紫19 (Pigment Violet 19) 是一種高性能喹吖啶酮有機顏料。具有β型(紫光)和γ型(紅光)兩種晶型，以卓越的耐光性、耐候性及耐熱性(300℃)聞名。",
-            "brand": {
-                "@type": "Brand",
-                "name": "華翔興業"
-            },
-            "sku": "PV19",
-            "mpn": "73900",
-            "productID": "CAS:1047-16-1",
-            "category": "High Performance Pigments",
-            "additionalProperty": [
-                { "@type": "PropertyValue", "name": "Heat Resistance", "value": "300℃" },
-                { "@type": "PropertyValue", "name": "Light Fastness", "value": "8 (Excellent)" },
-                { "@type": "PropertyValue", "name": "Chemical Class", "value": "Quinacridone" }
-            ]
-        },
-        {
-            "@context": "https://schema.org",
-            "@type": "FAQPage",
-            "mainEntity": [{
-                "@type": "Question",
-                "name": "PV19 是紅色還是紫色？",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "兩者皆是。PV19 取決於晶體結構：β-型 (Beta) 呈現紅光紫色；γ-型 (Gamma) 呈現藍光紅色（類似 PR122）。購買時需明確指定您需要的色相。"
-                }
-            }, {
-                "@type": "Question",
-                "name": "PV19 與 PV23 (永固紫) 如何選擇？",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "PV23 著色力極強且色相更藍（深紫），適合少量調色。PV19 著色力稍弱但耐候性與耐熱性更佳，且色相更偏紅紫。若需長期戶外曝曬或與金屬漆搭配，PV19 是更安全的選擇。"
-                }
-            }]
-        }
-    ]
+[
+    {
+        "@context":  "https://schema.org",
+        "@type":  "ChemicalSubstance",
+        "name":  "顏料紫19 (PV19) 喹吖啶酮紫",
+        "image":  [
+                      "https://hwashine.tw/images/pv19-sample.jpg"
+                  ],
+        "description":  "顏料紫19 (Pigment Violet 19) 是一種高性能喹吖啶酮有機顏料。具有β型(紫光)和γ型(紅光)兩種晶型，以卓越的耐光性、耐候性及耐熱性(300℃)聞名。",
+        "url":  "https://hwashine.tw/PV19",
+        "identifier":  [
+                           {
+                               "@type":  "PropertyValue",
+                               "name":  "SKU",
+                               "value":  "PV19"
+                           },
+                           {
+                               "@type":  "PropertyValue",
+                               "name":  "MPN / C.I.",
+                               "value":  "73900"
+                           },
+                           {
+                               "@type":  "PropertyValue",
+                               "name":  "Product ID",
+                               "value":  "CAS:1047-16-1"
+                           }
+                       ],
+        "potentialUse":  "High Performance Pigments"
+    },
+    {
+        "@context":  "https://schema.org",
+        "@type":  "FAQPage",
+        "mainEntity":  [
+                           {
+                               "@type":  "Question",
+                               "name":  "PV19 是紅色還是紫色？",
+                               "acceptedAnswer":  {
+                                                      "@type":  "Answer",
+                                                      "text":  "兩者皆是。PV19 取決於晶體結構：β-型 (Beta) 呈現紅光紫色；γ-型 (Gamma) 呈現藍光紅色（類似 PR122）。購買時需明確指定您需要的色相。"
+                                                  }
+                           },
+                           {
+                               "@type":  "Question",
+                               "name":  "PV19 與 PV23 (永固紫) 如何選擇？",
+                               "acceptedAnswer":  {
+                                                      "@type":  "Answer",
+                                                      "text":  "PV23 著色力極強且色相更藍（深紫），適合少量調色。PV19 著色力稍弱但耐候性與耐熱性更佳，且色相更偏紅紫。若需長期戶外曝曬或與金屬漆搭配，PV19 是更安全的選擇。"
+                                                  }
+                           }
+                       ]
+    }
+]
     </script>
 
     <!-- Tailwind CSS -->

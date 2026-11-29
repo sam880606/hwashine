@@ -23,49 +23,58 @@
 
     <!-- Structured Data (JSON-LD) -->
     <script type="application/ld+json">
-    [
-        {
-            "@context": "https://schema.org/",
-            "@type": "Product",
-            "name": "顏料紫23 (PV23) 永固紫",
-            "image": [
-                "https://hwashine.tw/images/pv23-sample.jpg"
-            ],
-            "description": "顏料紫23 (Pigment Violet 23) 是一種二惡嗪類高性能有機顏料，呈現深邃的藍光紫色。具有極高的著色力、優異的耐熱性(250℃)及耐溶劑性，是工業標準紫色。",
-            "brand": {
-                "@type": "Brand",
-                "name": "華翔興業"
-            },
-            "sku": "PV23",
-            "mpn": "51319",
-            "productID": "CAS:6358-30-1",
-            "category": "High Performance Pigments",
-            "additionalProperty": [
-                { "@type": "PropertyValue", "name": "Heat Resistance", "value": "250℃" },
-                { "@type": "PropertyValue", "name": "Light Fastness", "value": "8 (Full Shade)" },
-                { "@type": "PropertyValue", "name": "Chemical Class", "value": "Dioxazine" }
-            ]
-        },
-        {
-            "@context": "https://schema.org",
-            "@type": "FAQPage",
-            "mainEntity": [{
-                "@type": "Question",
-                "name": "PV23 適合戶外使用嗎？",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "需視濃度而定。PV23 的「本色 (Full Shade)」耐光性極佳 (8級)，適合戶外。但若與鈦白粉混合成「淺紫色 (Tint)」，其耐光性會急劇下降，不建議長期用於戶外。"
-                }
-            }, {
-                "@type": "Question",
-                "name": "PV23 有分紅相和藍相嗎？",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "是的。雖然 PV23 整體呈藍光紫，但市售規格仍細分為「紅相紫 (Red Shade)」與「藍相紫 (Blue Shade)」。藍相紫通常更深邃，紅相紫則較鮮豔，客戶可依調色需求選擇。"
-                }
-            }]
-        }
-    ]
+[
+    {
+        "@context":  "https://schema.org",
+        "@type":  "ChemicalSubstance",
+        "name":  "顏料紫23 (PV23) 永固紫",
+        "image":  [
+                      "https://hwashine.tw/images/pv23-sample.jpg"
+                  ],
+        "description":  "顏料紫23 (Pigment Violet 23) 是一種二惡嗪類高性能有機顏料，呈現深邃的藍光紫色。具有極高的著色力、優異的耐熱性(250℃)及耐溶劑性，是工業標準紫色。",
+        "url":  "https://hwashine.tw/PV23",
+        "identifier":  [
+                           {
+                               "@type":  "PropertyValue",
+                               "name":  "SKU",
+                               "value":  "PV23"
+                           },
+                           {
+                               "@type":  "PropertyValue",
+                               "name":  "MPN / C.I.",
+                               "value":  "51319"
+                           },
+                           {
+                               "@type":  "PropertyValue",
+                               "name":  "Product ID",
+                               "value":  "CAS:6358-30-1"
+                           }
+                       ],
+        "potentialUse":  "High Performance Pigments"
+    },
+    {
+        "@context":  "https://schema.org",
+        "@type":  "FAQPage",
+        "mainEntity":  [
+                           {
+                               "@type":  "Question",
+                               "name":  "PV23 適合戶外使用嗎？",
+                               "acceptedAnswer":  {
+                                                      "@type":  "Answer",
+                                                      "text":  "需視濃度而定。PV23 的「本色 (Full Shade)」耐光性極佳 (8級)，適合戶外。但若與鈦白粉混合成「淺紫色 (Tint)」，其耐光性會急劇下降，不建議長期用於戶外。"
+                                                  }
+                           },
+                           {
+                               "@type":  "Question",
+                               "name":  "PV23 有分紅相和藍相嗎？",
+                               "acceptedAnswer":  {
+                                                      "@type":  "Answer",
+                                                      "text":  "是的。雖然 PV23 整體呈藍光紫，但市售規格仍細分為「紅相紫 (Red Shade)」與「藍相紫 (Blue Shade)」。藍相紫通常更深邃，紅相紫則較鮮豔，客戶可依調色需求選擇。"
+                                                  }
+                           }
+                       ]
+    }
+]
     </script>
 
     <!-- Tailwind CSS -->

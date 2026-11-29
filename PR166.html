@@ -24,44 +24,58 @@
 
     <!-- Structured Data (JSON-LD) -->
     <script type="application/ld+json">
-    [
-        {
-            "@context": "https://schema.org/",
-            "@type": "Product",
-            "name": "顏料紅166 (PR166) 縮合偶氮紅",
-            "image": [
-                "https://hwashine.tw/images/pr166-sample.jpg"
-            ],
-            "description": "顏料紅166 (Pigment Red 166) 是一種高性能縮合偶氮類顏料，呈現鮮豔的黃光紅色。具有卓越的耐熱性(300°C)、耐光牢度與耐遷移性，廣泛應用於塑料、橡膠與合成纖維著色。",
-            "brand": {
-                "@type": "Brand",
-                "name": "華翔興業"
-            },
-            "sku": "PR166-HP",
-            "mpn": "20730",
-            "productID": "CAS:3905-19-9",
-            "category": "High Performance Pigments"
-        },
-        {
-            "@context": "https://schema.org",
-            "@type": "FAQPage",
-            "mainEntity": [{
-                "@type": "Question",
-                "name": "PR166 的耐熱性表現如何？",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "PR166 擁有極佳的熱穩定性，在 HDPE 測試中可耐受高達 300°C 的高溫，非常適合用於 PP 纖維紡絲及高溫加工的工程塑料。"
-                }
-            }, {
-                "@type": "Question",
-                "name": "PR166 適合哪些塑膠材質？",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "強烈推薦用於 PVC, LDPE, HDPE, PP, PS 及橡膠。對於 ABS 為有限適用。不建議用於 PA-6 (尼龍6), PC 及 PET。"
-                }
-            }]
-        }
-    ]
+[
+    {
+        "@context":  "https://schema.org",
+        "@type":  "ChemicalSubstance",
+        "name":  "顏料紅166 (PR166) 縮合偶氮紅",
+        "image":  [
+                      "https://hwashine.tw/images/pr166-sample.jpg"
+                  ],
+        "description":  "顏料紅166 (Pigment Red 166) 是一種高性能縮合偶氮類顏料，呈現鮮豔的黃光紅色。具有卓越的耐熱性(300°C)、耐光牢度與耐遷移性，廣泛應用於塑料、橡膠與合成纖維著色。",
+        "url":  "https://hwashine.tw/PR166",
+        "identifier":  [
+                           {
+                               "@type":  "PropertyValue",
+                               "name":  "SKU",
+                               "value":  "PR166-HP"
+                           },
+                           {
+                               "@type":  "PropertyValue",
+                               "name":  "MPN / C.I.",
+                               "value":  "20730"
+                           },
+                           {
+                               "@type":  "PropertyValue",
+                               "name":  "Product ID",
+                               "value":  "CAS:3905-19-9"
+                           }
+                       ],
+        "potentialUse":  "High Performance Pigments"
+    },
+    {
+        "@context":  "https://schema.org",
+        "@type":  "FAQPage",
+        "mainEntity":  [
+                           {
+                               "@type":  "Question",
+                               "name":  "PR166 的耐熱性表現如何？",
+                               "acceptedAnswer":  {
+                                                      "@type":  "Answer",
+                                                      "text":  "PR166 擁有極佳的熱穩定性，在 HDPE 測試中可耐受高達 300°C 的高溫，非常適合用於 PP 纖維紡絲及高溫加工的工程塑料。"
+                                                  }
+                           },
+                           {
+                               "@type":  "Question",
+                               "name":  "PR166 適合哪些塑膠材質？",
+                               "acceptedAnswer":  {
+                                                      "@type":  "Answer",
+                                                      "text":  "強烈推薦用於 PVC, LDPE, HDPE, PP, PS 及橡膠。對於 ABS 為有限適用。不建議用於 PA-6 (尼龍6), PC 及 PET。"
+                                                  }
+                           }
+                       ]
+    }
+]
     </script>
 
     <!-- Tailwind CSS -->

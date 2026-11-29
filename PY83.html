@@ -23,49 +23,58 @@
 
     <!-- Structured Data (JSON-LD) -->
     <script type="application/ld+json">
-    [
-        {
-            "@context": "https://schema.org/",
-            "@type": "Product",
-            "name": "顏料黃83 (PY83) 永固黃HR",
-            "image": [
-                "https://hwashine.tw/images/py83-sample.jpg"
-            ],
-            "description": "顏料黃83 (Pigment Yellow 83) 是一種聯苯胺類二偶氮顏料，呈現鮮豔的紅光黃色。具有極高的透明度和著色力，耐光性優於PY12/13，廣泛用於油墨和塑膠。",
-            "brand": {
-                "@type": "Brand",
-                "name": "華翔興業"
-            },
-            "sku": "PY83",
-            "mpn": "21108",
-            "productID": "CAS:5567-15-7",
-            "category": "Industrial Pigments",
-            "additionalProperty": [
-                { "@type": "PropertyValue", "name": "Heat Resistance", "value": "200℃" },
-                { "@type": "PropertyValue", "name": "Light Fastness", "value": "7 (Good)" },
-                { "@type": "PropertyValue", "name": "Chemical Class", "value": "Disazo (Diarylide)" }
-            ]
-        },
-        {
-            "@context": "https://schema.org",
-            "@type": "FAQPage",
-            "mainEntity": [{
-                "@type": "Question",
-                "name": "PY83 可以用於食品包裝嗎？",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "需視具體法規而定。PY83 本身不含重金屬，但因屬聯苯胺類，在高溫下有裂解風險。在常溫使用的食品包裝油墨中通常被允許，但需符合特定的純度標準 (如低 PAAs)。"
-                }
-            }, {
-                "@type": "Question",
-                "name": "PY83 與 PY13 有什麼不同？",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "PY83 是紅光黃，PY13 是中黃。PY83 的耐光性、耐溶劑性和耐遷移性都明顯優於 PY13，且透明度更高，是更高級的選擇。"
-                }
-            }]
-        }
-    ]
+[
+    {
+        "@context":  "https://schema.org",
+        "@type":  "ChemicalSubstance",
+        "name":  "顏料黃83 (PY83) 永固黃HR",
+        "image":  [
+                      "https://hwashine.tw/images/py83-sample.jpg"
+                  ],
+        "description":  "顏料黃83 (Pigment Yellow 83) 是一種聯苯胺類二偶氮顏料，呈現鮮豔的紅光黃色。具有極高的透明度和著色力，耐光性優於PY12/13，廣泛用於油墨和塑膠。",
+        "url":  "https://hwashine.tw/PY83",
+        "identifier":  [
+                           {
+                               "@type":  "PropertyValue",
+                               "name":  "SKU",
+                               "value":  "PY83"
+                           },
+                           {
+                               "@type":  "PropertyValue",
+                               "name":  "MPN / C.I.",
+                               "value":  "21108"
+                           },
+                           {
+                               "@type":  "PropertyValue",
+                               "name":  "Product ID",
+                               "value":  "CAS:5567-15-7"
+                           }
+                       ],
+        "potentialUse":  "Industrial Pigments"
+    },
+    {
+        "@context":  "https://schema.org",
+        "@type":  "FAQPage",
+        "mainEntity":  [
+                           {
+                               "@type":  "Question",
+                               "name":  "PY83 可以用於食品包裝嗎？",
+                               "acceptedAnswer":  {
+                                                      "@type":  "Answer",
+                                                      "text":  "需視具體法規而定。PY83 本身不含重金屬，但因屬聯苯胺類，在高溫下有裂解風險。在常溫使用的食品包裝油墨中通常被允許，但需符合特定的純度標準 (如低 PAAs)。"
+                                                  }
+                           },
+                           {
+                               "@type":  "Question",
+                               "name":  "PY83 與 PY13 有什麼不同？",
+                               "acceptedAnswer":  {
+                                                      "@type":  "Answer",
+                                                      "text":  "PY83 是紅光黃，PY13 是中黃。PY83 的耐光性、耐溶劑性和耐遷移性都明顯優於 PY13，且透明度更高，是更高級的選擇。"
+                                                  }
+                           }
+                       ]
+    }
+]
     </script>
 
     <!-- Tailwind CSS -->

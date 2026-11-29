@@ -23,49 +23,58 @@
 
     <!-- Structured Data (JSON-LD) -->
     <script type="application/ld+json">
-    [
-        {
-            "@context": "https://schema.org/",
-            "@type": "Product",
-            "name": "顏料紅177 (PR177) 蒽醌紅",
-            "image": [
-                "https://hwashine.tw/images/pr177-sample.jpg"
-            ],
-            "description": "顏料紅177 (Pigment Red 177) 是一種高性能蒽醌類有機顏料，呈現深邃的藍光紅色。具有極高的透明度、優異的耐熱性及耐候性，廣泛用於汽車塗料、LCD濾光片及工程塑料。",
-            "brand": {
-                "@type": "Brand",
-                "name": "華翔興業"
-            },
-            "sku": "PR177",
-            "mpn": "65300",
-            "productID": "CAS:4051-63-2",
-            "category": "High Performance Pigments",
-            "additionalProperty": [
-                { "@type": "PropertyValue", "name": "Heat Resistance", "value": "280℃" },
-                { "@type": "PropertyValue", "name": "Light Fastness", "value": "8 (Excellent)" },
-                { "@type": "PropertyValue", "name": "Chemical Class", "value": "Anthraquinone" }
-            ]
-        },
-        {
-            "@context": "https://schema.org",
-            "@type": "FAQPage",
-            "mainEntity": [{
-                "@type": "Question",
-                "name": "PR177 為什麼適合汽車金屬漆？",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "因為 PR177 具有極高的透明度。在汽車漆中，它常與鋁粉或珠光粉混合，透明的紅色覆蓋在金屬閃光之上，能產生深邃、閃爍的隨角異色效果，這是普通不透明顏料無法做到的。"
-                }
-            }, {
-                "@type": "Question",
-                "name": "PR177 與 PR254 有什麼不同？",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "PR254 (DPP紅) 通常遮蓋力較好，色相偏中性或黃相，是標準的「法拉利紅」。PR177 則是高透明、偏藍相的深紅。兩者常在汽車漆配方中搭配使用，以達到特定的色域與遮蓋力平衡。"
-                }
-            }]
-        }
-    ]
+[
+    {
+        "@context":  "https://schema.org",
+        "@type":  "ChemicalSubstance",
+        "name":  "顏料紅177 (PR177) 蒽醌紅",
+        "image":  [
+                      "https://hwashine.tw/images/pr177-sample.jpg"
+                  ],
+        "description":  "顏料紅177 (Pigment Red 177) 是一種高性能蒽醌類有機顏料，呈現深邃的藍光紅色。具有極高的透明度、優異的耐熱性及耐候性，廣泛用於汽車塗料、LCD濾光片及工程塑料。",
+        "url":  "https://hwashine.tw/PR177",
+        "identifier":  [
+                           {
+                               "@type":  "PropertyValue",
+                               "name":  "SKU",
+                               "value":  "PR177"
+                           },
+                           {
+                               "@type":  "PropertyValue",
+                               "name":  "MPN / C.I.",
+                               "value":  "65300"
+                           },
+                           {
+                               "@type":  "PropertyValue",
+                               "name":  "Product ID",
+                               "value":  "CAS:4051-63-2"
+                           }
+                       ],
+        "potentialUse":  "High Performance Pigments"
+    },
+    {
+        "@context":  "https://schema.org",
+        "@type":  "FAQPage",
+        "mainEntity":  [
+                           {
+                               "@type":  "Question",
+                               "name":  "PR177 為什麼適合汽車金屬漆？",
+                               "acceptedAnswer":  {
+                                                      "@type":  "Answer",
+                                                      "text":  "因為 PR177 具有極高的透明度。在汽車漆中，它常與鋁粉或珠光粉混合，透明的紅色覆蓋在金屬閃光之上，能產生深邃、閃爍的隨角異色效果，這是普通不透明顏料無法做到的。"
+                                                  }
+                           },
+                           {
+                               "@type":  "Question",
+                               "name":  "PR177 與 PR254 有什麼不同？",
+                               "acceptedAnswer":  {
+                                                      "@type":  "Answer",
+                                                      "text":  "PR254 (DPP紅) 通常遮蓋力較好，色相偏中性或黃相，是標準的「法拉利紅」。PR177 則是高透明、偏藍相的深紅。兩者常在汽車漆配方中搭配使用，以達到特定的色域與遮蓋力平衡。"
+                                                  }
+                           }
+                       ]
+    }
+]
     </script>
 
     <!-- Tailwind CSS -->

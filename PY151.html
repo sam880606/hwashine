@@ -23,49 +23,58 @@
 
     <!-- Structured Data (JSON-LD) -->
     <script type="application/ld+json">
-    [
-        {
-            "@context": "https://schema.org/",
-            "@type": "Product",
-            "name": "顏料黃151 (PY151) 苯并咪唑酮黃",
-            "image": [
-                "https://hwashine.tw/images/py151-sample.jpg"
-            ],
-            "description": "顏料黃151 (Pigment Yellow 151) 是一種苯并咪唑酮類高性能有機顏料，呈現鮮豔的綠光黃色。具有高遮蓋力、優異的耐光性及良好的流動性，是工業塗料中鉛鉻黃的理想替代品。",
-            "brand": {
-                "@type": "Brand",
-                "name": "華翔興業"
-            },
-            "sku": "PY151",
-            "mpn": "13980",
-            "productID": "CAS:31837-42-0",
-            "category": "High Performance Pigments",
-            "additionalProperty": [
-                { "@type": "PropertyValue", "name": "Heat Resistance", "value": "270℃" },
-                { "@type": "PropertyValue", "name": "Light Fastness", "value": "8" },
-                { "@type": "PropertyValue", "name": "Chemical Class", "value": "Benzimidazolone" }
-            ]
-        },
-        {
-            "@context": "https://schema.org",
-            "@type": "FAQPage",
-            "mainEntity": [{
-                "@type": "Question",
-                "name": "PY151 與 PY154 有什麼區別？",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "兩者都是高性能苯并咪唑酮黃。PY154 耐候性與耐鹼性更強，適合極端戶外環境（如氟碳漆）；PY151 色相更綠、更鮮豔，遮蓋力好，性價比更高，適合一般工業漆與修補漆。"
-                }
-            }, {
-                "@type": "Question",
-                "name": "PY151 為什麼適合替代鉛鉻黃？",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "因為 PY151 具有與鉛鉻黃相似的「綠光黃色相」和「高遮蓋力」。與無機顏料（如鈦白粉或釩酸鉍）搭配使用，可以在不犧牲遮蓋力的情況下實現無鉛化。"
-                }
-            }]
-        }
-    ]
+[
+    {
+        "@context":  "https://schema.org",
+        "@type":  "ChemicalSubstance",
+        "name":  "顏料黃151 (PY151) 苯并咪唑酮黃",
+        "image":  [
+                      "https://hwashine.tw/images/py151-sample.jpg"
+                  ],
+        "description":  "顏料黃151 (Pigment Yellow 151) 是一種苯并咪唑酮類高性能有機顏料，呈現鮮豔的綠光黃色。具有高遮蓋力、優異的耐光性及良好的流動性，是工業塗料中鉛鉻黃的理想替代品。",
+        "url":  "https://hwashine.tw/PY151",
+        "identifier":  [
+                           {
+                               "@type":  "PropertyValue",
+                               "name":  "SKU",
+                               "value":  "PY151"
+                           },
+                           {
+                               "@type":  "PropertyValue",
+                               "name":  "MPN / C.I.",
+                               "value":  "13980"
+                           },
+                           {
+                               "@type":  "PropertyValue",
+                               "name":  "Product ID",
+                               "value":  "CAS:31837-42-0"
+                           }
+                       ],
+        "potentialUse":  "High Performance Pigments"
+    },
+    {
+        "@context":  "https://schema.org",
+        "@type":  "FAQPage",
+        "mainEntity":  [
+                           {
+                               "@type":  "Question",
+                               "name":  "PY151 與 PY154 有什麼區別？",
+                               "acceptedAnswer":  {
+                                                      "@type":  "Answer",
+                                                      "text":  "兩者都是高性能苯并咪唑酮黃。PY154 耐候性與耐鹼性更強，適合極端戶外環境（如氟碳漆）；PY151 色相更綠、更鮮豔，遮蓋力好，性價比更高，適合一般工業漆與修補漆。"
+                                                  }
+                           },
+                           {
+                               "@type":  "Question",
+                               "name":  "PY151 為什麼適合替代鉛鉻黃？",
+                               "acceptedAnswer":  {
+                                                      "@type":  "Answer",
+                                                      "text":  "因為 PY151 具有與鉛鉻黃相似的「綠光黃色相」和「高遮蓋力」。與無機顏料（如鈦白粉或釩酸鉍）搭配使用，可以在不犧牲遮蓋力的情況下實現無鉛化。"
+                                                  }
+                           }
+                       ]
+    }
+]
     </script>
 
     <!-- Tailwind CSS -->

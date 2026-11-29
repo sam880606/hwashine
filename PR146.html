@@ -23,49 +23,58 @@
 
     <!-- Structured Data (JSON-LD) -->
     <script type="application/ld+json">
-    [
-        {
-            "@context": "https://schema.org/",
-            "@type": "Product",
-            "name": "顏料紅146 (PR146) 色酚AS紅",
-            "image": [
-                "https://hwashine.tw/images/pr146-sample.jpg"
-            ],
-            "description": "顏料紅146 (Pigment Red 146) 是一種色酚AS系列的不溶性單偶氮顏料，呈現帶藍光的紅色。具有良好的耐溶劑性、耐皂化性和耐遷移性，廣泛用於油墨和塗料。",
-            "brand": {
-                "@type": "Brand",
-                "name": "華翔興業"
-            },
-            "sku": "PR146",
-            "mpn": "12485",
-            "productID": "CAS:5280-68-2",
-            "category": "Organic Pigments",
-            "additionalProperty": [
-                { "@type": "PropertyValue", "name": "Heat Resistance", "value": "180℃" },
-                { "@type": "PropertyValue", "name": "Light Fastness", "value": "5 (Medium)" },
-                { "@type": "PropertyValue", "name": "Chemical Class", "value": "Naphthol AS" }
-            ]
-        },
-        {
-            "@context": "https://schema.org",
-            "@type": "FAQPage",
-            "mainEntity": [{
-                "@type": "Question",
-                "name": "PR146 與 PR57:1 (立索爾紅) 相比優勢在哪？",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "PR57:1 是色澱顏料，雖然便宜但遇水、酸鹼容易滲色。PR146 是色酚AS顏料，具有優異的耐皂化、耐水及耐溶劑性，因此更適合用於需要覆膜或接觸化學品的包裝油墨。"
-                }
-            }, {
-                "@type": "Question",
-                "name": "PR146 適合戶外使用嗎？",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "不建議長期戶外使用。PR146 的耐光性為 5 級（滿分8級），長期曝曬會褪色。若需戶外高耐候紅色，建議選擇 PR122 (喹吖啶酮紅) 或 PR254 (DPP紅)。"
-                }
-            }]
-        }
-    ]
+[
+    {
+        "@context":  "https://schema.org",
+        "@type":  "ChemicalSubstance",
+        "name":  "顏料紅146 (PR146) 色酚AS紅",
+        "image":  [
+                      "https://hwashine.tw/images/pr146-sample.jpg"
+                  ],
+        "description":  "顏料紅146 (Pigment Red 146) 是一種色酚AS系列的不溶性單偶氮顏料，呈現帶藍光的紅色。具有良好的耐溶劑性、耐皂化性和耐遷移性，廣泛用於油墨和塗料。",
+        "url":  "https://hwashine.tw/PR146",
+        "identifier":  [
+                           {
+                               "@type":  "PropertyValue",
+                               "name":  "SKU",
+                               "value":  "PR146"
+                           },
+                           {
+                               "@type":  "PropertyValue",
+                               "name":  "MPN / C.I.",
+                               "value":  "12485"
+                           },
+                           {
+                               "@type":  "PropertyValue",
+                               "name":  "Product ID",
+                               "value":  "CAS:5280-68-2"
+                           }
+                       ],
+        "potentialUse":  "Organic Pigments"
+    },
+    {
+        "@context":  "https://schema.org",
+        "@type":  "FAQPage",
+        "mainEntity":  [
+                           {
+                               "@type":  "Question",
+                               "name":  "PR146 與 PR57:1 (立索爾紅) 相比優勢在哪？",
+                               "acceptedAnswer":  {
+                                                      "@type":  "Answer",
+                                                      "text":  "PR57:1 是色澱顏料，雖然便宜但遇水、酸鹼容易滲色。PR146 是色酚AS顏料，具有優異的耐皂化、耐水及耐溶劑性，因此更適合用於需要覆膜或接觸化學品的包裝油墨。"
+                                                  }
+                           },
+                           {
+                               "@type":  "Question",
+                               "name":  "PR146 適合戶外使用嗎？",
+                               "acceptedAnswer":  {
+                                                      "@type":  "Answer",
+                                                      "text":  "不建議長期戶外使用。PR146 的耐光性為 5 級（滿分8級），長期曝曬會褪色。若需戶外高耐候紅色，建議選擇 PR122 (喹吖啶酮紅) 或 PR254 (DPP紅)。"
+                                                  }
+                           }
+                       ]
+    }
+]
     </script>
 
     <!-- Tailwind CSS -->

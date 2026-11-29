@@ -23,49 +23,58 @@
 
     <!-- Structured Data (JSON-LD) -->
     <script type="application/ld+json">
-    [
-        {
-            "@context": "https://schema.org/",
-            "@type": "Product",
-            "name": "顏料黃128 (PY128) 縮合偶氮黃",
-            "image": [
-                "https://hwashine.tw/images/py128-sample.jpg"
-            ],
-            "description": "顏料黃128 (Pigment Yellow 128) 是一種偶氮縮合類高性能有機顏料，呈現高透明的綠光黃色。具有優異的耐光性、耐候性及耐熱性(240-260℃)，廣泛用於PVC及薄膜。",
-            "brand": {
-                "@type": "Brand",
-                "name": "華翔興業"
-            },
-            "sku": "PY128",
-            "mpn": "20037",
-            "productID": "CAS:79953-85-8",
-            "category": "High Performance Pigments",
-            "additionalProperty": [
-                { "@type": "PropertyValue", "name": "Heat Resistance", "value": "240℃" },
-                { "@type": "PropertyValue", "name": "Light Fastness", "value": "8 (Excellent)" },
-                { "@type": "PropertyValue", "name": "Chemical Class", "value": "Disazo Condensation" }
-            ]
-        },
-        {
-            "@context": "https://schema.org",
-            "@type": "FAQPage",
-            "mainEntity": [{
-                "@type": "Question",
-                "name": "PY128 為什麼適合 PVC？",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "因為 PY128 在 PVC 中具有極佳的抗遷移性和耐熱穩定性，且其高透明度非常適合用於透明 PVC 薄膜、片材及合成皮革，不會發生霧化或色移。"
-                }
-            }, {
-                "@type": "Question",
-                "name": "PY128 可以用於尼龍(PA)嗎？",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "不可以。PY128 的耐熱極限約 250℃，而尼龍 (PA6/PA66) 加工溫度通常在 260-300℃ 且具還原性。用於尼龍請務必選擇 PY192。"
-                }
-            }]
-        }
-    ]
+[
+    {
+        "@context":  "https://schema.org",
+        "@type":  "ChemicalSubstance",
+        "name":  "顏料黃128 (PY128) 縮合偶氮黃",
+        "image":  [
+                      "https://hwashine.tw/images/py128-sample.jpg"
+                  ],
+        "description":  "顏料黃128 (Pigment Yellow 128) 是一種偶氮縮合類高性能有機顏料，呈現高透明的綠光黃色。具有優異的耐光性、耐候性及耐熱性(240-260℃)，廣泛用於PVC及薄膜。",
+        "url":  "https://hwashine.tw/PY128",
+        "identifier":  [
+                           {
+                               "@type":  "PropertyValue",
+                               "name":  "SKU",
+                               "value":  "PY128"
+                           },
+                           {
+                               "@type":  "PropertyValue",
+                               "name":  "MPN / C.I.",
+                               "value":  "20037"
+                           },
+                           {
+                               "@type":  "PropertyValue",
+                               "name":  "Product ID",
+                               "value":  "CAS:79953-85-8"
+                           }
+                       ],
+        "potentialUse":  "High Performance Pigments"
+    },
+    {
+        "@context":  "https://schema.org",
+        "@type":  "FAQPage",
+        "mainEntity":  [
+                           {
+                               "@type":  "Question",
+                               "name":  "PY128 為什麼適合 PVC？",
+                               "acceptedAnswer":  {
+                                                      "@type":  "Answer",
+                                                      "text":  "因為 PY128 在 PVC 中具有極佳的抗遷移性和耐熱穩定性，且其高透明度非常適合用於透明 PVC 薄膜、片材及合成皮革，不會發生霧化或色移。"
+                                                  }
+                           },
+                           {
+                               "@type":  "Question",
+                               "name":  "PY128 可以用於尼龍(PA)嗎？",
+                               "acceptedAnswer":  {
+                                                      "@type":  "Answer",
+                                                      "text":  "不可以。PY128 的耐熱極限約 250℃，而尼龍 (PA6/PA66) 加工溫度通常在 260-300℃ 且具還原性。用於尼龍請務必選擇 PY192。"
+                                                  }
+                           }
+                       ]
+    }
+]
     </script>
 
     <!-- Tailwind CSS -->

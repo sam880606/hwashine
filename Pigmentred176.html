@@ -23,57 +23,58 @@
 
     <!-- Structured Data (JSON-LD) -->
     <script type="application/ld+json">
-    [
-        {
-            "@context": "https://schema.org/",
-            "@type": "Product",
-            "name": "顏料紅176 (PR176) 苯并咪唑酮紅",
-            "image": [
-                "https://hwashine.tw/images/pr176-sample.jpg"
-            ],
-            "description": "顏料紅176 (Pigment Red 176) 是一種苯并咪唑酮類高性能有機顏料，呈現鮮豔的藍光紅色。具有優異的耐熱性、耐溶劑性及耐遷移性，是塑膠與油墨的高端選擇。",
-            "brand": {
-                "@type": "Brand",
-                "name": "華翔興業"
-            },
-            "sku": "PR176",
-            "mpn": "12515",
-            "productID": "CAS:12225-06-8",
-            "category": "High Performance Pigments",
-            "offers": {
-                "@type": "AggregateOffer",
-                "lowPrice": "900",
-                "highPrice": "1100",
-                "priceCurrency": "TWD",
-                "availability": "https://schema.org/InStock",
-                "url": "https://hwashine.tw/Pigmentred176"
-            },
-            "additionalProperty": [
-                { "@type": "PropertyValue", "name": "Heat Resistance", "value": "260℃" },
-                { "@type": "PropertyValue", "name": "Light Fastness", "value": "8" },
-                { "@type": "PropertyValue", "name": "Chemical Class", "value": "Benzimidazolone" }
-            ]
-        },
-        {
-            "@context": "https://schema.org",
-            "@type": "FAQPage",
-            "mainEntity": [{
-                "@type": "Question",
-                "name": "PR176 與 PR185 有什麼不同？",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "主要區別在於「色相」與「應用」。PR176 是明顯的「藍光紅 (Carmine)」，色調較深、較冷，適合調配深紅或紫色；PR185 雖然也是苯并咪唑酮紅，但相對較偏「黃光/亮紅」，色調較暖。"
-                }
-            }, {
-                "@type": "Question",
-                "name": "PR176 適合用於 PVC 嗎？",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "非常適合。PR176 在軟質 PVC 中具有 5 級的抗遷移性，不會發生滲色或噴霜，是高級人造革和電纜護套的理想著色劑。"
-                }
-            }]
-        }
-    ]
+[
+    {
+        "@context":  "https://schema.org",
+        "@type":  "ChemicalSubstance",
+        "name":  "顏料紅176 (PR176) 苯并咪唑酮紅",
+        "image":  [
+                      "https://hwashine.tw/images/pr176-sample.jpg"
+                  ],
+        "description":  "顏料紅176 (Pigment Red 176) 是一種苯并咪唑酮類高性能有機顏料，呈現鮮豔的藍光紅色。具有優異的耐熱性、耐溶劑性及耐遷移性，是塑膠與油墨的高端選擇。",
+        "url":  "https://hwashine.tw/Pigmentred176",
+        "identifier":  [
+                           {
+                               "@type":  "PropertyValue",
+                               "name":  "SKU",
+                               "value":  "PR176"
+                           },
+                           {
+                               "@type":  "PropertyValue",
+                               "name":  "MPN / C.I.",
+                               "value":  "12515"
+                           },
+                           {
+                               "@type":  "PropertyValue",
+                               "name":  "Product ID",
+                               "value":  "CAS:12225-06-8"
+                           }
+                       ],
+        "potentialUse":  "High Performance Pigments"
+    },
+    {
+        "@context":  "https://schema.org",
+        "@type":  "FAQPage",
+        "mainEntity":  [
+                           {
+                               "@type":  "Question",
+                               "name":  "PR176 與 PR185 有什麼不同？",
+                               "acceptedAnswer":  {
+                                                      "@type":  "Answer",
+                                                      "text":  "主要區別在於「色相」與「應用」。PR176 是明顯的「藍光紅 (Carmine)」，色調較深、較冷，適合調配深紅或紫色；PR185 雖然也是苯并咪唑酮紅，但相對較偏「黃光/亮紅」，色調較暖。"
+                                                  }
+                           },
+                           {
+                               "@type":  "Question",
+                               "name":  "PR176 適合用於 PVC 嗎？",
+                               "acceptedAnswer":  {
+                                                      "@type":  "Answer",
+                                                      "text":  "非常適合。PR176 在軟質 PVC 中具有 5 級的抗遷移性，不會發生滲色或噴霜，是高級人造革和電纜護套的理想著色劑。"
+                                                  }
+                           }
+                       ]
+    }
+]
     </script>
 
     <!-- Tailwind CSS -->

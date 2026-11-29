@@ -23,49 +23,58 @@
 
     <!-- Structured Data (JSON-LD) -->
     <script type="application/ld+json">
-    [
-        {
-            "@context": "https://schema.org/",
-            "@type": "Product",
-            "name": "顏料黃180 (PY180) 苯并咪唑酮黃",
-            "image": [
-                "https://hwashine.tw/images/py180-sample.jpg"
-            ],
-            "description": "顏料黃180 (Pigment Yellow 180) 是一種苯并咪唑酮類高性能有機顏料，呈現明亮的綠光黃色。具有優異的耐熱性(290℃)、低翹曲性及環保安全性，廣泛用於食品包裝和工程塑膠。",
-            "brand": {
-                "@type": "Brand",
-                "name": "華翔興業"
-            },
-            "sku": "PY180",
-            "mpn": "21290",
-            "productID": "CAS:77804-81-0",
-            "category": "High Performance Pigments",
-            "additionalProperty": [
-                { "@type": "PropertyValue", "name": "Heat Resistance", "value": "290℃" },
-                { "@type": "PropertyValue", "name": "Light Fastness", "value": "6-7" },
-                { "@type": "PropertyValue", "name": "Chemical Class", "value": "Benzimidazolone" }
-            ]
-        },
-        {
-            "@context": "https://schema.org",
-            "@type": "FAQPage",
-            "mainEntity": [{
-                "@type": "Question",
-                "name": "PY180 適合食品包裝嗎？",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "非常適合。PY180 是苯并咪唑酮類顏料，不含重金屬且符合歐盟 REACH 與 FDA 多項規範，是食品包裝、兒童玩具等對安全性要求較高的產品的首選黃色。"
-                }
-            }, {
-                "@type": "Question",
-                "name": "PY180 與 PY139 的區別？",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "PY180 是綠光黃，耐熱更高 (290℃)，低翹曲，適合 HDPE/PP 注塑；PY139 是紅光黃，耐熱稍低 (250℃)，適合塗料與戶外應用。兩者常互補使用。"
-                }
-            }]
-        }
-    ]
+[
+    {
+        "@context":  "https://schema.org",
+        "@type":  "ChemicalSubstance",
+        "name":  "顏料黃180 (PY180) 苯并咪唑酮黃",
+        "image":  [
+                      "https://hwashine.tw/images/py180-sample.jpg"
+                  ],
+        "description":  "顏料黃180 (Pigment Yellow 180) 是一種苯并咪唑酮類高性能有機顏料，呈現明亮的綠光黃色。具有優異的耐熱性(290℃)、低翹曲性及環保安全性，廣泛用於食品包裝和工程塑膠。",
+        "url":  "https://hwashine.tw/PY180",
+        "identifier":  [
+                           {
+                               "@type":  "PropertyValue",
+                               "name":  "SKU",
+                               "value":  "PY180"
+                           },
+                           {
+                               "@type":  "PropertyValue",
+                               "name":  "MPN / C.I.",
+                               "value":  "21290"
+                           },
+                           {
+                               "@type":  "PropertyValue",
+                               "name":  "Product ID",
+                               "value":  "CAS:77804-81-0"
+                           }
+                       ],
+        "potentialUse":  "High Performance Pigments"
+    },
+    {
+        "@context":  "https://schema.org",
+        "@type":  "FAQPage",
+        "mainEntity":  [
+                           {
+                               "@type":  "Question",
+                               "name":  "PY180 適合食品包裝嗎？",
+                               "acceptedAnswer":  {
+                                                      "@type":  "Answer",
+                                                      "text":  "非常適合。PY180 是苯并咪唑酮類顏料，不含重金屬且符合歐盟 REACH 與 FDA 多項規範，是食品包裝、兒童玩具等對安全性要求較高的產品的首選黃色。"
+                                                  }
+                           },
+                           {
+                               "@type":  "Question",
+                               "name":  "PY180 與 PY139 的區別？",
+                               "acceptedAnswer":  {
+                                                      "@type":  "Answer",
+                                                      "text":  "PY180 是綠光黃，耐熱更高 (290℃)，低翹曲，適合 HDPE/PP 注塑；PY139 是紅光黃，耐熱稍低 (250℃)，適合塗料與戶外應用。兩者常互補使用。"
+                                                  }
+                           }
+                       ]
+    }
+]
     </script>
 
     <!-- Tailwind CSS -->

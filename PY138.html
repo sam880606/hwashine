@@ -23,49 +23,58 @@
 
     <!-- Structured Data (JSON-LD) -->
     <script type="application/ld+json">
-    [
-        {
-            "@context": "https://schema.org/",
-            "@type": "Product",
-            "name": "顏料黃138 (PY138) 喹酞酮黃",
-            "image": [
-                "https://hwashine.tw/images/py138-sample.jpg"
-            ],
-            "description": "顏料黃138 (Pigment Yellow 138) 是一種喹酞酮類高性能有機顏料，呈現鮮豔的綠光黃色。具有優異的耐光性、耐候性及耐熱性(280℃)，且在HDPE中翹曲性低。",
-            "brand": {
-                "@type": "Brand",
-                "name": "華翔興業"
-            },
-            "sku": "PY138",
-            "mpn": "56300",
-            "productID": "CAS:30125-47-4",
-            "category": "High Performance Pigments",
-            "additionalProperty": [
-                { "@type": "PropertyValue", "name": "Heat Resistance", "value": "280℃" },
-                { "@type": "PropertyValue", "name": "Light Fastness", "value": "8 (Excellent)" },
-                { "@type": "PropertyValue", "name": "Chemical Class", "value": "Quinophthalone" }
-            ]
-        },
-        {
-            "@context": "https://schema.org",
-            "@type": "FAQPage",
-            "mainEntity": [{
-                "@type": "Question",
-                "name": "PY138 與 PY128 有什麼區別？",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "兩者皆為綠光黃。PY138 通常具有較好的「遮蓋力」和稍高的「耐熱性 (280℃)」，適合注塑與塗料；PY128 則以「高透明度」著稱，適合薄膜與金屬漆。"
-                }
-            }, {
-                "@type": "Question",
-                "name": "PY138 適合用於戶外嗎？",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "非常適合。PY138 的耐光性與耐候性極佳，長期戶外曝曬不易褪色，常被用於戶外標誌、汽車塗料及戶外塑膠製品。"
-                }
-            }]
-        }
-    ]
+[
+    {
+        "@context":  "https://schema.org",
+        "@type":  "ChemicalSubstance",
+        "name":  "顏料黃138 (PY138) 喹酞酮黃",
+        "image":  [
+                      "https://hwashine.tw/images/py138-sample.jpg"
+                  ],
+        "description":  "顏料黃138 (Pigment Yellow 138) 是一種喹酞酮類高性能有機顏料，呈現鮮豔的綠光黃色。具有優異的耐光性、耐候性及耐熱性(280℃)，且在HDPE中翹曲性低。",
+        "url":  "https://hwashine.tw/PY138",
+        "identifier":  [
+                           {
+                               "@type":  "PropertyValue",
+                               "name":  "SKU",
+                               "value":  "PY138"
+                           },
+                           {
+                               "@type":  "PropertyValue",
+                               "name":  "MPN / C.I.",
+                               "value":  "56300"
+                           },
+                           {
+                               "@type":  "PropertyValue",
+                               "name":  "Product ID",
+                               "value":  "CAS:30125-47-4"
+                           }
+                       ],
+        "potentialUse":  "High Performance Pigments"
+    },
+    {
+        "@context":  "https://schema.org",
+        "@type":  "FAQPage",
+        "mainEntity":  [
+                           {
+                               "@type":  "Question",
+                               "name":  "PY138 與 PY128 有什麼區別？",
+                               "acceptedAnswer":  {
+                                                      "@type":  "Answer",
+                                                      "text":  "兩者皆為綠光黃。PY138 通常具有較好的「遮蓋力」和稍高的「耐熱性 (280℃)」，適合注塑與塗料；PY128 則以「高透明度」著稱，適合薄膜與金屬漆。"
+                                                  }
+                           },
+                           {
+                               "@type":  "Question",
+                               "name":  "PY138 適合用於戶外嗎？",
+                               "acceptedAnswer":  {
+                                                      "@type":  "Answer",
+                                                      "text":  "非常適合。PY138 的耐光性與耐候性極佳，長期戶外曝曬不易褪色，常被用於戶外標誌、汽車塗料及戶外塑膠製品。"
+                                                  }
+                           }
+                       ]
+    }
+]
     </script>
 
     <!-- Tailwind CSS -->
