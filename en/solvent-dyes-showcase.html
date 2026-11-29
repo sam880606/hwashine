@@ -4,95 +4,509 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="icon" href="/favicon.ico" type="image/x-icon">
-  <title>Solvent Dyes Catalog | Polymer-Soluble Dyes for Plastics — Hwa Shine</title>
-  <meta name="description" content="Explore Hwa Shine's full catalog of 35 polymer-soluble solvent dyes (Yellow, Orange, Red, Violet, Blue, Green &amp; Fluorescent) with CAS, C.I. numbers, heat stability, lightfastness, and resin compatibility.">
-
+  <title>Solvent Dyes Catalog | 35 Polymer-Soluble Dyes for Plastics — Hwa Shine</title>
+  <meta name="description" content="Explore Hwa Shine's full catalog of 35 polymer-soluble solvent dyes (Yellow, Orange, Red, Violet, Blue, Green &amp; 7 Fluorescent grades) with verified CAS, C.I. numbers, chemical classes, heat stability, lightfastness, and resin compatibility.">
   <link rel="canonical" href="https://hwashine.tw/en/solvent-dyes-showcase">
   <link rel="alternate" hreflang="zh-Hant" href="https://hwashine.tw/solvent-dyes-showcase">
   <link rel="alternate" hreflang="en" href="https://hwashine.tw/en/solvent-dyes-showcase">
   <link rel="alternate" hreflang="x-default" href="https://hwashine.tw/solvent-dyes-showcase">
+  <meta property="og:title" content="Solvent Dyes Catalog | 35 Polymer-Soluble Dyes for Plastics — Hwa Shine">
+  <meta property="og:description" content="35 polymer-soluble solvent dyes for PS, ABS, SAN, PMMA, PC, PET, and PA6 engineering plastics with interactive shade &amp; resin filtering and comparison table.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://hwashine.tw/en/solvent-dyes-showcase">
+  <meta property="og:image" content="https://hwashine.tw/images/og-brand.jpg">
 
   <script src="https://cdn.tailwindcss.com"></script>
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
   <link rel="stylesheet" href="/assets/css/theme.css">
   <script src="/components.js" defer></script>
-  <meta property="og:title" content="Solvent Dyes Catalog | Polymer-Soluble Dyes for Plastics — Hwa Shine">
-  <meta property="og:image" content="https://hwashine.tw/images/og-brand.jpg">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "CollectionPage",
+        "name": "Solvent Dyes Catalog",
+        "url": "https://hwashine.tw/en/solvent-dyes-showcase",
+        "description": "Catalog of 35 polymer-soluble solvent dyes across Yellow, Orange, Red, Violet, Blue, Green, and Fluorescent series with verified CAS, C.I. numbers, chemical classes, thermal stability, lightfastness, and polymer compatibility.",
+        "inLanguage": "en",
+        "publisher": {
+          "@type": "Organization",
+          "name": "Hwa Shine Co., Ltd.",
+          "url": "https://hwashine.tw/en/"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://hwashine.tw/en/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Catalog",
+            "item": "https://hwashine.tw/en/products"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Solvent Dyes Catalog",
+            "item": "https://hwashine.tw/en/solvent-dyes-showcase"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    .sd-hero-kpis {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.65rem;
+      margin-top: 1.35rem;
+    }
+    .sd-kpi-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding: 0.35rem 0.85rem;
+      border-radius: 999px;
+      background: rgba(15, 23, 42, 0.55);
+      border: 1px solid rgba(56, 189, 248, 0.32);
+      color: #e2e8f0;
+      font-size: 0.82rem;
+      font-weight: 600;
+      backdrop-filter: blur(6px);
+    }
+    .sd-hero-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-top: 1.15rem;
+    }
+    .sd-hero-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding: 0.45rem 0.95rem;
+      border-radius: 8px;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(148, 163, 184, 0.3);
+      color: #f8fafc !important;
+      font-size: 0.84rem;
+      font-weight: 600;
+      text-decoration: none !important;
+      transition: all 0.2s ease;
+    }
+    .sd-hero-link:hover {
+      background: rgba(56, 189, 248, 0.2);
+      border-color: #38bdf8;
+      color: #ffffff !important;
+    }
+
+    /* Filter Panel */
+    .sd-filter-panel {
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 14px;
+      padding: 1.25rem;
+      box-shadow: 0 4px 18px rgba(15, 23, 42, 0.05);
+      margin-bottom: 1.5rem;
+    }
+    .sd-search-input {
+      width: 100%;
+      padding: 0.62rem 2.35rem 0.62rem 2.45rem !important;
+      font-size: 0.92rem;
+      border: 1px solid #cbd5e1 !important;
+      border-radius: 9px !important;
+      background: #f8fafc !important;
+      color: #0f172a !important;
+      transition: all 0.2s ease;
+    }
+    .sd-search-input:focus {
+      background: #ffffff !important;
+      border-color: #0284c7 !important;
+      box-shadow: 0 0 0 3px rgba(2, 132, 199, 0.14);
+    }
+    .sd-select {
+      padding: 0.62rem 0.95rem !important;
+      font-size: 0.9rem;
+      font-weight: 600;
+      border: 1px solid #cbd5e1 !important;
+      border-radius: 9px !important;
+      background: #f8fafc !important;
+      color: #0f172a !important;
+      cursor: pointer;
+    }
+    .sd-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.42rem;
+      padding: 0.4rem 0.85rem;
+      border-radius: 999px;
+      border: 1px solid #cbd5e1;
+      background: #f8fafc;
+      color: #334155;
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.18s ease;
+      white-space: nowrap;
+    }
+    .sd-pill:hover {
+      border-color: #0284c7;
+      color: #0284c7;
+      background: #f0f9ff;
+    }
+    .sd-pill.active {
+      background: #0284c7;
+      border-color: #0284c7;
+      color: #ffffff;
+      box-shadow: 0 3px 10px rgba(2, 132, 199, 0.25);
+    }
+    .sd-pill-count {
+      font-family: var(--hs-font-mono);
+      font-size: 0.72rem;
+      padding: 0.05rem 0.4rem;
+      border-radius: 999px;
+      background: rgba(15, 23, 42, 0.08);
+    }
+    .sd-pill.active .sd-pill-count {
+      background: rgba(255, 255, 255, 0.22);
+      color: #ffffff;
+    }
+    .sd-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      border: 1px solid rgba(15, 23, 42, 0.22);
+      flex-shrink: 0;
+    }
+    .sd-view-toggle {
+      display: inline-flex;
+      background: #f1f5f9;
+      padding: 0.2rem;
+      border-radius: 8px;
+      border: 1px solid #e2e8f0;
+    }
+    .sd-view-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      padding: 0.35rem 0.75rem;
+      border-radius: 6px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: #475569;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .sd-view-btn.active {
+      background: #ffffff;
+      color: #0284c7;
+      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.1);
+    }
+
+    /* Card & Swatch */
+    .dye-card {
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 14px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 2px 10px rgba(15, 23, 42, 0.04);
+      transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+    }
+    .dye-card:hover {
+      transform: translateY(-3px);
+      border-color: rgba(2, 132, 199, 0.45);
+      box-shadow: 0 12px 26px rgba(15, 23, 42, 0.09);
+    }
+    .color-swatch {
+      transition: transform 0.35s ease;
+    }
+    .dye-card:hover .color-swatch {
+      transform: scale(1.04);
+    }
+    .fluorescent-glow {
+      box-shadow: 0 0 10px rgba(147, 51, 234, 0.45);
+      animation: pulse-glow 2.2s infinite;
+    }
+    @keyframes pulse-glow {
+      0%, 100% { box-shadow: 0 0 6px rgba(147, 51, 234, 0.4); }
+      50% { box-shadow: 0 0 14px rgba(147, 51, 234, 0.72); }
+    }
+
+    /* Modal */
+    .modal-content::-webkit-scrollbar { width: 7px; }
+    .modal-content::-webkit-scrollbar-track { background: #f1f5f9; }
+    .modal-content::-webkit-scrollbar-thumb { background: #94a3b8; border-radius: 4px; }
+    .modal-spec-table th {
+      padding: 0.55rem 0.75rem !important;
+      font-size: 0.78rem !important;
+    }
+    .modal-spec-table td {
+      padding: 0.5rem 0.75rem !important;
+      font-size: 0.82rem !important;
+    }
+  </style>
 </head>
 <body class="hs-dark flex flex-col min-h-screen">
 
   <custom-header compact="true"></custom-header>
+
+  <!-- Hero -->
   <section class="hs-hero">
     <div class="hs-hero-inner">
       <div class="hs-hero-badge">SOLVENT DYES CATALOG · 35 GRADES</div>
       <h1>Solvent Dyes Catalog</h1>
-      <p>High-transparency, high-heat-stability polymer-soluble dyes for PS, ABS, PC, PMMA, PET, SAN, and polyamide engineering plastics. Click any grade for full technical parameters.</p>
+      <p>High-transparency, high-heat-stability polymer-soluble dyes across Yellow, Orange, Red, Violet, Blue, Green, and Fluorescent series. All CAS, C.I. numbers, and chemical classes are technically verified—click any grade for full specifications and resin compatibility.</p>
+
+      <div class="sd-hero-kpis">
+        <span class="sd-kpi-pill">35 Stocked Grades</span>
+        <span class="sd-kpi-pill">6 Shade Families · 7 Fluorescent</span>
+        <span class="sd-kpi-pill">Heat Stability Up to 300–350°C</span>
+        <span class="sd-kpi-pill">For PS · ABS · PC · PMMA · PET · PA6</span>
+      </div>
+
+      <div class="sd-hero-links">
+        <a href="/en/contact?type=sample" class="sd-hero-link">Request Lab Sample / TDS →</a>
+        <a href="/en/products" class="sd-hero-link">Full Product Catalog →</a>
+      </div>
     </div>
   </section>
 
-  <!-- Filter Bar -->
-  <div class="bg-white border-b border-slate-200 shadow-sm">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
-      <div class="flex flex-col sm:flex-row gap-3 items-center justify-between">
-        <div class="relative w-full sm:w-96">
-          <input type="text" id="searchInput" placeholder="Search by name, C.I. No., CAS No., or resin (e.g., SY33, PC, Fluorescent)..." class="w-full pl-10 pr-4 py-2 text-sm">
-          <i class="fas fa-search text-slate-400 absolute left-3.5 top-3 text-sm"></i>
+  <!-- Main Content -->
+  <main class="flex-grow max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 w-full">
+
+    <!-- Multi-dimensional Filter Panel -->
+    <section class="sd-filter-panel" aria-label="Solvent dyes filter controls">
+      <div class="flex flex-col md:flex-row gap-3 items-stretch md:items-center justify-between mb-4">
+        <div class="relative flex-1 md:max-w-md">
+          <svg class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg>
+          <input type="text" id="searchInput" placeholder="Search grade (e.g., SY98, S.B. 104), CAS, C.I., chemical class, or Fluorescent..." class="sd-search-input">
+          <button type="button" id="clearSearchBtn" aria-label="Clear search" class="hidden absolute right-2.5 top-1/2 -translate-y-1/2 w-6 h-6 rounded-full bg-slate-200 hover:bg-slate-300 text-slate-600 text-xs font-bold flex items-center justify-center">✕</button>
         </div>
-        <select id="categoryFilter" class="w-full sm:w-auto px-4 py-2 text-sm cursor-pointer">
-          <option value="all">All Color Shades</option>
-          <option value="Yellow">Yellow Series</option>
-          <option value="Orange">Orange Series</option>
-          <option value="Red">Red Series</option>
-          <option value="Violet">Violet Series</option>
-          <option value="Blue">Blue Series</option>
-          <option value="Green">Green Series</option>
-          <option value="Fluorescent">Fluorescent Only</option>
-        </select>
+
+        <div class="flex flex-wrap items-center gap-2.5">
+          <label for="resinFilter" class="text-xs font-bold text-slate-500 uppercase tracking-wider">Compatible Resin</label>
+          <select id="resinFilter" class="sd-select">
+            <option value="all">All Resins</option>
+            <option value="PS">PS (Polystyrene)</option>
+            <option value="ABS">ABS</option>
+            <option value="SAN">SAN / AS</option>
+            <option value="PMMA">PMMA (Acrylic)</option>
+            <option value="PC">PC (Polycarbonate)</option>
+            <option value="PET">PET (Polyester / Fiber)</option>
+            <option value="PA6">PA6 / PA6.6 (Polyamide)</option>
+            <option value="PBT">PBT</option>
+            <option value="PVC-R">PVC-R (Rigid PVC)</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Color Shade Pills -->
+      <div id="categoryPills" class="flex flex-wrap items-center gap-2 pb-4 border-b border-slate-100" role="group" aria-label="Color shade filter">
+        <button type="button" data-cat="all" class="sd-pill active">All Shades <span class="sd-pill-count" data-count="all">35</span></button>
+        <button type="button" data-cat="Yellow" class="sd-pill"><span class="sd-dot" style="background:#F7D643"></span>Yellow <span class="sd-pill-count" data-count="Yellow">6</span></button>
+        <button type="button" data-cat="Orange" class="sd-pill"><span class="sd-dot" style="background:#eb8300"></span>Orange <span class="sd-pill-count" data-count="Orange">3</span></button>
+        <button type="button" data-cat="Red" class="sd-pill"><span class="sd-dot" style="background:#d32106"></span>Red <span class="sd-pill-count" data-count="Red">11</span></button>
+        <button type="button" data-cat="Violet" class="sd-pill"><span class="sd-dot" style="background:#57006d"></span>Violet <span class="sd-pill-count" data-count="Violet">4</span></button>
+        <button type="button" data-cat="Blue" class="sd-pill"><span class="sd-dot" style="background:#003884"></span>Blue <span class="sd-pill-count" data-count="Blue">8</span></button>
+        <button type="button" data-cat="Green" class="sd-pill"><span class="sd-dot" style="background:#008359"></span>Green <span class="sd-pill-count" data-count="Green">3</span></button>
+        <button type="button" data-cat="Fluorescent" class="sd-pill"><span class="sd-dot" style="background:linear-gradient(135deg,#F4FF09,#f6004e)"></span>Fluorescent <span class="sd-pill-count" data-count="Fluorescent">7</span></button>
+      </div>
+
+      <!-- Result Summary + View Switcher -->
+      <div class="flex flex-wrap items-center justify-between gap-3 pt-3.5">
+        <div class="flex items-center gap-3 text-sm text-slate-600">
+          <span id="countBar" class="font-medium">Showing <strong class="text-sky-700 font-mono">35</strong> / 35 solvent dyes</span>
+          <button type="button" id="resetFiltersBtn" class="hidden text-xs font-semibold text-sky-700 hover:text-sky-900 underline underline-offset-2">Reset filters</button>
+        </div>
+
+        <div class="sd-view-toggle" role="group" aria-label="View mode toggle">
+          <button type="button" id="btnGridView" class="sd-view-btn active">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2V6zm10 0a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2V6zM4 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2v-2zm10 0a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2v-2z"></path></svg>
+            Grid View
+          </button>
+          <button type="button" id="btnTableView" class="sd-view-btn">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 10h18M3 14h18m-9-4v8m-7 0h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z"></path></svg>
+            Spec Table
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Card Grid -->
+    <div id="productGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6"></div>
+
+    <!-- Comparison Table Container -->
+    <div id="tableContainer" class="hidden bg-white rounded-xl border border-slate-200 shadow-sm overflow-hidden">
+      <div class="hs-table-scroll">
+        <table class="min-w-full text-sm">
+          <thead>
+            <tr>
+              <th>Grade &amp; Name</th>
+              <th>Chemical Class</th>
+              <th>CAS No.</th>
+              <th>C.I. No.</th>
+              <th>Heat Stability</th>
+              <th>Lightfastness</th>
+              <th>Resin Compatibility</th>
+              <th class="text-right">Action</th>
+            </tr>
+          </thead>
+          <tbody id="dyesTableBody"></tbody>
+        </table>
       </div>
     </div>
-  </div>
 
-  <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 w-full">
-    <div id="countBar" class="text-sm text-slate-500 mb-5 font-mono">Showing 35 solvent dyes</div>
-    <div id="productGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6"></div>
+    <!-- No Results -->
+    <div id="noResults" class="hidden text-center py-14 bg-white rounded-xl border border-dashed border-slate-300 mt-4">
+      <svg class="w-14 h-14 text-slate-300 mx-auto mb-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.172 16.172a4 4 0 015.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+      <h3 class="text-lg font-bold text-slate-700">No matching solvent dyes found</h3>
+      <p class="text-sm text-slate-500 mt-1 mb-4">Try another keyword, CAS number, or reset the shade and resin filters.</p>
+      <button type="button" onclick="resetAllFilters()" class="hs-btn hs-btn-primary text-sm">Show All 35 Dyes</button>
+    </div>
+
+    <!-- Selection Guidelines & Legal Disclaimer -->
+    <section class="mt-12 grid grid-cols-1 lg:grid-cols-2 gap-6" aria-label="Processing guidelines and legal disclaimer">
+      <div class="hs-card p-6">
+        <h2 class="text-lg font-bold text-slate-900 mb-3 flex items-center gap-2">
+          <span class="inline-block w-1.5 h-5 rounded bg-sky-600"></span>
+          Selection &amp; Processing Guidelines
+        </h2>
+        <ul class="space-y-2.5 text-sm text-slate-600 leading-relaxed">
+          <li><strong>Polymer Scope &amp; Restrictions:</strong> Solvent dyes dissolve molecularly in amorphous and polyester/polyamide resins (<strong>PS, ABS, SAN, PMMA, PC, PET, PA6</strong>) for crystal-clear coloration. They are <strong>not recommended for polyolefins (PE, PP) or plasticized PVC</strong> due to migration and blooming risks.</li>
+          <li><strong>Recommended Dosage &amp; Packaging:</strong> Typical loadings are <strong>0.02%–0.10%</strong> for transparent shades and <strong>0.10%–0.50%</strong> with TiO₂ for opaque finishes (dependent on wall thickness). Standard packaging is <strong>25 kg</strong>; lab samples, TDS, and batch COA are available upon request.</li>
+          <li><strong>Technical Assistance:</strong> Need shade matching across PC, PMMA optical lenses, or PET spin-dyeing? Contact our technical team via <a href="/en/contact" class="font-semibold underline">Inquiry &amp; Sample Request</a>.</li>
+        </ul>
+      </div>
+
+      <div class="hs-card p-6 bg-slate-50/70">
+        <h2 class="text-lg font-bold text-slate-900 mb-3 flex items-center gap-2">
+          <span class="inline-block w-1.5 h-5 rounded bg-amber-600"></span>
+          Legal &amp; Technical Disclaimer
+        </h2>
+        <div class="space-y-2.5 text-xs text-slate-600 leading-relaxed">
+          <p><strong>Reference Data Notice:</strong> Heat stability, lightfastness (Blue Wool Scale 1–8), migration resistance, melting point, and CAS/C.I. identifiers are compiled from standardized laboratory test methods and literature as technical reference values only, and do not constitute an express or implied warranty of fitness for a particular end use.</p>
+          <p><strong>On-Screen Color Swatches:</strong> HEX swatches displayed on screen are approximate visual guides. Actual shade and clarity vary by base resin, TiO₂ reduction, dwell time, and processing temperature; always confirm color via physical molding trials.</p>
+          <p><strong>Regulatory Compliance Verification:</strong> Suitability for regulated applications (including food contact, toy safety, automotive, and RoHS/REACH) must be verified by the buyer against batch-specific COA/TDS documentation and production validation.</p>
+        </div>
+      </div>
+    </section>
+
   </main>
 
   <!-- Detail Modal -->
-  <div id="productModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-900/75 backdrop-blur-sm p-4" onclick="closeModal()">
-    <div class="bg-white rounded-2xl max-w-2xl w-full overflow-hidden shadow-2xl border border-slate-200" onclick="event.stopPropagation()">
-      <div id="modalBanner" class="h-24 relative flex items-start justify-end p-4">
-        <button type="button" onclick="closeModal()" class="w-9 h-9 rounded-full bg-white/90 text-slate-800 hover:bg-white shadow flex items-center justify-center font-bold">✕</button>
-      </div>
-      <div class="p-6 md:p-8 grid grid-cols-1 md:grid-cols-5 gap-6">
-        <div class="md:col-span-2 md:border-r md:border-slate-200 md:pr-5 space-y-3">
-          <div>
-            <h2 id="modalTitle" class="text-xl font-bold text-slate-900 m-0"></h2>
-            <div id="modalCode" class="text-sm font-mono text-sky-700 font-semibold mt-0.5"></div>
+  <div id="productModal" class="fixed inset-0 z-50 hidden" aria-labelledby="modalTitle" role="dialog" aria-modal="true">
+    <div class="fixed inset-0 bg-slate-900/75 transition-opacity backdrop-blur-sm" onclick="closeModal()"></div>
+
+    <div class="fixed inset-0 z-10 overflow-y-auto p-4 sm:p-6 flex items-center justify-center" onclick="closeModal()">
+      <div class="relative transform overflow-hidden rounded-2xl bg-white text-left shadow-2xl transition-all w-full max-w-3xl border border-slate-200" onclick="event.stopPropagation()">
+
+        <!-- Banner -->
+        <div id="modalBanner" class="h-24 w-full relative">
+          <div class="absolute inset-0 bg-gradient-to-t from-slate-950/55 via-slate-900/15 to-transparent"></div>
+          <div id="modalFluorescentTag" class="hidden absolute top-4 left-5 bg-purple-600 text-white text-xs px-3 py-1 rounded-full shadow-md z-10 font-bold tracking-wide border border-purple-300 fluorescent-glow">
+            Fluorescent
           </div>
-          <div class="text-xs space-y-2 pt-2">
-            <div><span class="text-slate-400 uppercase font-bold block">C.I. No.</span><span id="modalCI" class="font-mono text-slate-800 font-semibold"></span></div>
-            <div><span class="text-slate-400 uppercase font-bold block">CAS No.</span><span id="modalCAS" class="font-mono text-slate-800 font-semibold"></span></div>
-            <div><span class="text-slate-400 uppercase font-bold block">Chemical Class</span><span id="modalClass" class="text-slate-800 font-semibold"></span></div>
-          </div>
-          <div class="pt-3">
-            <a id="modalInquiry" href="/en/contact" class="hs-btn hs-btn-primary w-full py-2.5 text-sm">
-              <i class="fas fa-envelope"></i> Request Sample / TDS
-            </a>
-          </div>
+          <div id="modalHeaderCode" class="absolute bottom-3 left-5 text-white font-mono text-sm font-bold tracking-wide drop-shadow z-10"></div>
+          <button type="button" onclick="closeModal()" aria-label="Close modal" class="w-9 h-9 rounded-full bg-white/95 text-slate-800 hover:bg-white shadow-md flex items-center justify-center font-bold absolute top-3.5 right-4 z-10">
+            ✕
+          </button>
         </div>
-        <div class="md:col-span-3 space-y-5">
-          <div>
-            <h3 class="text-sm font-bold text-slate-900 mb-3"><i class="fas fa-flask text-sky-600 mr-1.5"></i>Technical Parameters</h3>
-            <div class="grid grid-cols-2 gap-3 bg-slate-50 p-4 rounded-xl border border-slate-200 text-sm">
-              <div><span class="text-xs text-slate-500 block">Heat Stability</span><strong id="modalHeat" class="font-mono text-slate-900"></strong></div>
-              <div><span class="text-xs text-slate-500 block">Light Fastness</span><strong id="modalLight" class="font-mono text-slate-900"></strong></div>
-              <div><span class="text-xs text-slate-500 block">Melting Point</span><strong id="modalMelt" class="font-mono text-slate-900"></strong></div>
-              <div><span class="text-xs text-slate-500 block">Migration</span><strong id="modalMig" class="font-mono text-slate-900"></strong></div>
+
+        <div class="p-6 md:p-7 modal-content max-h-[80vh] overflow-y-auto">
+          <div class="flex flex-col md:flex-row gap-6">
+
+            <!-- Left Column -->
+            <div class="md:w-[37%] border-b md:border-b-0 md:border-r border-slate-200 pb-6 md:pb-0 md:pr-6 flex flex-col">
+              <h2 id="modalTitle" class="text-2xl font-bold text-slate-900 mb-0.5"></h2>
+              <p id="modalCode" class="text-base font-mono text-sky-700 font-bold mb-4"></p>
+
+              <div class="space-y-3 text-sm">
+                <div>
+                  <span class="block text-[11px] font-bold text-slate-400 uppercase tracking-wider">C.I. No.</span>
+                  <span id="modalCI" class="font-mono text-slate-800 font-semibold"></span>
+                </div>
+                <div>
+                  <span class="block text-[11px] font-bold text-slate-400 uppercase tracking-wider">CAS No.</span>
+                  <span id="modalCAS" class="font-mono text-slate-800 font-semibold"></span>
+                  <div id="modalAltCASWrapper" class="hidden text-xs text-slate-500 font-mono mt-0.5"></div>
+                </div>
+                <div id="modalECWrapper" class="hidden">
+                  <span class="block text-[11px] font-bold text-slate-400 uppercase tracking-wider">EC / EINECS No.</span>
+                  <span id="modalEC" class="font-mono text-slate-700 font-medium"></span>
+                </div>
+                <div>
+                  <span class="block text-[11px] font-bold text-slate-400 uppercase tracking-wider">Chemical Class</span>
+                  <span id="modalClass" class="inline-block mt-0.5 px-2.5 py-0.5 rounded bg-sky-50 text-sky-800 border border-sky-200 text-xs font-semibold"></span>
+                </div>
+                <div id="modalAppsWrapper">
+                  <span class="block text-[11px] font-bold text-slate-400 uppercase tracking-wider mb-1">Key Applications</span>
+                  <ul id="modalApps" class="space-y-1 text-xs text-slate-600 list-disc pl-4"></ul>
+                </div>
+              </div>
+
+              <div class="mt-6 pt-4 border-t border-slate-100 space-y-2.5 mt-auto">
+                <a id="modalInquiry" href="/en/contact" class="hs-btn hs-btn-primary w-full py-2.5 text-sm">
+                  Request Sample / TDS
+                </a>
+                <a id="modalDetailLink" href="#" class="hidden hs-btn hs-btn-outline w-full py-2 text-xs">
+                  Technical Report (ZH) →
+                </a>
+              </div>
             </div>
-          </div>
-          <div>
-            <h3 class="text-sm font-bold text-slate-900 mb-2"><i class="fas fa-check-circle text-emerald-600 mr-1.5"></i>Resin Compatibility</h3>
-            <div id="modalResins" class="flex flex-wrap gap-1.5"></div>
+
+            <!-- Right Column -->
+            <div class="md:w-[63%] space-y-5">
+              <div>
+                <h3 class="text-base font-bold text-slate-900 mb-3 flex items-center gap-2">
+                  <svg class="w-5 h-5 text-sky-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.384-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"></path></svg>
+                  Technical Parameters
+                </h3>
+                <div class="grid grid-cols-2 gap-3 bg-slate-50 p-4 rounded-xl border border-slate-200">
+                  <div>
+                    <span class="text-xs text-slate-500 block">Heat Stability</span>
+                    <strong id="modalHeat" class="font-mono text-slate-900 text-sm"></strong>
+                  </div>
+                  <div>
+                    <span class="text-xs text-slate-500 block">Light Fastness</span>
+                    <strong id="modalLight" class="font-mono text-slate-900 text-sm"></strong>
+                  </div>
+                  <div id="modalMeltingWrapper" class="hidden">
+                    <span class="text-xs text-slate-500 block">Melting Point</span>
+                    <strong id="modalMelt" class="font-mono text-slate-900 text-sm"></strong>
+                  </div>
+                  <div id="modalMigrationWrapper" class="hidden">
+                    <span class="text-xs text-slate-500 block">Migration Resistance</span>
+                    <strong id="modalMig" class="font-mono text-slate-900 text-sm"></strong>
+                  </div>
+                </div>
+              </div>
+
+              <div>
+                <h3 class="text-base font-bold text-slate-900 mb-2.5 flex items-center gap-2">
+                  <svg class="w-5 h-5 text-emerald-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                  Resin Compatibility
+                </h3>
+                <div id="modalResins" class="flex flex-wrap gap-2"></div>
+              </div>
+
+              <div id="complexDataArea" class="space-y-4"></div>
+
+              <p class="text-[11px] text-slate-400 border-t border-slate-100 pt-3">
+                Note: Values above are laboratory reference guidelines. Performance may vary by resin grade, dwell time, and formulation; validate in production trials prior to scale-up.
+              </p>
+            </div>
+
           </div>
         </div>
       </div>
@@ -103,723 +517,1330 @@
 
   <script>
     const allDyes = [
-            // Solvent Yellow (SY)
-            {
-                name: '溶劑黃 98', code: 'S.Y. 98', color: '#F4FF09',
-                is_fluorescent: true, // Verified
-                common_name_en: 'Solvent Yellow 98',
-                colour_index_no: 'C.I. 56238', 
-                cas_no: '12671-74-8',
-                chemical_class: 'Monoazo',
-                heat_stability: '300°C (PS)', 
-                heat_stability_test: 'Tested at Transparent (0.05%) and Reduction (0.2%+1.0%TiO2) concentrations',
-                heat_stability_data: [
-                    { polymer: 'PS', temp: '300' },
-                    { polymer: 'ABS', temp: '300' },
-                    { polymer: 'PC', temp: '340' },
-                    { polymer: 'PET', temp: '300' }
-                ],
-                light_fastness: '7 (PS)', 
-                light_fastness_test: 'Tested at Transparent (0.05%) and Reduction (0.2%+1.0%TiO2) concentrations',
-                light_fastness_data: {
-                    PS: { 'Transparent (0.05%)': '7', 'Reduction (0.2%+1.0%TiO₂)': '4-5' },
-                    ABS: { 'Transparent (0.05%)': '5-6', 'Reduction (0.2%+1.0%TiO₂)': '3' },
-                    PC: { 'Transparent (0.05%)': '7-8', 'Reduction (0.2%+1.0%TiO₂)': '6' },
-                    PET: { 'Transparent (0.05%)': '7', 'Reduction (0.2%+1.0%TiO₂)': '7' },
-                    'PVC-R': { 'Transparent (0.05%)': '7', 'Reduction (0.2%+1.0%TiO₂)': '5-6' }
-                },
-                compatible_polymers: [
-                    { polymer: 'PVC-R', status: 'recommended' },
-                    { polymer: 'LDPE', status: 'not recommended' },
-                    { polymer: 'HDPE', status: 'not recommended' },
-                    { polymer: 'PP', status: 'not recommended' },
-                    { polymer: 'PS', status: 'recommended' },
-                    { polymer: 'ABS', status: 'recommended' },
-                    { polymer: 'PA6', status: 'recommended' },
-                    { polymer: 'PC', status: 'recommended' },
-                    { polymer: 'PMMA', status: 'recommended' },
-                    { polymer: 'PET', status: 'recommended' }, 
-                    { polymer: 'SAN', status: 'recommended' }, 
-                    { polymer: 'Rubber', status: 'not recommended' },
-                    { polymer: 'POM', status: 'not recommended' }
-                ],
-                applications: ['General plastics coloring', 'Masterbatches'],
-                inquiry_link: 'https://hwashine.tw/contact'
-            },
-            {
-                name: '溶劑黃 33', code: 'S.Y. 33', color: '#E3E64D',
-                common_name_en: 'Solvent Yellow 33',
-                colour_index_no: 'C.I. 47000', 
-                cas_no: '8003-22-3',
-                ec_no: '232-318-2',
-                chemical_class: 'Quinoline', 
-                physical_properties: 'Yellow powder, greenish yellow light. Soluble in sulfuric acid, DMF and pyridine, hardly soluble in ethanol, insoluble in water.', 
-                melting_point: '230°C', 
-                bulk_density: '0.21g/ml', 
-                heat_stability: '280°C', 
-                light_fastness: '7', 
-                migration_resistance: '4-5', 
-                metal_content: 'Total <200ppm (Fe<100, As<4, Ba<4, Cr<3, Hg<0.05, Zn<10, Pb<1, Se<4, Sb<4, Cd<0.05 ppm)',
-                compatible_polymers: [ 
-                    { polymer: 'PS', status: 'recommended' },
-                    { polymer: 'ABS', status: 'recommended' },
-                    { polymer: 'PC', status: 'recommended' },
-                    { polymer: 'PMMA', status: 'recommended' },
-                    { polymer: 'PET', status: 'recommended' },
-                    { polymer: 'SAN', status: 'recommended' },
-                    { polymer: 'Polyester Fiber', status: 'recommended' } 
-                ],
-                applications: ['Coloring of PS, ABS, PC, PMMA, PET, SAN and other resins', 'Dyeing of polyester superfine fibers', 'Used as solvent dye'], 
-                inquiry_link: 'https://hwashine.tw/contact'
-            },
-            {
-                name: '溶劑黃 147', code: 'S.Y. 147', color: '#E2DD4C',
-                common_name_en: 'Solvent Yellow 147', colour_index_no: 'C.I. Not Available', cas_no: '4118-16-5',
-                heat_stability: '300°C', light_fastness: '6-7',
-                compatible_polymers: [
-                    { polymer: 'PS', status: 'recommended' },
-                    { polymer: 'ABS', status: 'recommended' },
-                    { polymer: 'SAN', status: 'recommended' },
-                    { polymer: 'PMMA', status: 'recommended' },
-                    { polymer: 'PC', status: 'recommended' }
-                ],
-                applications: ['General plastics'],
-                inquiry_link: 'https://hwashine.tw/contact'
-            },
-            {
-                name: '溶劑黃 114', code: 'S.Y. 114', color: '#FEF93D',
-                common_name_en: 'Solvent Yellow 114', colour_index_no: 'C.I. 47020', cas_no: '7576-65-0',
-                heat_stability: '300°C', light_fastness: '7-8',
-                compatible_polymers: [
-                    { polymer: 'PS', status: 'recommended' },
-                    { polymer: 'ABS', status: 'recommended' },
-                    { polymer: 'SAN', status: 'recommended' },
-                    { polymer: 'PMMA', status: 'recommended' },
-                    { polymer: 'PET', status: 'recommended' },
-                    { polymer: 'PC', status: 'recommended' }
-                ],
-                applications: ['General plastics', 'Transparent applications'],
-                inquiry_link: 'https://hwashine.tw/contact'
-            },
-            {
-                name: '溶劑黃 163', code: 'S.Y. 163', color: '#F7D643',
-                common_name_en: 'Solvent Yellow 163',
-                colour_index_no: 'C.I. 58840',
-                cas_no: '13676-91-0',
-                ec_no: 'Not Available', 
-                chemical_class: 'Anthrapyridone',
-                heat_stability: '300°C (General)',
-                heat_stability_test: 'Typical values in common polymers',
-                heat_stability_data: [ 
-                    { polymer: 'PS', temp: '300' },
-                    { polymer: 'ABS', temp: '300' },
-                    { polymer: 'PC', temp: '300' },
-                    { polymer: 'PMMA', temp: '300' },
-                    { polymer: 'PET', temp: '300' },
-                    { polymer: 'PBT', temp: '300' }
-                ],
-                light_fastness: '7-8',
-                light_fastness_test: 'Typical values in common polymers (PET Fiber Lightfastness: 8)',
-                light_fastness_data: { 
-                    PS: { 'Rating': '7-8' },
-                    ABS: { 'Rating': '8' },
-                    PC: { 'Rating': '8' },
-                    PMMA: { 'Rating': '8' },
-                    PET: { 'Rating': '8' }
-                },
-                migration_resistance: 'Good',
-                compatible_polymers: [ 
-                    { polymer: 'PS', status: 'recommended' },
-                    { polymer: 'ABS', status: 'recommended' },
-                    { polymer: 'SAN', status: 'recommended' },
-                    { polymer: 'PMMA', status: 'recommended' },
-                    { polymer: 'PET', status: 'recommended' },
-                    { polymer: 'PC', status: 'recommended' } 
-                ],
-                applications: ['High-performance plastics', 'Automotive parts', 'PET fiber coloring'],
-                inquiry_link: 'https://hwashine.tw/contact'
-            },
-            {
-                name: '溶劑黃 160:1', code: 'S.Y. 160:1', color: '#F4FF09',
-                is_fluorescent: true, // Verified
-                common_name_en: 'Solvent Yellow 160:1', colour_index_no: 'C.I. Not Available', cas_no: '35773-43-4',
-                heat_stability: '300°C', light_fastness: '7-8',
-                compatible_polymers: [
-                    { polymer: 'PS', status: 'recommended' },
-                    { polymer: 'ABS', status: 'recommended' },
-                    { polymer: 'SAN', status: 'recommended' },
-                    { polymer: 'PMMA', status: 'recommended' },
-                    { polymer: 'PET', status: 'recommended' },
-                    { polymer: 'PC', status: 'recommended' }
-                  ],
-                applications: ['Engineering plastics', 'Polyester coloring'],
-                inquiry_link: 'https://hwashine.tw/contact'
-            },
-            {
-                name: '溶劑綠 3', code: 'S.G. 3', color: '#003549',
-                common_name_en: 'Solvent Green 3', colour_index_no: 'C.I. 61565', cas_no: '128-80-3',
-                heat_stability: '300°C', light_fastness: '7-8',
-                compatible_polymers: [
-                    { polymer: 'PS', status: 'recommended' },
-                    { polymer: 'ABS', status: 'recommended' },
-                    { polymer: 'SAN', status: 'recommended' },
-                    { polymer: 'PMMA', status: 'recommended' },
-                    { polymer: 'PET', status: 'recommended' },
-                    { polymer: 'PC', status: 'recommended' }
-                ],
-                applications: ['General plastics', 'Fuel marking'],
-                inquiry_link: 'https://hwashine.tw/contact'
-            },
-            {
-                name: '溶劑綠 5', code: 'S.G. 5', color: '#deeb00',
-                is_fluorescent: true, // Verified
-                common_name_en: 'Solvent Green 5', colour_index_no: 'C.I. 59075', cas_no: '2744-50-5',
-                heat_stability: '300°C', light_fastness: '5-6',
-                compatible_polymers: [
-                    { polymer: 'PS', status: 'recommended' },
-                    { polymer: 'ABS', status: 'recommended' },
-                    { polymer: 'SAN', status: 'recommended' },
-                    { polymer: 'PMMA', status: 'recommended' },
-                    { polymer: 'PET', status: 'recommended' },
-                    { polymer: 'PC', status: 'recommended' }
-                ],
-                applications: ['Fluorescent applications', 'Marking'],
-                inquiry_link: 'https://hwashine.tw/contact'
-            },
-            {
-                name: '溶劑綠 28', code: 'S.G. 28', color: '#008359',
-                common_name_en: 'Solvent Green 28', colour_index_no: 'C.I. 625580', cas_no: '71839-01-5',
-                heat_stability: '300°C', light_fastness: '7-8',
-                compatible_polymers: [
-                    { polymer: 'PS', status: 'recommended' },
-                    { polymer: 'ABS', status: 'recommended' },
-                    { polymer: 'SAN', status: 'recommended' },
-                    { polymer: 'PMMA', status: 'recommended' },
-                    { polymer: 'PET', status: 'recommended' },
-                    { polymer: 'PC', status: 'recommended' }
-                ],
-                applications: ['Spin dyeing', 'High-performance applications'],
-                inquiry_link: 'https://hwashine.tw/contact'
-            },
-            {
-                name: '溶劑橙 60', code: 'S.O. 60', color: '#eb8300',
-                common_name_en: 'Solvent Orange 60', colour_index_no: 'C.I. 564100', cas_no: '6925-69-5',
-                applications: ['Engineering plastics', 'High temp applications', 'Transparent and opaque dyeing of PS, SAN, PMMA, PC, PA6 and PA6.6'],
-                inquiry_link: 'https://hwashine.tw/contact',
-                related_info_link: 'https://hwashine.tw/SO60', 
-                heat_stability: '300°C (PS)',
-                heat_stability_test: 'in °C at 1/3 standard depth with 1% TiO₂ (ABS 4% TiO₂, and PS 2% TiO₂) evaluated accoding to DIN EN 12877',
-                heat_stability_data: [
-                    { polymer: 'PS', temp: '300' },
-                    { polymer: 'SAN', temp: '280' },
-                    { polymer: 'ABS', temp: '280' },
-                    { polymer: 'PMMA', temp: '300' },
-                    { polymer: 'PC', temp: '350' },
-                    { polymer: 'PA6', temp: '300' },
-                    { polymer: 'PET', temp: '290' },
-                    { polymer: 'PBT', temp: '280' } 
-                ],
-                light_fastness: '7-8',
-                light_fastness_test: '1/3 standard depth with 1% TiO₂ (PS with 2% TiO₂) accoding to DIN EN ISO 4892-2',
-                light_fastness_data: { 
-                    PC: { '染料 (%)': '0.155', 'Opaque 1.0% TiO₂': '7', 'Transp.': '7-8' },
-                    PS: { '染料 (%)': '0.280', 'Opaque 2.0% TiO₂': '6', 'Transp.': '7-8' },
-                    PMMA: { '染料 (%)': '0.155', 'Opaque 1.0% TiO₂': '6', 'Transp.': '7-8' }
-                },
-                compatible_polymers: [
-                    { polymer: 'PS', status: 'recommended' },
-                    { polymer: 'SAN', status: 'recommended' },
-                    { polymer: 'ABS', status: 'recommended' },
-                    { polymer: 'PMMA', status: 'recommended' },
-                    { polymer: 'PC', status: 'recommended' },
-                    { polymer: 'PA6', status: 'recommended' },
-                    { polymer: 'PET', status: 'recommended' },
-                    { polymer: 'PBT', status: 'recommended' } 
-                ]
-            },
-            {
-                name: '溶劑橙 107', code: 'S.O. 107', color: '#dc3e00',
-                common_name_en: 'Solvent Orange 107', colour_index_no: 'C.I. Not Available', cas_no: '185766-20-5',
-                heat_stability: '300°C', light_fastness: '7-8',
-                compatible_polymers: [
-                    { polymer: 'PS', status: 'recommended' },
-                    { polymer: 'SAN', status: 'recommended' },
-                    { polymer: 'ABS', status: 'recommended' },
-                    { polymer: 'PMMA', status: 'recommended' },
-                    { polymer: 'PC', status: 'recommended' },
-                    { polymer: 'PET', status: 'recommended' },
-                ],
-                applications: ['Spin dyeing', 'Specialty polymers'],
-                inquiry_link: 'https://hwashine.tw/contact'
-            },
-            {
-                name: '溶劑橙 63', code: 'S.O. 63', color: '#ff6300',
-                is_fluorescent: true, // Verified
-                common_name_en: 'Solvent Orange 63', colour_index_no: 'C.I. 68550', cas_no: '16294-75-0',
-                heat_stability: '280°C', light_fastness: '7-8',
-                compatible_polymers: [
-                    { polymer: 'PS', status: 'recommended' },
-                    { polymer: 'SAN', status: 'recommended' },
-                    { polymer: 'ABS', status: 'recommended' },
-                    { polymer: 'PMMA', status: 'recommended' },
-                    { polymer: 'PC', status: 'recommended' },
-                    { polymer: 'PA6', status: 'recommended' },
-                    { polymer: 'PET', status: 'recommended' },
-                    { polymer: 'PBT', status: 'recommended' }
-                ],
-                applications: ['General plastics', 'Bright shades'],
-                inquiry_link: 'https://hwashine.tw/contact'
-            },
-            {
-                name: '溶劑紅 197', code: 'S.R. 197', color: '#fe121a',
-                is_fluorescent: true, // Verified
-                common_name_en: 'Solvent Red 197', colour_index_no: 'C.I. 50370:1', cas_no: '52372-39-1',
-                heat_stability: '300°C', light_fastness: '7-8',
-                compatible_polymers: [
-                    { polymer: 'PS', status: 'recommended' },
-                    { polymer: 'SAN', status: 'recommended' },
-                    { polymer: 'ABS', status: 'recommended' },
-                    { polymer: 'PMMA', status: 'recommended' },
-                    { polymer: 'PC', status: 'recommended' },
-                    { polymer: 'PET', status: 'recommended' }
-                ],
-                applications: ['General plastics', 'Coatings'],
-                inquiry_link: 'https://hwashine.tw/contact'
-            },
-            {
-                name: '溶劑紅 149', code: 'S.R. 149', color: '#f6004e',
-                is_fluorescent: true, // Verified
-                common_name_en: 'Solvent Red 149', colour_index_no: 'C.I. 674700', cas_no: '71902-18-6',
-                heat_stability: '290°C', light_fastness: '6-7',
-                compatible_polymers: [
-                    { polymer: 'PS', status: 'recommended' },
-                    { polymer: 'SAN', status: 'recommended' },
-                    { polymer: 'ABS', status: 'recommended' },
-                    { polymer: 'PMMA', status: 'recommended' },
-                    { polymer: 'PC', status: 'recommended' },
-                    { polymer: 'PA6', status: 'recommended' },
-                    { polymer: 'PET', status: 'recommended' },
-                    { polymer: 'PBT', status: 'recommended' }
-                ],
-                applications: ['Fluorescent red applications'],
-                inquiry_link: 'https://hwashine.tw/contact'
-            },
-            {
-                name: '溶劑紅 196', code: 'S.R. 196', color: '#E52B50',
-                is_fluorescent: true, // Verified
-                common_name_en: 'Solvent Red 196', colour_index_no: 'C.I. 503745', cas_no: '52372-36-8',
-                heat_stability: '300°C', light_fastness: '7-8',
-                compatible_polymers: [
-                    { polymer: 'PS', status: 'recommended' },
-                    { polymer: 'SAN', status: 'recommended' },
-                    { polymer: 'ABS', status: 'recommended' },
-                    { polymer: 'PMMA', status: 'recommended' },
-                    { polymer: 'PC', status: 'recommended' },
-                    { polymer: 'PET', status: 'recommended' },
-                    ],
-                applications: ['General plastics'],
-                inquiry_link: 'https://hwashine.tw/contact'
-            },
-            {
-                name: '溶劑紅 111', code: 'S.R. 111', color: '#de3415',
-                common_name_en: 'Solvent Red 111', colour_index_no: 'C.I. 60505', cas_no: '82-38-2',
-                heat_stability: '280°C', light_fastness: '6-7',
-                compatible_polymers: [
-                    { polymer: 'PS', status: 'recommended' },
-                    { polymer: 'ABS', status: 'recommended' },
-                    { polymer: 'PMMA', status: 'recommended' },
-                    { polymer: 'SAN', status: 'recommended' },
-                    { polymer: 'PC', status: 'recommended' }
-                ],
-                applications: ['General plastics', 'Engineering plastics'],
-                inquiry_link: 'https://hwashine.tw/contact'
-            },
-            {
-                name: '溶劑紅 135', code: 'S.R. 135', color: '#d32106',
-                common_name_en: 'Solvent Red 135', colour_index_no: 'C.I. 564120', cas_no: '71902-17-5',
-                heat_stability: '300°C', light_fastness: '8',
-                compatible_polymers: [
-                    { polymer: 'PS', status: 'recommended' },
-                    { polymer: 'ABS', status: 'recommended' },
-                    { polymer: 'PC', status: 'recommended' },
-                    { polymer: 'PMMA', status: 'recommended' },
-                    { polymer: 'SAN', status: 'recommended' },
-                    { polymer: 'PET', status: 'recommended' },
-                    { polymer: 'PA6', status: 'recommended' } 
-                ],
-                applications: ['Engineering plastics', 'Automotive'],
-                inquiry_link: 'https://hwashine.tw/contact'
-            },
-            {
-                name: '溶劑紅 179', code: 'S.R. 179', color: '#c81a0c',
-                common_name_en: 'Solvent Red 179', colour_index_no: 'C.I. 564150', cas_no: '89106-94-5',
-                heat_stability: '300°C', light_fastness: '8',
-                compatible_polymers: [
-                    { polymer: 'PS', status: 'recommended' },
-                    { polymer: 'ABS', status: 'recommended' },
-                    { polymer: 'PC', status: 'recommended' },
-                    { polymer: 'PMMA', status: 'recommended' },
-                    { polymer: 'SAN', status: 'recommended' },
-                    { polymer: 'PET', status: 'recommended' },
-                    { polymer: 'PA6', status: 'recommended' } 
-                ],
-                applications: ['High temperature plastics', 'Spin dyeing'],
-                inquiry_link: 'https://hwashine.tw/contact'
-            },
-                       {
-                name: '溶劑紅 168', code: 'S.R. 168', color: '#c50f24',
-                common_name_en: 'Solvent Red 168', colour_index_no: 'C.I. Not Available', cas_no: '71832-19-4',
-                heat_stability: '280°C', light_fastness: '6-7',
-                compatible_polymers: [
-                    { polymer: 'PS', status: 'recommended' },
-                    { polymer: 'ABS', status: 'recommended' },
-                    { polymer: 'PC', status: 'recommended' },
-                    { polymer: 'PMMA', status: 'recommended' },
-                    { polymer: 'SAN', status: 'recommended' },
-                    { polymer: 'PET', status: 'recommended' }
-                ],
-                applications: ['General plastics'],
-                inquiry_link: 'https://hwashine.tw/contact'
-            },
-            {
-                name: '溶劑紅 146', code: 'S.R. 146', color: '#e3012e',
-                common_name_en: 'Solvent Red 146', colour_index_no: 'C.I. 60756', cas_no: '70956-30-8',
-                heat_stability: '300°C', light_fastness: '5',
-                compatible_polymers: [
-                    { polymer: 'PS', status: 'recommended' },
-                    { polymer: 'ABS', status: 'recommended' },
-                    { polymer: 'PC', status: 'recommended' },
-                    { polymer: 'PMMA', status: 'recommended' },
-                    { polymer: 'SAN', status: 'recommended' },
-                    { polymer: 'PET', status: 'recommended' },
-                    { polymer: 'PA6', status: 'recommended' }
-                ],
-                applications: ['General plastics', 'Transparent shades'],
-                inquiry_link: 'https://hwashine.tw/contact'
-            },
-            {
-                name: '溶劑紅 195', code: 'S.R. 195', color: '#af001c',
-                common_name_en: 'Solvent Red 195', colour_index_no: 'C.I. 165020', cas_no: '164251-88-1',
-                heat_stability: '280°C', light_fastness: '8',
-                compatible_polymers: [
-                    { polymer: 'PS', status: 'recommended' },
-                    { polymer: 'ABS', status: 'recommended' },
-                    { polymer: 'PC', status: 'recommended' },
-                    { polymer: 'PMMA', status: 'recommended' },
-                    { polymer: 'SAN', status: 'recommended' },
-                    { polymer: 'PET', status: 'recommended' }
-                ],
-                applications: ['Spin dyeing'],
-                inquiry_link: 'https://hwashine.tw/contact'
-            },
-            {
-                name: '溶劑紅 207', code: 'S.R. 207', color: '#c70056',
-                common_name_en: 'Solvent Red 207', colour_index_no: 'C.I. 617001', cas_no: '10114-49-5',
-                heat_stability: '260°C', light_fastness: '6-7',
-                compatible_polymers: [
-                    { polymer: 'PS', status: 'recommended' },
-                    { polymer: 'ABS', status: 'recommended' },
-                    { polymer: 'PC', status: 'recommended' },
-                    { polymer: 'PMMA', status: 'recommended' },
-                    { polymer: 'SAN', status: 'recommended' },
-                    { polymer: 'PET', status: 'recommended' }
-                ],
-                applications: ['General plastics', 'Bluer shade red'],
-                inquiry_link: 'https://hwashine.tw/contact'
-            },
-            {
-                name: '溶劑紅 52', code: 'S.R. 52', color: '#b90187',
-                common_name_en: 'Solvent Red 52', colour_index_no: 'C.I. 68210', cas_no: '81-39-0',
-                heat_stability: '280°C', light_fastness: '7',
-                compatible_polymers: [
-                    { polymer: 'PS', status: 'recommended' },
-                    { polymer: 'ABS', status: 'recommended' },
-                    { polymer: 'PC', status: 'recommended' },
-                    { polymer: 'PMMA', status: 'recommended' },
-                    { polymer: 'SAN', status: 'recommended' },
-                    { polymer: 'PET', status: 'recommended' },
-                    { polymer: 'PA6', status: 'recommended' }
-                ],
-                applications: ['Engineering plastics', 'Fluorescent effects'],
-                inquiry_link: 'https://hwashine.tw/contact'
-            },
-            {
-                name: '溶劑紫 59', code: 'S.V. 59', color: '#9d007f',
-                common_name_en: 'Solvent Violet 59', colour_index_no: 'C.I. 60735', cas_no: '6408-72-6',
-                heat_stability: '300°C', light_fastness: '7-8',
-                compatible_polymers: [
-                    { polymer: 'PS', status: 'recommended' },
-                    { polymer: 'ABS', status: 'recommended' },
-                    { polymer: 'PC', status: 'recommended' },
-                    { polymer: 'PMMA', status: 'recommended' },
-                    { polymer: 'PET', status: 'recommended' },
-                    { polymer: 'SAN', status: 'recommended' }
-                ],
-                applications: ['Engineering plastics', 'Clear violet shades'],
-                inquiry_link: 'https://hwashine.tw/contact'
-            },
-            {
-                name: '溶劑紫 31', code: 'S.V. 31', color: '#57006d',
-                common_name_en: 'Solvent Violet 31', colour_index_no: 'C.I. 61102', cas_no: '70956-27-3',
-                heat_stability: '300°C', light_fastness: '6-7',
-                compatible_polymers: [
-                    { polymer: 'PS', status: 'recommended' },
-                    { polymer: 'ABS', status: 'recommended' },
-                    { polymer: 'PC', status: 'recommended' },
-                    { polymer: 'PMMA', status: 'recommended' },
-                    { polymer: 'PET', status: 'recommended' },
-                    { polymer: 'SAN', status: 'recommended' }
-                ],
-                applications: ['Engineering plastics'],
-                inquiry_link: 'https://hwashine.tw/contact'
-            },
-            {
-                name: '溶劑紫 37', code: 'S.V. 37', color: '#4b0782',
-                common_name_en: 'Solvent Violet 37', colour_index_no: 'C.I. Not Available', cas_no: '61969-50-4',
-                heat_stability: '300°C', light_fastness: '6-7',
-                compatible_polymers: [
-                    { polymer: 'PS', status: 'recommended' },
-                    { polymer: 'ABS', status: 'recommended' },
-                    { polymer: 'SAN', status: 'recommended' }
-                ],
-                applications: ['General plastics'],
-                inquiry_link: 'https://hwashine.tw/contact'
-            },
-            {
-                name: '溶劑紫 13', code: 'S.V. 13', color: '#150671',
-                common_name_en: 'Solvent Violet 13', colour_index_no: 'C.I. 60725', cas_no: '81-48-1',
-                heat_stability: '290°C',
-                light_fastness: '7-8',
-                compatible_polymers: [
-                    { polymer: 'PS', status: 'recommended' },
-                    { polymer: 'ABS', status: 'recommended' },
-                    { polymer: 'PMMA', status: 'recommended' },
-                    { polymer: 'PET', status: 'recommended' },
-                    { polymer: 'PC', status: 'recommended' }
-                ],
-                applications: ['General plastics', 'Fuel marking'],
-                inquiry_link: 'https://hwashine.tw/contact'
-            },
-            {
-                name: '溶劑藍 35', code: 'S.B. 35', color: '#00429d',
-                common_name_en: 'Solvent Blue 35', colour_index_no: 'C.I. 61554', cas_no: '17354-14-2',
-                heat_stability: '280°C', light_fastness: '6-7',
-                compatible_polymers: [
-                    { polymer: 'PS', status: 'recommended' },
-                    { polymer: 'ABS', status: 'recommended' },
-                    { polymer: 'PC', status: 'recommended' },
-                    { polymer: 'PMMA', status: 'recommended' },
-                    { polymer: 'PET', status: 'recommended' },
-                    { polymer: 'SAN', status: 'recommended' }
-                ],
-                applications: ['General plastics', 'Fuel coloring'],
-                inquiry_link: 'https://hwashine.tw/contact'
-            },
-            {
-                name: '溶劑藍 45', code: 'S.B. 45', color: '#07428c',
-                common_name_en: 'Solvent Blue 45', colour_index_no: 'C.I. Not Available', cas_no: '37229-23-5',
-                heat_stability: '200°C', light_fastness: '6-7',
-                compatible_polymers: [
-                    { polymer: 'PS', status: 'recommended' },
-                    { polymer: 'ABS', status: 'recommended' },
-                    { polymer: 'PC', status: 'recommended' },
-                    { polymer: 'PMMA', status: 'recommended' },
-                    { polymer: 'PET', status: 'recommended' },
-                    { polymer: 'SAN', status: 'recommended' }
-                ],
-                applications: ['General plastics'],
-                inquiry_link: 'https://hwashine.tw/contact'
-            },
-            {
-                name: '溶劑藍 36', code: 'S.B. 36', color: '#00409f',
-                common_name_en: 'Solvent Blue 36', colour_index_no: 'C.I. 61551', cas_no: '14233-37-5',
-                heat_stability: '280°C', light_fastness: '5',
-                compatible_polymers: [
-                    { polymer: 'PS', status: 'recommended' },
-                    { polymer: 'ABS', status: 'recommended' },
-                    { polymer: 'PC', status: 'recommended' },
-                    { polymer: 'PMMA', status: 'recommended' },
-                    { polymer: 'PET', status: 'recommended' },
-                    { polymer: 'SAN', status: 'recommended' }
-                ],
-                applications: ['General plastics', 'Engineering plastics'],
-                inquiry_link: 'https://hwashine.tw/contact'
-            },
-            {
-                name: '溶劑藍 78', code: 'S.B. 78', color: '#002f80',
-                common_name_en: 'Solvent Blue 78', colour_index_no: 'C.I. 615030', cas_no: '2475-44-7',
-                heat_stability: '300°C', light_fastness: '5-6',
-                compatible_polymers: [
-                    { polymer: 'PS', status: 'recommended' },
-                    { polymer: 'ABS', status: 'recommended' },
-                    { polymer: 'PC', status: 'recommended' },
-                    { polymer: 'PMMA', status: 'recommended' },
-                    { polymer: 'PET', status: 'recommended' },
-                    { polymer: 'SAN', status: 'recommended' }
-                ],
-                applications: ['Engineering plastics', 'General purpose plastics', 'Masterbatches', 'Spin dyeing PET (limited)'],
-                inquiry_link: 'https://hwashine.tw/contact'
-            },
-            {
-                name: '溶劑藍 97', code: 'S.B. 97', color: '#003884',
-                common_name_en: 'Solvent Blue 97', colour_index_no: 'C.I. 615290', cas_no: '61969-44-6',
-                heat_stability: '300°C', light_fastness: '7',
-                compatible_polymers: [
-                    { polymer: 'PS', status: 'recommended' },
-                    { polymer: 'ABS', status: 'recommended' },
-                    { polymer: 'PC', status: 'recommended' },
-                    { polymer: 'PMMA', status: 'recommended' },
-                    { polymer: 'SAN', status: 'recommended' },
-                    { polymer: 'PET', status: 'recommended' },
-                    { polymer: 'PA6', status: 'recommended' } 
-                ],
-                applications: ['High-performance plastics', 'Automotive', 'FDA compliant for PET (check specific regulations)'],
-                inquiry_link: 'https://hwashine.tw/contact'
-            },
-            {
-                name: '溶劑藍 104', code: 'S.B. 104', color: '#003584',
-                common_name_en: 'Solvent Blue 104', colour_index_no: 'C.I. 61568', cas_no: '116-75-6',
-                heat_stability: '300°C', light_fastness: '6',
-                compatible_polymers: [
-                    { polymer: 'PS', status: 'recommended' },
-                    { polymer: 'ABS', status: 'recommended' },
-                    { polymer: 'PC', status: 'recommended' },
-                    { polymer: 'PMMA', status: 'recommended' },
-                    { polymer: 'SAN', status: 'recommended' },
-                    { polymer: 'PET', status: 'recommended' },
-                    { polymer: 'PA6', status: 'recommended' }
-                ],
-                applications: ['Spin dyeing PET/PA', 'Engineering plastics'],
-                inquiry_link: 'https://hwashine.tw/contact'
-            },
-            {
-                name: '溶劑藍 63', code: 'S.B. 63', color: '#002e5d',
-                common_name_en: 'Solvent Blue 63', colour_index_no: 'C.I. 61525', cas_no: '6408-50-0',
-                heat_stability: '280°C', light_fastness: '5',
-                compatible_polymers: [
-                    { polymer: 'PS', status: 'recommended' },
-                    { polymer: 'ABS', status: 'recommended' },
-                    { polymer: 'PC', status: 'recommended' },
-                    { polymer: 'PMMA', status: 'recommended' },
-                    { polymer: 'SAN', status: 'recommended' },
-                    { polymer: 'PET', status: 'recommended' }
-                ],
-                applications: ['General plastics'],
-                inquiry_link: 'https://hwashine.tw/contact'
-            },
-            {
-                name: '溶劑藍 67', code: 'S.B. 67', color: '#02a7bb',
-                common_name_en: 'Solvent Blue 67', colour_index_no: 'C.I. Not Available', cas_no: '12226-78-7',
-                heat_stability: '300°C', light_fastness: '7-8',
-                compatible_polymers: [
-                    { polymer: 'PS', status: 'recommended' },
-                    { polymer: 'ABS', status: 'recommended' },
-                    { polymer: 'PC', status: 'recommended' },
-                    { polymer: 'PMMA', status: 'recommended' },
-                    { polymer: 'PET', status: 'recommended' },
-                    { polymer: 'PA6', status: 'recommended' }
-                ],
-                applications: ['Printing inks', 'PA coloring'],
-                inquiry_link: 'https://hwashine.tw/contact'
-            },
-        ];
+      // --- Solvent Yellow (6) ---
+      {
+        name: '溶劑黃 33',
+        code: 'S.Y. 33',
+        color: '#E3E64D',
+        is_fluorescent: false,
+        common_name_en: 'Solvent Yellow 33',
+        colour_index_no: 'C.I. 47000',
+        cas_no: '8003-22-3',
+        ec_no: '232-318-2',
+        chemical_class: '喹啉系',
+        chemical_class_en: 'Quinoline',
+        physical_properties: '帶綠光黃色粉末，溶於硫酸、DMF 與吡啶，微溶於乙醇，不溶於水。',
+        physical_properties_en: 'Greenish-yellow powder; soluble in sulfuric acid, DMF and pyridine, sparingly soluble in ethanol, insoluble in water.',
+        melting_point: '230°C',
+        bulk_density: '0.21 g/ml',
+        heat_stability: '280°C',
+        light_fastness: '7',
+        migration_resistance: '4-5',
+        metal_content: 'Total <200 ppm (Fe <100, As <4, Ba <4, Cr <3, Hg <0.05, Zn <10, Pb <1, Se <4, Sb <4, Cd <0.05 ppm)',
+        compatible_polymers: [
+          { polymer: 'PS', status: 'recommended' },
+          { polymer: 'ABS', status: 'recommended' },
+          { polymer: 'PC', status: 'recommended' },
+          { polymer: 'PMMA', status: 'recommended' },
+          { polymer: 'PET', status: 'recommended' },
+          { polymer: 'SAN', status: 'recommended' },
+          { polymer: 'Polyester Fiber', status: 'recommended' }
+        ],
+        applications_zh: ['PS、ABS、PC、PMMA、PET、SAN 等硬質透明塑膠著色', '聚酯超細纖維原液染色', '油溶染料與煙霧／特殊著色配方'],
+        applications_en: ['Coloring of PS, ABS, PC, PMMA, PET, and SAN resins', 'Polyester superfine fiber spin dyeing', 'Specialty solvent dye formulations'],
+        detail_url: '/solvent-yellow-33'
+      },
+      {
+        name: '溶劑黃 98',
+        code: 'S.Y. 98',
+        color: '#F4FF09',
+        is_fluorescent: true,
+        common_name_en: 'Solvent Yellow 98',
+        colour_index_no: 'C.I. 56238',
+        cas_no: '12671-74-8',
+        chemical_class: '噻噸酮系',
+        chemical_class_en: 'Thioxanthene',
+        heat_stability: '300°C (PS)',
+        heat_stability_test: 'Tested at Transparent (0.05%) and Reduction (0.2% + 1.0% TiO2) concentrations',
+        heat_stability_data: [
+          { polymer: 'PS', temp: '300' },
+          { polymer: 'ABS', temp: '300' },
+          { polymer: 'PC', temp: '340' },
+          { polymer: 'PET', temp: '300' }
+        ],
+        light_fastness: '7 (PS)',
+        light_fastness_test: 'Tested at Transparent (0.05%) and Reduction (0.2% + 1.0% TiO2) concentrations',
+        light_fastness_data: {
+          PS: { 'Transparent (0.05%)': '7', 'Reduction (0.2%+1.0%TiO₂)': '4-5' },
+          ABS: { 'Transparent (0.05%)': '5-6', 'Reduction (0.2%+1.0%TiO₂)': '3' },
+          PC: { 'Transparent (0.05%)': '7-8', 'Reduction (0.2%+1.0%TiO₂)': '6' },
+          PET: { 'Transparent (0.05%)': '7', 'Reduction (0.2%+1.0%TiO₂)': '7' },
+          'PVC-R': { 'Transparent (0.05%)': '7', 'Reduction (0.2%+1.0%TiO₂)': '5-6' }
+        },
+        compatible_polymers: [
+          { polymer: 'PVC-R', status: 'recommended' },
+          { polymer: 'PS', status: 'recommended' },
+          { polymer: 'ABS', status: 'recommended' },
+          { polymer: 'PA6', status: 'recommended' },
+          { polymer: 'PC', status: 'recommended' },
+          { polymer: 'PMMA', status: 'recommended' },
+          { polymer: 'PET', status: 'recommended' },
+          { polymer: 'SAN', status: 'recommended' },
+          { polymer: 'LDPE', status: 'not recommended' },
+          { polymer: 'HDPE', status: 'not recommended' },
+          { polymer: 'PP', status: 'not recommended' },
+          { polymer: 'Rubber', status: 'not recommended' },
+          { polymer: 'POM', status: 'not recommended' }
+        ],
+        applications_zh: ['高亮度螢光黃塑膠透明與實色著色', 'PS、ABS、PC、PMMA 與色母粒應用', '高辨識度安全警示與特用光敏樹脂'],
+        applications_en: ['High-visibility fluorescent yellow plastics coloring', 'Color masterbatches (PS, ABS, PC, PMMA)', 'Safety signage and specialty fluorescent coatings'],
+        detail_url: '/solvent-yellow-98'
+      },
+      {
+        name: '溶劑黃 114',
+        code: 'S.Y. 114',
+        color: '#FEF93D',
+        is_fluorescent: false,
+        common_name_en: 'Solvent Yellow 114',
+        colour_index_no: 'C.I. 47020',
+        cas_no: '7576-65-0',
+        chemical_class: '喹啉系',
+        chemical_class_en: 'Quinoline',
+        heat_stability: '300°C',
+        light_fastness: '7-8',
+        compatible_polymers: [
+          { polymer: 'PS', status: 'recommended' },
+          { polymer: 'ABS', status: 'recommended' },
+          { polymer: 'SAN', status: 'recommended' },
+          { polymer: 'PMMA', status: 'recommended' },
+          { polymer: 'PET', status: 'recommended' },
+          { polymer: 'PC', status: 'recommended' }
+        ],
+        applications_zh: ['工程塑膠透明純黃著色', 'PET 纖維與射出成型製品'],
+        applications_en: ['Transparent yellow coloring in engineering plastics', 'PET fiber dyeing and injection molding']
+      },
+      {
+        name: '溶劑黃 147',
+        code: 'S.Y. 147',
+        color: '#E2DD4C',
+        is_fluorescent: false,
+        common_name_en: 'Solvent Yellow 147',
+        colour_index_no: 'C.I. 60645',
+        cas_no: '4118-16-5',
+        chemical_class: '蒽醌三嗪系',
+        chemical_class_en: 'Anthraquinone-Triazine',
+        heat_stability: '300°C',
+        light_fastness: '6-7',
+        compatible_polymers: [
+          { polymer: 'PS', status: 'recommended' },
+          { polymer: 'ABS', status: 'recommended' },
+          { polymer: 'SAN', status: 'recommended' },
+          { polymer: 'PMMA', status: 'recommended' },
+          { polymer: 'PC', status: 'recommended' }
+        ],
+        applications_zh: ['通用硬質塑膠著色（PS、ABS、PC）', '高透明度耐溫黃色配方'],
+        applications_en: ['General thermoplastics coloring (PS, ABS, PC)', 'High-clarity heat-stable yellow shades']
+      },
+      {
+        name: '溶劑黃 160:1',
+        code: 'S.Y. 160:1',
+        color: '#F4FF09',
+        is_fluorescent: true,
+        common_name_en: 'Solvent Yellow 160:1',
+        colour_index_no: 'C.I. 55165',
+        cas_no: '35773-43-4',
+        chemical_class: '香豆素-苯并噁唑系',
+        chemical_class_en: 'Coumarin-Benzoxazole',
+        melting_point: '195–200°C',
+        heat_stability: '300°C',
+        light_fastness: '7-8',
+        compatible_polymers: [
+          { polymer: 'PS', status: 'recommended' },
+          { polymer: 'ABS', status: 'recommended' },
+          { polymer: 'SAN', status: 'recommended' },
+          { polymer: 'PMMA', status: 'recommended' },
+          { polymer: 'PET', status: 'recommended' },
+          { polymer: 'PC', status: 'recommended' }
+        ],
+        applications_zh: ['高耐曬螢光綠黃工程塑膠著色', '聚酯纖維與安全反光／螢光製品'],
+        applications_en: ['High-lightfastness fluorescent greenish-yellow plastics', 'Polyester fiber dyeing and high-visibility items']
+      },
+      {
+        name: '溶劑黃 163',
+        code: 'S.Y. 163',
+        color: '#F7D643',
+        is_fluorescent: false,
+        common_name_en: 'Solvent Yellow 163',
+        colour_index_no: 'C.I. 58840',
+        cas_no: '13676-91-0',
+        chemical_class: '蒽醌系',
+        chemical_class_en: 'Anthraquinone',
+        melting_point: '187°C',
+        heat_stability: '300°C',
+        heat_stability_test: 'Typical values in common polymers',
+        heat_stability_data: [
+          { polymer: 'PS', temp: '300' },
+          { polymer: 'ABS', temp: '300' },
+          { polymer: 'PC', temp: '300' },
+          { polymer: 'PMMA', temp: '300' },
+          { polymer: 'PET', temp: '300' },
+          { polymer: 'PBT', temp: '300' }
+        ],
+        light_fastness: '7-8',
+        light_fastness_test: 'Typical values in common polymers (PET Fiber Lightfastness: 8)',
+        light_fastness_data: {
+          PS: { Rating: '7-8' },
+          ABS: { Rating: '8' },
+          PC: { Rating: '8' },
+          PMMA: { Rating: '8' },
+          PET: { Rating: '8' }
+        },
+        migration_resistance: 'Good',
+        compatible_polymers: [
+          { polymer: 'PS', status: 'recommended' },
+          { polymer: 'ABS', status: 'recommended' },
+          { polymer: 'SAN', status: 'recommended' },
+          { polymer: 'PMMA', status: 'recommended' },
+          { polymer: 'PET', status: 'recommended' },
+          { polymer: 'PC', status: 'recommended' },
+          { polymer: 'PBT', status: 'recommended' }
+        ],
+        applications_zh: ['高耐候紅光黃工程塑膠與車用組件', 'PET / PBT 紡絲原液染色'],
+        applications_en: ['High-performance plastics and automotive components', 'PET / PBT fiber spin dyeing']
+      },
 
-    function getCategory(p) {
-      const n = (p.common_name_en || '').toLowerCase();
-      if (n.includes('yellow')) return 'Yellow';
-      if (n.includes('orange')) return 'Orange';
-      if (n.includes('red')) return 'Red';
-      if (n.includes('violet')) return 'Violet';
-      if (n.includes('blue')) return 'Blue';
-      if (n.includes('green')) return 'Green';
+      // --- Solvent Orange (3) ---
+      {
+        name: '溶劑橙 60',
+        code: 'S.O. 60',
+        color: '#eb8300',
+        is_fluorescent: false,
+        common_name_en: 'Solvent Orange 60',
+        colour_index_no: 'C.I. 564100',
+        cas_no: '6925-69-5',
+        alt_cas: '61969-47-9',
+        chemical_class: '苝酮系',
+        chemical_class_en: 'Perinone',
+        heat_stability: '300°C (PS)',
+        heat_stability_test: 'in °C at 1/3 standard depth with 1% TiO₂ (ABS 4% TiO₂, PS 2% TiO₂) according to DIN EN 12877',
+        heat_stability_data: [
+          { polymer: 'PS', temp: '300' },
+          { polymer: 'SAN', temp: '280' },
+          { polymer: 'ABS', temp: '280' },
+          { polymer: 'PMMA', temp: '300' },
+          { polymer: 'PC', temp: '350' },
+          { polymer: 'PA6', temp: '300' },
+          { polymer: 'PET', temp: '290' },
+          { polymer: 'PBT', temp: '280' }
+        ],
+        light_fastness: '7-8',
+        light_fastness_test: '1/3 standard depth with 1% TiO₂ (PS with 2% TiO₂) according to DIN EN ISO 4892-2',
+        light_fastness_data: {
+          PC: { 'Dye (%)': '0.155', 'Opaque 1.0% TiO₂': '7', 'Transp.': '7-8' },
+          PS: { 'Dye (%)': '0.280', 'Opaque 2.0% TiO₂': '6', 'Transp.': '7-8' },
+          PMMA: { 'Dye (%)': '0.155', 'Opaque 1.0% TiO₂': '6', 'Transp.': '7-8' }
+        },
+        compatible_polymers: [
+          { polymer: 'PS', status: 'recommended' },
+          { polymer: 'SAN', status: 'recommended' },
+          { polymer: 'ABS', status: 'recommended' },
+          { polymer: 'PMMA', status: 'recommended' },
+          { polymer: 'PC', status: 'recommended' },
+          { polymer: 'PA6', status: 'recommended' },
+          { polymer: 'PET', status: 'recommended' },
+          { polymer: 'PBT', status: 'recommended' }
+        ],
+        applications_zh: ['PC（可達 350°C）、PA6/PA6.6 與超高溫工程塑膠著色', '車用轉向燈罩與高透明琥珀橙光學件'],
+        applications_en: ['High-temp engineering plastics (PC up to 350°C, PA6/PA6.6)', 'Automotive signal lenses and transparent amber parts'],
+        detail_url: '/SO60'
+      },
+      {
+        name: '溶劑橙 63',
+        code: 'S.O. 63',
+        color: '#ff6300',
+        is_fluorescent: true,
+        common_name_en: 'Solvent Orange 63',
+        colour_index_no: 'C.I. 68550',
+        cas_no: '16294-75-0',
+        chemical_class: '苯并噻噸系',
+        chemical_class_en: 'Benzothioxanthene',
+        heat_stability: '300°C',
+        light_fastness: '7-8',
+        compatible_polymers: [
+          { polymer: 'PS', status: 'recommended' },
+          { polymer: 'SAN', status: 'recommended' },
+          { polymer: 'ABS', status: 'recommended' },
+          { polymer: 'PMMA', status: 'recommended' },
+          { polymer: 'PC', status: 'recommended' },
+          { polymer: 'PA6', status: 'recommended' },
+          { polymer: 'PET', status: 'recommended' },
+          { polymer: 'PBT', status: 'recommended' }
+        ],
+        applications_zh: ['高亮度螢光紅橙塑膠透明與色母粒著色', 'PA6、PC、PET 工程樹脂與高可見度警示製品'],
+        applications_en: ['Fluorescent reddish-orange plastics and masterbatches', 'PA6, PC, PET engineering polymers and safety items'],
+        detail_url: '/solvent-orange-63'
+      },
+      {
+        name: '溶劑橙 107',
+        code: 'S.O. 107',
+        color: '#dc3e00',
+        is_fluorescent: false,
+        common_name_en: 'Solvent Orange 107',
+        colour_index_no: 'Unassigned',
+        cas_no: '185766-20-5',
+        chemical_class: '聚次甲基系',
+        chemical_class_en: 'Polymethine',
+        heat_stability: '300°C',
+        light_fastness: '7-8',
+        compatible_polymers: [
+          { polymer: 'PS', status: 'recommended' },
+          { polymer: 'SAN', status: 'recommended' },
+          { polymer: 'ABS', status: 'recommended' },
+          { polymer: 'PMMA', status: 'recommended' },
+          { polymer: 'PC', status: 'recommended' },
+          { polymer: 'PET', status: 'recommended' }
+        ],
+        applications_zh: ['鮮豔紅光橙透明塑膠射出與色母粒', 'PET 原液紡絲與特用樹脂著色'],
+        applications_en: ['Bright reddish-orange transparent plastic molding', 'Polyester spin dyeing and specialty resins']
+      },
+
+      // --- Solvent Red (11) ---
+      {
+        name: '溶劑紅 52',
+        code: 'S.R. 52',
+        color: '#b90187',
+        is_fluorescent: false,
+        common_name_en: 'Solvent Red 52',
+        colour_index_no: 'C.I. 68210',
+        cas_no: '81-39-0',
+        chemical_class: '蒽吡啶酮系',
+        chemical_class_en: 'Anthrapyridone',
+        melting_point: '269–280°C',
+        heat_stability: '280°C',
+        light_fastness: '7',
+        compatible_polymers: [
+          { polymer: 'PS', status: 'recommended' },
+          { polymer: 'ABS', status: 'recommended' },
+          { polymer: 'PC', status: 'recommended' },
+          { polymer: 'PMMA', status: 'recommended' },
+          { polymer: 'SAN', status: 'recommended' },
+          { polymer: 'PET', status: 'recommended' },
+          { polymer: 'PA6', status: 'recommended' }
+        ],
+        applications_zh: ['工程塑膠藍光透明桃紅／紫紅著色', 'PET 與 PA6 聚醯胺纖維紡絲染色'],
+        applications_en: ['Transparent bluish-red shading in engineering plastics', 'Spin dyeing for PET and PA6 polyamide fibers']
+      },
+      {
+        name: '溶劑紅 111',
+        code: 'S.R. 111',
+        color: '#de3415',
+        is_fluorescent: false,
+        common_name_en: 'Solvent Red 111',
+        colour_index_no: 'C.I. 60505',
+        cas_no: '82-38-2',
+        chemical_class: '蒽醌系',
+        chemical_class_en: 'Anthraquinone',
+        heat_stability: '280°C',
+        light_fastness: '6-7',
+        compatible_polymers: [
+          { polymer: 'PS', status: 'recommended' },
+          { polymer: 'ABS', status: 'recommended' },
+          { polymer: 'PMMA', status: 'recommended' },
+          { polymer: 'SAN', status: 'recommended' },
+          { polymer: 'PC', status: 'recommended' }
+        ],
+        applications_zh: ['標準透明紅塑膠（PS、ABS、PMMA）著色', '工程塑膠與色母粒通用調色'],
+        applications_en: ['Standard transparent red in PS, ABS, and PMMA', 'General plastics and masterbatch tinting']
+      },
+      {
+        name: '溶劑紅 135',
+        code: 'S.R. 135',
+        color: '#d32106',
+        is_fluorescent: false,
+        common_name_en: 'Solvent Red 135',
+        colour_index_no: 'C.I. 564120',
+        cas_no: '71902-17-5',
+        alt_cas: '20749-68-2',
+        chemical_class: '苝酮系',
+        chemical_class_en: 'Perinone',
+        heat_stability: '300°C',
+        light_fastness: '8',
+        compatible_polymers: [
+          { polymer: 'PS', status: 'recommended' },
+          { polymer: 'ABS', status: 'recommended' },
+          { polymer: 'PC', status: 'recommended' },
+          { polymer: 'PMMA', status: 'recommended' },
+          { polymer: 'SAN', status: 'recommended' },
+          { polymer: 'PET', status: 'recommended' },
+          { polymer: 'PA6', status: 'recommended' }
+        ],
+        applications_zh: ['車燈紅（PMMA、PC）與戶外高耐候 8 級透明紅', '高溫工程塑膠與 PA6 尼龍著色'],
+        applications_en: ['Automotive tail-light lenses (PMMA, PC) with 8-grade lightfastness', 'High-heat engineering plastics and PA6'],
+        detail_url: '/SR135'
+      },
+      {
+        name: '溶劑紅 146',
+        code: 'S.R. 146',
+        color: '#e3012e',
+        is_fluorescent: false,
+        common_name_en: 'Solvent Red 146',
+        colour_index_no: 'C.I. 60756',
+        cas_no: '70956-30-8',
+        chemical_class: '蒽醌系',
+        chemical_class_en: 'Anthraquinone',
+        heat_stability: '300°C',
+        light_fastness: '5',
+        compatible_polymers: [
+          { polymer: 'PS', status: 'recommended' },
+          { polymer: 'ABS', status: 'recommended' },
+          { polymer: 'PC', status: 'recommended' },
+          { polymer: 'PMMA', status: 'recommended' },
+          { polymer: 'SAN', status: 'recommended' },
+          { polymer: 'PET', status: 'recommended' },
+          { polymer: 'PA6', status: 'recommended' }
+        ],
+        applications_zh: ['鮮豔正紅透明塑膠與包裝材著色', '通用硬質塑膠與室內工程組件'],
+        applications_en: ['Bright transparent red for general plastics', 'Transparent consumer packaging and indoor moldings']
+      },
+      {
+        name: '溶劑紅 149',
+        code: 'S.R. 149',
+        color: '#f6004e',
+        is_fluorescent: true,
+        common_name_en: 'Solvent Red 149',
+        colour_index_no: 'C.I. 674700',
+        cas_no: '71902-18-6',
+        alt_cas: '21295-57-8',
+        chemical_class: '蒽吡啶酮系',
+        chemical_class_en: 'Anthrapyridone',
+        heat_stability: '290°C',
+        light_fastness: '6-7',
+        compatible_polymers: [
+          { polymer: 'PS', status: 'recommended' },
+          { polymer: 'SAN', status: 'recommended' },
+          { polymer: 'ABS', status: 'recommended' },
+          { polymer: 'PMMA', status: 'recommended' },
+          { polymer: 'PC', status: 'recommended' },
+          { polymer: 'PA6', status: 'recommended' },
+          { polymer: 'PET', status: 'recommended' },
+          { polymer: 'PBT', status: 'recommended' }
+        ],
+        applications_zh: ['螢光藍光紅透明塑膠著色', 'PS、ABS、PMMA、PC 與 PA6 鮮豔螢光配方'],
+        applications_en: ['Fluorescent bluish-red plastics applications', 'Bright fluorescent masterbatches for PS, ABS, PC, PA6']
+      },
+      {
+        name: '溶劑紅 168',
+        code: 'S.R. 168',
+        color: '#c50f24',
+        is_fluorescent: false,
+        common_name_en: 'Solvent Red 168',
+        colour_index_no: 'Unassigned',
+        cas_no: '71832-19-4',
+        chemical_class: '蒽醌系',
+        chemical_class_en: 'Anthraquinone',
+        heat_stability: '280°C',
+        light_fastness: '6-7',
+        compatible_polymers: [
+          { polymer: 'PS', status: 'recommended' },
+          { polymer: 'ABS', status: 'recommended' },
+          { polymer: 'PC', status: 'recommended' },
+          { polymer: 'PMMA', status: 'recommended' },
+          { polymer: 'SAN', status: 'recommended' },
+          { polymer: 'PET', status: 'recommended' }
+        ],
+        applications_zh: ['透明正紅硬質塑膠射出成型', 'PS、ABS、PMMA 與 PC 調色'],
+        applications_en: ['Transparent red for general plastics', 'PS, ABS, PMMA and PC coloration']
+      },
+      {
+        name: '溶劑紅 179',
+        code: 'S.R. 179',
+        color: '#c81a0c',
+        is_fluorescent: false,
+        common_name_en: 'Solvent Red 179',
+        colour_index_no: 'C.I. 564150',
+        cas_no: '89106-94-5',
+        chemical_class: '苝酮系',
+        chemical_class_en: 'Perinone',
+        heat_stability: '300°C',
+        light_fastness: '8',
+        compatible_polymers: [
+          { polymer: 'PS', status: 'recommended' },
+          { polymer: 'ABS', status: 'recommended' },
+          { polymer: 'PC', status: 'recommended' },
+          { polymer: 'PMMA', status: 'recommended' },
+          { polymer: 'SAN', status: 'recommended' },
+          { polymer: 'PET', status: 'recommended' },
+          { polymer: 'PA6', status: 'recommended' }
+        ],
+        applications_zh: ['高耐候 8 級黃光透明紅（PC、PMMA 車用燈殼）', '高溫工程塑膠與 PET/PA6 抽絲染色'],
+        applications_en: ['High-temp engineering plastics with 8-grade lightfastness', 'Spin dyeing and automotive signal components']
+      },
+      {
+        name: '溶劑紅 195',
+        code: 'S.R. 195',
+        color: '#af001c',
+        is_fluorescent: false,
+        common_name_en: 'Solvent Red 195',
+        colour_index_no: 'Unassigned',
+        cas_no: '164251-88-1',
+        chemical_class: '雜環偶氮系',
+        chemical_class_en: 'Heterocyclic Azo',
+        heat_stability: '300°C',
+        light_fastness: '7-8',
+        compatible_polymers: [
+          { polymer: 'PS', status: 'recommended' },
+          { polymer: 'ABS', status: 'recommended' },
+          { polymer: 'PC', status: 'recommended' },
+          { polymer: 'PMMA', status: 'recommended' },
+          { polymer: 'SAN', status: 'recommended' },
+          { polymer: 'PET', status: 'recommended' }
+        ],
+        applications_zh: ['高飽和藍光紅（BBR）透明 PC／PMMA 著色', 'PET 原液抽絲與高耐候光學級紅'],
+        applications_en: ['High-chroma bluish-red (BBR) for PC and PMMA', 'PET spin dyeing and optical-grade transparent red'],
+        detail_url: '/solvent-red-195'
+      },
+      {
+        name: '溶劑紅 196',
+        code: 'S.R. 196',
+        color: '#E52B50',
+        is_fluorescent: true,
+        common_name_en: 'Solvent Red 196',
+        colour_index_no: 'C.I. 505700',
+        cas_no: '52372-36-8',
+        chemical_class: '苯并咪唑-香豆素系',
+        chemical_class_en: 'Benzimidazole-Chromenopyridine',
+        heat_stability: '300°C',
+        light_fastness: '7-8',
+        compatible_polymers: [
+          { polymer: 'PS', status: 'recommended' },
+          { polymer: 'SAN', status: 'recommended' },
+          { polymer: 'ABS', status: 'recommended' },
+          { polymer: 'PMMA', status: 'recommended' },
+          { polymer: 'PC', status: 'recommended' },
+          { polymer: 'PET', status: 'recommended' }
+        ],
+        applications_zh: ['高耐曬螢光紅透明工程塑膠著色', 'PS、SAN、PMMA 與 PC 聚光／警示製品'],
+        applications_en: ['High-lightfastness fluorescent red for engineering plastics', 'Transparent light-diffusing and safety moldings']
+      },
+      {
+        name: '溶劑紅 197',
+        code: 'S.R. 197',
+        color: '#fe121a',
+        is_fluorescent: true,
+        common_name_en: 'Solvent Red 197',
+        colour_index_no: 'C.I. 505720',
+        alt_ci: 'C.I. 50370:1',
+        cas_no: '52372-39-1',
+        chemical_class: '苯并咪唑-香豆素系',
+        chemical_class_en: 'Benzimidazole-Chromenopyridine',
+        heat_stability: '300°C',
+        light_fastness: '7-8',
+        compatible_polymers: [
+          { polymer: 'PS', status: 'recommended' },
+          { polymer: 'SAN', status: 'recommended' },
+          { polymer: 'ABS', status: 'recommended' },
+          { polymer: 'PMMA', status: 'recommended' },
+          { polymer: 'PC', status: 'recommended' },
+          { polymer: 'PET', status: 'recommended' }
+        ],
+        applications_zh: ['高螢光強度透明粉紅至正紅塑膠著色', 'PS、PMMA、PC、PET 與特用螢光塗料／油墨'],
+        applications_en: ['Intense fluorescent red coloration in plastics', 'Optical coatings, PMMA signage, and PET']
+      },
+      {
+        name: '溶劑紅 207',
+        code: 'S.R. 207',
+        color: '#c70056',
+        is_fluorescent: false,
+        common_name_en: 'Solvent Red 207',
+        colour_index_no: 'C.I. 617001',
+        cas_no: '15958-68-6',
+        alt_cas: '10114-49-5',
+        chemical_class: '蒽醌系',
+        chemical_class_en: 'Anthraquinone',
+        heat_stability: '300°C',
+        light_fastness: '6-7',
+        compatible_polymers: [
+          { polymer: 'PS', status: 'recommended' },
+          { polymer: 'ABS', status: 'recommended' },
+          { polymer: 'PC', status: 'recommended' },
+          { polymer: 'PMMA', status: 'recommended' },
+          { polymer: 'SAN', status: 'recommended' },
+          { polymer: 'PET', status: 'recommended' }
+        ],
+        applications_zh: ['高耐熱藍光透明紅（PS、ABS、PC、PMMA）', '聚酯紡絲與高透明酒紅調色'],
+        applications_en: ['High-heat bluish-shade transparent red for plastics', 'PC, PMMA, PET and synthetic fiber coloration']
+      },
+
+      // --- Solvent Violet (4) ---
+      {
+        name: '溶劑紫 13',
+        code: 'S.V. 13',
+        color: '#150671',
+        is_fluorescent: false,
+        common_name_en: 'Solvent Violet 13',
+        colour_index_no: 'C.I. 60725',
+        cas_no: '81-48-1',
+        chemical_class: '蒽醌系',
+        chemical_class_en: 'Anthraquinone',
+        heat_stability: '290°C',
+        light_fastness: '7-8',
+        compatible_polymers: [
+          { polymer: 'PS', status: 'recommended' },
+          { polymer: 'ABS', status: 'recommended' },
+          { polymer: 'PMMA', status: 'recommended' },
+          { polymer: 'PET', status: 'recommended' },
+          { polymer: 'PC', status: 'recommended' }
+        ],
+        applications_zh: ['高純度藍光紫透明塑膠著色與去黃光學調色劑', '燃油／礦物油染色標記'],
+        applications_en: ['Transparent violet plastics and anti-yellowing optical toning', 'Hydrocarbon fuel and lubricant marking']
+      },
+      {
+        name: '溶劑紫 31',
+        code: 'S.V. 31',
+        color: '#57006d',
+        is_fluorescent: false,
+        common_name_en: 'Solvent Violet 31',
+        colour_index_no: 'C.I. 61102',
+        cas_no: '70956-27-3',
+        alt_cas: '81-42-5',
+        chemical_class: '蒽醌系',
+        chemical_class_en: 'Anthraquinone',
+        heat_stability: '300°C',
+        light_fastness: '6-7',
+        compatible_polymers: [
+          { polymer: 'PS', status: 'recommended' },
+          { polymer: 'ABS', status: 'recommended' },
+          { polymer: 'PC', status: 'recommended' },
+          { polymer: 'PMMA', status: 'recommended' },
+          { polymer: 'PET', status: 'recommended' },
+          { polymer: 'SAN', status: 'recommended' }
+        ],
+        applications_zh: ['工程塑膠透明紅光紫著色', 'PS、PC、PMMA 與 PET 樹脂調色'],
+        applications_en: ['Engineering plastics transparent reddish-violet', 'PS, PC, PMMA and PET coloration']
+      },
+      {
+        name: '溶劑紫 37',
+        code: 'S.V. 37',
+        color: '#4b0782',
+        is_fluorescent: false,
+        common_name_en: 'Solvent Violet 37',
+        colour_index_no: 'Unassigned',
+        cas_no: '61969-50-4',
+        chemical_class: '蒽醌系',
+        chemical_class_en: 'Anthraquinone',
+        heat_stability: '300°C',
+        light_fastness: '6-7',
+        compatible_polymers: [
+          { polymer: 'PS', status: 'recommended' },
+          { polymer: 'ABS', status: 'recommended' },
+          { polymer: 'SAN', status: 'recommended' }
+        ],
+        applications_zh: ['PS、ABS 與 SAN 透明藍光紫塑膠著色', '通用硬質射出與色母粒調色'],
+        applications_en: ['Transparent bluish-violet for PS, ABS, and SAN', 'General rigid plastics and masterbatches']
+      },
+      {
+        name: '溶劑紫 59',
+        code: 'S.V. 59',
+        color: '#9d007f',
+        is_fluorescent: false,
+        common_name_en: 'Solvent Violet 59',
+        colour_index_no: 'C.I. 62025',
+        cas_no: '6408-72-6',
+        chemical_class: '蒽醌系',
+        chemical_class_en: 'Anthraquinone',
+        heat_stability: '300°C',
+        light_fastness: '7-8',
+        compatible_polymers: [
+          { polymer: 'PS', status: 'recommended' },
+          { polymer: 'ABS', status: 'recommended' },
+          { polymer: 'PC', status: 'recommended' },
+          { polymer: 'PMMA', status: 'recommended' },
+          { polymer: 'PET', status: 'recommended' },
+          { polymer: 'SAN', status: 'recommended' }
+        ],
+        applications_zh: ['高耐曬鮮豔紅光紫工程塑膠著色', 'PC、PMMA、PET 透明製品與光學調色'],
+        applications_en: ['High-lightfastness clear reddish-violet engineering plastics', 'PC, PMMA, PET transparent articles']
+      },
+
+      // --- Solvent Blue (8) ---
+      {
+        name: '溶劑藍 35',
+        code: 'S.B. 35',
+        color: '#00429d',
+        is_fluorescent: false,
+        common_name_en: 'Solvent Blue 35',
+        colour_index_no: 'C.I. 61554',
+        cas_no: '17354-14-2',
+        chemical_class: '蒽醌系',
+        chemical_class_en: 'Anthraquinone',
+        heat_stability: '280°C',
+        light_fastness: '6-7',
+        compatible_polymers: [
+          { polymer: 'PS', status: 'recommended' },
+          { polymer: 'ABS', status: 'recommended' },
+          { polymer: 'PC', status: 'recommended' },
+          { polymer: 'PMMA', status: 'recommended' },
+          { polymer: 'PET', status: 'recommended' },
+          { polymer: 'SAN', status: 'recommended' }
+        ],
+        applications_zh: ['通用透明藍塑膠著色與高溶解度色母粒', '油品、潤滑油與溶劑型墨水著色'],
+        applications_en: ['General transparent plastics and high-solubility masterbatches', 'Fuel, lubricant, and solvent ink coloring'],
+        detail_url: '/solvent-blue-35'
+      },
+      {
+        name: '溶劑藍 36',
+        code: 'S.B. 36',
+        color: '#00409f',
+        is_fluorescent: false,
+        common_name_en: 'Solvent Blue 36',
+        colour_index_no: 'C.I. 61551',
+        cas_no: '14233-37-5',
+        chemical_class: '蒽醌系',
+        chemical_class_en: 'Anthraquinone',
+        heat_stability: '280°C',
+        light_fastness: '5',
+        compatible_polymers: [
+          { polymer: 'PS', status: 'recommended' },
+          { polymer: 'ABS', status: 'recommended' },
+          { polymer: 'PC', status: 'recommended' },
+          { polymer: 'PMMA', status: 'recommended' },
+          { polymer: 'PET', status: 'recommended' },
+          { polymer: 'SAN', status: 'recommended' }
+        ],
+        applications_zh: ['通用硬質塑膠透明純藍著色', 'PS、ABS、PMMA、SAN 射出與油墨配方'],
+        applications_en: ['General & engineering plastics transparent blue', 'PS, ABS, PMMA moldings and printing inks']
+      },
+      {
+        name: '溶劑藍 45',
+        code: 'S.B. 45',
+        color: '#07428c',
+        is_fluorescent: false,
+        common_name_en: 'Solvent Blue 45',
+        colour_index_no: 'Unassigned',
+        cas_no: '37229-23-5',
+        chemical_class: '金屬絡合系',
+        chemical_class_en: 'Metal Complex',
+        heat_stability: '200–240°C',
+        light_fastness: '6-7',
+        compatible_polymers: [
+          { polymer: 'PS', status: 'recommended' },
+          { polymer: 'ABS', status: 'recommended' },
+          { polymer: 'SAN', status: 'recommended' },
+          { polymer: 'PMMA', status: 'recommended' },
+          { polymer: 'PC', status: 'limited' },
+          { polymer: 'PET', status: 'limited' }
+        ],
+        applications_zh: ['中低溫塑膠（PS、ABS、PMMA）著色（PC/PET 須控制加工溫度上限）', '溶劑型木器透明漆、箔紙塗料與凹版／柔版油墨'],
+        applications_en: ['Standard thermoplastics (PS, ABS, PMMA; thermal ceiling applies for PC/PET)', 'Solvent wood stains, foil lacquers, and gravure/flexo inks']
+      },
+      {
+        name: '溶劑藍 63',
+        code: 'S.B. 63',
+        color: '#002e5d',
+        is_fluorescent: false,
+        common_name_en: 'Solvent Blue 63',
+        colour_index_no: 'C.I. 61520',
+        cas_no: '6408-50-0',
+        chemical_class: '蒽醌系',
+        chemical_class_en: 'Anthraquinone',
+        heat_stability: '280°C',
+        light_fastness: '5',
+        compatible_polymers: [
+          { polymer: 'PS', status: 'recommended' },
+          { polymer: 'ABS', status: 'recommended' },
+          { polymer: 'PC', status: 'recommended' },
+          { polymer: 'PMMA', status: 'recommended' },
+          { polymer: 'SAN', status: 'recommended' },
+          { polymer: 'PET', status: 'recommended' }
+        ],
+        applications_zh: ['高遮蓋力與透明深藍塑膠著色', 'PS、ABS、PMMA、PET 與特用油品著色'],
+        applications_en: ['Transparent and deep blue plastics coloration', 'PS, ABS, PMMA, PET and specialty inks']
+      },
+      {
+        name: '溶劑藍 67',
+        code: 'S.B. 67',
+        color: '#02a7bb',
+        is_fluorescent: false,
+        common_name_en: 'Solvent Blue 67',
+        colour_index_no: 'Unassigned',
+        cas_no: '12226-78-7',
+        chemical_class: '銅酞菁系',
+        chemical_class_en: 'Copper Phthalocyanine',
+        melting_point: '>200°C',
+        heat_stability: '300°C (PC)',
+        light_fastness: '7-8',
+        compatible_polymers: [
+          { polymer: 'PS', status: 'recommended' },
+          { polymer: 'ABS', status: 'recommended' },
+          { polymer: 'PC', status: 'recommended' },
+          { polymer: 'PMMA', status: 'recommended' },
+          { polymer: 'PET', status: 'recommended' },
+          { polymer: 'PA6', status: 'recommended' }
+        ],
+        applications_zh: ['鮮豔綠光翠藍（Cyan）光學 PC 與 PMMA 著色', '耐高溫 PA6 與無霧度透明藍／搭配黃染料調配翠綠'],
+        applications_en: ['Bright greenish-blue (cyan) optical PC and PMMA', 'High-heat PA6, solvent inks, and transparent emerald formulations'],
+        detail_url: '/solvent-blue-67'
+      },
+      {
+        name: '溶劑藍 78',
+        code: 'S.B. 78',
+        color: '#002f80',
+        is_fluorescent: false,
+        common_name_en: 'Solvent Blue 78',
+        colour_index_no: 'C.I. 61500',
+        cas_no: '2475-44-7',
+        chemical_class: '蒽醌系',
+        chemical_class_en: 'Anthraquinone',
+        melting_point: '220–222°C',
+        heat_stability: '300°C',
+        light_fastness: '5-6',
+        compatible_polymers: [
+          { polymer: 'PS', status: 'recommended' },
+          { polymer: 'ABS', status: 'recommended' },
+          { polymer: 'PC', status: 'recommended' },
+          { polymer: 'PMMA', status: 'recommended' },
+          { polymer: 'PET', status: 'recommended' },
+          { polymer: 'SAN', status: 'recommended' }
+        ],
+        applications_zh: ['工程塑膠與通用塑膠高濃度透明藍著色', '色母粒與有限條件下之 PET 紡絲'],
+        applications_en: ['Engineering and commodity plastics transparent blue', 'Masterbatches and PET spin dyeing (process-dependent)']
+      },
+      {
+        name: '溶劑藍 97',
+        code: 'S.B. 97',
+        color: '#003884',
+        is_fluorescent: false,
+        common_name_en: 'Solvent Blue 97',
+        colour_index_no: 'C.I. 615290',
+        cas_no: '32724-62-2',
+        alt_cas: '61969-44-6',
+        chemical_class: '蒽醌系',
+        chemical_class_en: 'Anthraquinone',
+        heat_stability: '300°C',
+        light_fastness: '7',
+        compatible_polymers: [
+          { polymer: 'PS', status: 'recommended' },
+          { polymer: 'ABS', status: 'recommended' },
+          { polymer: 'PC', status: 'recommended' },
+          { polymer: 'PMMA', status: 'recommended' },
+          { polymer: 'SAN', status: 'recommended' },
+          { polymer: 'PET', status: 'recommended' },
+          { polymer: 'PA6', status: 'recommended' }
+        ],
+        applications_zh: ['高耐熱工程塑膠、光學調藍與車用照明組件', 'PET 瓶胚及高潔淨聚酯應用（食品接觸需依個別法規與批號確認）'],
+        applications_en: ['High-heat engineering plastics, optical blueing & automotive parts', 'PET and high-purity polyester (food-contact status depends on batch & local regulation)'],
+        detail_url: '/solvent-blue-97'
+      },
+      {
+        name: '溶劑藍 104',
+        code: 'S.B. 104',
+        color: '#003584',
+        is_fluorescent: false,
+        common_name_en: 'Solvent Blue 104',
+        colour_index_no: 'C.I. 61568',
+        cas_no: '116-75-6',
+        chemical_class: '蒽醌系',
+        chemical_class_en: 'Anthraquinone',
+        heat_stability: '300°C',
+        light_fastness: '6',
+        compatible_polymers: [
+          { polymer: 'PS', status: 'recommended' },
+          { polymer: 'ABS', status: 'recommended' },
+          { polymer: 'PC', status: 'recommended' },
+          { polymer: 'PMMA', status: 'recommended' },
+          { polymer: 'SAN', status: 'recommended' },
+          { polymer: 'PET', status: 'recommended' },
+          { polymer: 'PA6', status: 'recommended' }
+        ],
+        applications_zh: ['PET / PA6 紡絲原液高耐溫深藍著色', '高溫工程塑膠射出（PC、PA、PBT）'],
+        applications_en: ['PET / PA6 fiber spin dyeing', 'High-temperature engineering plastics molding'],
+        detail_url: '/solvent-blue-104'
+      },
+
+      // --- Solvent Green (3) ---
+      {
+        name: '溶劑綠 3',
+        code: 'S.G. 3',
+        color: '#005F56',
+        is_fluorescent: false,
+        common_name_en: 'Solvent Green 3',
+        colour_index_no: 'C.I. 61565',
+        cas_no: '128-80-3',
+        chemical_class: '蒽醌系',
+        chemical_class_en: 'Anthraquinone',
+        heat_stability: '300°C',
+        light_fastness: '7-8',
+        compatible_polymers: [
+          { polymer: 'PS', status: 'recommended' },
+          { polymer: 'ABS', status: 'recommended' },
+          { polymer: 'SAN', status: 'recommended' },
+          { polymer: 'PMMA', status: 'recommended' },
+          { polymer: 'PET', status: 'recommended' },
+          { polymer: 'PC', status: 'recommended' }
+        ],
+        applications_zh: ['深藍光綠透明工程塑膠與光學濾鏡著色', '油品染色與工業標識劑'],
+        applications_en: ['Deep bluish-green transparent plastics', 'Fuel marking and optical filters']
+      },
+      {
+        name: '溶劑綠 5',
+        code: 'S.G. 5',
+        color: '#deeb00',
+        is_fluorescent: true,
+        common_name_en: 'Solvent Green 5',
+        colour_index_no: 'C.I. 59075',
+        cas_no: '2744-50-5',
+        alt_cas: '79869-59-3',
+        chemical_class: '苝系',
+        chemical_class_en: 'Perylene',
+        heat_stability: '300°C',
+        light_fastness: '5-6',
+        compatible_polymers: [
+          { polymer: 'PS', status: 'recommended' },
+          { polymer: 'ABS', status: 'recommended' },
+          { polymer: 'SAN', status: 'recommended' },
+          { polymer: 'PMMA', status: 'recommended' },
+          { polymer: 'PET', status: 'recommended' },
+          { polymer: 'PC', status: 'recommended' }
+        ],
+        applications_zh: ['高效率聚光導光板與螢光黃綠壓克力／PC 著色', '防偽標記、安全警示條與探傷檢測'],
+        applications_en: ['Fluorescent yellow-green PMMA/PC light guides', 'Security marking, safety indicators, and NDT'],
+        detail_url: '/SG5'
+      },
+      {
+        name: '溶劑綠 28',
+        code: 'S.G. 28',
+        color: '#008359',
+        is_fluorescent: false,
+        common_name_en: 'Solvent Green 28',
+        colour_index_no: 'C.I. 625580',
+        cas_no: '71839-01-5',
+        chemical_class: '蒽醌系',
+        chemical_class_en: 'Anthraquinone',
+        heat_stability: '300°C',
+        light_fastness: '7-8',
+        compatible_polymers: [
+          { polymer: 'PS', status: 'recommended' },
+          { polymer: 'ABS', status: 'recommended' },
+          { polymer: 'SAN', status: 'recommended' },
+          { polymer: 'PMMA', status: 'recommended' },
+          { polymer: 'PET', status: 'recommended' },
+          { polymer: 'PC', status: 'recommended' }
+        ],
+        applications_zh: ['高耐候透明黃光綠工程塑膠（PC、PMMA、PET）', '高溫抽絲染色與車用指示透明件'],
+        applications_en: ['High-performance transparent yellowish-green engineering plastics', 'Spin dyeing and weather-resistant moldings']
+      }
+    ];
+
+    const colorOrder = { 'S.Y.': 1, 'S.O.': 2, 'S.R.': 3, 'S.V.': 4, 'S.B.': 5, 'S.G.': 6 };
+    allDyes.sort((a, b) => {
+      const pA = colorOrder[a.code.split(' ')[0]] || 99;
+      const pB = colorOrder[b.code.split(' ')[0]] || 99;
+      if (pA !== pB) return pA - pB;
+      const nA = parseFloat((a.code.split(' ')[1] || '0').replace(':', '.'));
+      const nB = parseFloat((b.code.split(' ')[1] || '0').replace(':', '.'));
+      return nA - nB;
+    });
+
+    let activeCategory = 'all';
+    let viewMode = 'grid';
+
+    const grid = document.getElementById('productGrid');
+    const tableContainer = document.getElementById('tableContainer');
+    const tableBody = document.getElementById('dyesTableBody');
+    const searchInput = document.getElementById('searchInput');
+    const clearSearchBtn = document.getElementById('clearSearchBtn');
+    const resinFilter = document.getElementById('resinFilter');
+    const noResults = document.getElementById('noResults');
+    const countBar = document.getElementById('countBar');
+    const resetFiltersBtn = document.getElementById('resetFiltersBtn');
+    const modal = document.getElementById('productModal');
+
+    function formatCI(ci) {
+      return (!ci || ci === 'Unassigned') ? 'Unassigned' : ci;
+    }
+
+    function getCategory(dye) {
+      const prefix = dye.code.split(' ')[0];
+      if (prefix === 'S.Y.') return 'Yellow';
+      if (prefix === 'S.O.') return 'Orange';
+      if (prefix === 'S.R.') return 'Red';
+      if (prefix === 'S.V.') return 'Violet';
+      if (prefix === 'S.B.') return 'Blue';
+      if (prefix === 'S.G.') return 'Green';
       return 'Other';
     }
 
-    function getCompatibleList(p) {
-      if (Array.isArray(p.compatible_polymers)) {
-        return p.compatible_polymers
-          .filter((x) => typeof x === 'string' || x.status === 'recommended' || x.status === 'limited')
-          .map((x) => typeof x === 'string' ? x : x.polymer);
-      }
-      if (Array.isArray(p.compatibility)) return p.compatibility;
-      return ['PS','ABS','PC','PMMA','PET'];
+    function getCompatibleResins(dye, includeLimited = false) {
+      return (dye.compatible_polymers || []).filter(p =>
+        includeLimited ? (p.status === 'recommended' || p.status === 'limited') : p.status === 'recommended'
+      );
+    }
+
+    function updateCategoryCounts() {
+      const counts = { all: allDyes.length, Yellow: 0, Orange: 0, Red: 0, Violet: 0, Blue: 0, Green: 0, Fluorescent: 0 };
+      allDyes.forEach(d => {
+        const c = getCategory(d);
+        if (counts[c] !== undefined) counts[c]++;
+        if (d.is_fluorescent) counts.Fluorescent++;
+      });
+      Object.keys(counts).forEach(k => {
+        const el = document.querySelector(`[data-count="${k}"]`);
+        if (el) el.textContent = counts[k];
+      });
     }
 
     function render() {
-      const term = document.getElementById('searchInput').value.trim().toLowerCase();
-      const cat = document.getElementById('categoryFilter').value;
-      const grid = document.getElementById('productGrid');
+      const rawTerm = searchInput.value.trim().toLowerCase();
+      const compactTerm = rawTerm.replace(/[\s.]/g, '');
+      const resin = resinFilter.value;
 
-      const filtered = allDyes.filter((p) => {
-        const pCat = getCategory(p);
-        if (cat === 'Fluorescent' && !p.is_fluorescent) return false;
-        else if (cat !== 'all' && cat !== 'Fluorescent' && pCat !== cat) return false;
-        if (term) {
-          const resins = getCompatibleList(p).join(' ');
-          const hay = (p.common_name_en + ' ' + p.code + ' ' + p.cas_no + ' ' + p.colour_index_no + ' ' + (p.chemical_class || '') + ' ' + resins + (p.is_fluorescent ? ' fluorescent' : '')).toLowerCase();
-          if (!hay.includes(term)) return false;
+      clearSearchBtn.classList.toggle('hidden', rawTerm.length === 0);
+      resetFiltersBtn.classList.toggle('hidden', !(rawTerm || activeCategory !== 'all' || resin !== 'all'));
+
+      const filtered = allDyes.filter(dye => {
+        if (activeCategory === 'Fluorescent') {
+          if (!dye.is_fluorescent) return false;
+        } else if (activeCategory !== 'all') {
+          if (getCategory(dye) !== activeCategory) return false;
+        }
+
+        if (resin !== 'all') {
+          const matchResin = (dye.compatible_polymers || []).some(
+            p => p.polymer === resin && (p.status === 'recommended' || p.status === 'limited')
+          );
+          if (!matchResin) return false;
+        }
+
+        if (rawTerm) {
+          const haystack = [
+            dye.common_name_en,
+            dye.code,
+            dye.cas_no,
+            dye.alt_cas || '',
+            dye.colour_index_no,
+            dye.alt_ci || '',
+            dye.chemical_class_en,
+            ...(dye.compatible_polymers || []).map(p => p.polymer),
+            dye.is_fluorescent ? 'fluorescent' : ''
+          ].join(' ').toLowerCase();
+          const compactHaystack = haystack.replace(/[\s.]/g, '');
+          if (!haystack.includes(rawTerm) && !compactHaystack.includes(compactTerm)) {
+            return false;
+          }
         }
         return true;
       });
 
-      document.getElementById('countBar').textContent = 'Showing ' + filtered.length + ' / ' + allDyes.length + ' solvent dyes';
+      countBar.innerHTML = `Showing <strong class="text-sky-700 font-mono">${filtered.length}</strong> / ${allDyes.length} solvent dyes`;
 
       if (filtered.length === 0) {
-        grid.innerHTML = '<div class="col-span-full text-center py-12 bg-white rounded-xl border border-dashed border-slate-300 text-slate-500">No matching solvent dyes found.</div>';
+        grid.classList.add('hidden');
+        tableContainer.classList.add('hidden');
+        noResults.classList.remove('hidden');
         return;
       }
 
-      grid.innerHTML = filtered.map((p) => {
-        const fluBadge = p.is_fluorescent ? '<span class="absolute top-3 left-3 px-2 py-0.5 rounded-full text-[11px] font-bold bg-slate-900/80 text-amber-300 border border-amber-400/40">Fluorescent</span>' : '';
-        return '<div onclick="openModal(\'' + p.code.replace(/'/g, "\\'") + '\')" class="cursor-pointer bg-white rounded-xl border border-slate-200 overflow-hidden shadow-sm hover:shadow-lg hover:-translate-y-1 transition-all flex flex-col">' +
-          '<div class="h-24 relative" style="background:' + (p.color || '#0284c7') + ';">' + fluBadge + '</div>' +
-          '<div class="p-5 flex-1 flex flex-col">' +
-            '<div class="flex justify-between items-baseline mb-1">' +
-              '<span class="font-mono font-bold text-sky-700">' + p.code + '</span>' +
-              '<span class="text-xs font-mono text-slate-400">' + (p.colour_index_no || '') + '</span>' +
-            '</div>' +
-            '<h3 class="text-base font-bold text-slate-900 mb-2">' + p.common_name_en + '</h3>' +
-            '<div class="text-xs text-slate-500 space-y-1 mb-3">' +
-              '<div><strong>CAS:</strong> <span class="font-mono">' + (p.cas_no || 'N/A') + '</span></div>' +
-              '<div><strong>Heat / Light:</strong> <span class="font-mono">' + (p.heat_stability || '-') + ' / ' + (p.light_fastness || '-') + '</span></div>' +
-            '</div>' +
-            '<div class="mt-auto pt-3 border-t border-slate-100 text-xs font-semibold text-sky-600 flex justify-between items-center"><span>View Specifications</span><span>→</span></div>' +
-          '</div>' +
-        '</div>';
+      noResults.classList.add('hidden');
+      if (viewMode === 'grid') {
+        tableContainer.classList.add('hidden');
+        grid.classList.remove('hidden');
+        renderGrid(filtered);
+      } else {
+        grid.classList.add('hidden');
+        tableContainer.classList.remove('hidden');
+        renderTable(filtered);
+      }
+    }
+
+    function renderGrid(dyes) {
+      grid.innerHTML = '';
+      dyes.forEach(dye => {
+        const card = document.createElement('article');
+        card.className = 'dye-card h-full';
+
+        const fluoBadge = dye.is_fluorescent
+          ? `<span class="absolute top-2.5 left-2.5 bg-purple-600 text-white text-[10px] px-2.5 py-0.5 rounded-full z-10 font-bold tracking-wide fluorescent-glow">Fluorescent</span>`
+          : '';
+        const reportBadge = dye.detail_url
+          ? `<span class="absolute top-2.5 right-2.5 bg-slate-900/75 text-sky-200 text-[10px] px-2 py-0.5 rounded-full z-10 font-semibold backdrop-blur-sm border border-sky-400/30">TDS Report</span>`
+          : '';
+
+        const recs = getCompatibleResins(dye, true);
+        const resinChips = recs.slice(0, 4).map(r => {
+          const cls = r.status === 'limited'
+            ? 'bg-amber-50 text-amber-800 border-amber-200'
+            : 'bg-slate-100 text-slate-700 border-slate-200';
+          return `<span class="px-1.5 py-0.5 rounded text-[10px] font-mono font-semibold border ${cls}">${r.polymer}</span>`;
+        }).join('') + (recs.length > 4 ? `<span class="px-1.5 py-0.5 rounded text-[10px] font-mono font-semibold bg-slate-50 text-slate-500 border border-slate-200">+${recs.length - 4}</span>` : '');
+
+        card.innerHTML = `
+          <div class="h-28 w-full relative overflow-hidden group cursor-pointer" onclick="openModal('${dye.code}')">
+            <div class="color-swatch absolute inset-0 w-full h-full" style="background-color: ${dye.color};"></div>
+            <div class="absolute inset-x-0 bottom-0 h-14 bg-gradient-to-t from-slate-950/55 to-transparent"></div>
+            ${fluoBadge}
+            ${reportBadge}
+            <div class="absolute bottom-2.5 right-2.5 bg-white/95 px-2.5 py-0.5 rounded text-xs font-mono font-bold text-slate-800 shadow-sm">
+              ${dye.code}
+            </div>
+          </div>
+
+          <div class="p-5 flex flex-col flex-grow">
+            <div class="mb-2.5">
+              <div class="flex items-start justify-between gap-2">
+                <h3 class="text-base font-bold text-slate-900 leading-snug">${dye.common_name_en}</h3>
+              </div>
+              <span class="inline-block mt-1 px-2 py-0.5 rounded bg-sky-50 text-sky-800 border border-sky-200 text-[10px] font-semibold">${dye.chemical_class_en}</span>
+            </div>
+
+            <div class="text-xs text-slate-500 font-mono space-y-0.5 mb-3">
+              <div><span class="text-slate-400">CAS:</span> ${dye.cas_no}</div>
+              <div><span class="text-slate-400">C.I.:</span> ${formatCI(dye.colour_index_no)}</div>
+            </div>
+
+            <div class="grid grid-cols-2 gap-2 text-xs mb-3">
+              <div class="bg-slate-50 border border-slate-100 p-2 rounded-lg text-center">
+                <span class="block text-[10px] text-slate-400">Heat Stability</span>
+                <span class="font-bold text-slate-800 font-mono">${dye.heat_stability}</span>
+              </div>
+              <div class="bg-slate-50 border border-slate-100 p-2 rounded-lg text-center">
+                <span class="block text-[10px] text-slate-400">Lightfastness</span>
+                <span class="font-bold text-slate-800 font-mono">${dye.light_fastness}</span>
+              </div>
+            </div>
+
+            <div class="flex flex-wrap gap-1 mb-4 mt-auto">
+              ${resinChips}
+            </div>
+
+            <button type="button" onclick="openModal('${dye.code}')" class="w-full py-2 px-3 bg-slate-800 hover:bg-sky-700 text-white text-xs font-bold rounded-lg transition">
+              View Specifications
+            </button>
+          </div>
+        `;
+        grid.appendChild(card);
+      });
+    }
+
+    function renderTable(dyes) {
+      tableBody.innerHTML = dyes.map(dye => {
+        const resins = getCompatibleResins(dye, true).map(r => r.polymer).join(', ');
+        const fluoTag = dye.is_fluorescent ? `<span class="ml-1.5 inline-block px-1.5 py-0.5 rounded text-[10px] font-bold bg-purple-100 text-purple-800">Fluorescent</span>` : '';
+        return `
+          <tr class="hover:bg-sky-50/60 transition cursor-pointer" onclick="openModal('${dye.code}')">
+            <td>
+              <div class="flex items-center gap-2.5">
+                <span class="w-4 h-4 rounded border border-slate-300 shrink-0" style="background:${dye.color}"></span>
+                <div>
+                  <div class="font-bold text-slate-900"><span class="font-mono text-sky-700">${dye.code}</span> ${dye.common_name_en}${fluoTag}</div>
+                </div>
+              </div>
+            </td>
+            <td class="text-xs font-semibold text-slate-700 whitespace-nowrap">${dye.chemical_class_en}</td>
+            <td class="font-mono text-xs whitespace-nowrap">${dye.cas_no}</td>
+            <td class="font-mono text-xs whitespace-nowrap">${formatCI(dye.colour_index_no)}</td>
+            <td class="font-mono text-xs font-bold text-slate-800 whitespace-nowrap">${dye.heat_stability}</td>
+            <td class="font-mono text-xs font-bold text-slate-800 whitespace-nowrap">${dye.light_fastness}</td>
+            <td class="font-mono text-xs text-slate-600 max-w-[200px]">${resins}</td>
+            <td class="text-right whitespace-nowrap" onclick="event.stopPropagation()">
+              <button type="button" onclick="openModal('${dye.code}')" class="px-2.5 py-1 rounded bg-slate-800 hover:bg-sky-700 text-white text-xs font-semibold">Specs</button>
+            </td>
+          </tr>
+        `;
       }).join('');
     }
 
     function openModal(code) {
-      const p = allDyes.find((x) => x.code === code);
-      if (!p) return;
-      document.getElementById('modalBanner').style.background = p.color || '#0284c7';
-      document.getElementById('modalTitle').textContent = p.common_name_en;
-      document.getElementById('modalCode').textContent = p.code;
-      document.getElementById('modalCI').textContent = p.colour_index_no || 'N/A';
-      document.getElementById('modalCAS').textContent = p.cas_no || 'N/A';
-      document.getElementById('modalClass').textContent = p.chemical_class || 'Polymer-Soluble Dye';
-      document.getElementById('modalHeat').textContent = p.heat_stability || 'See TDS';
-      document.getElementById('modalLight').textContent = p.light_fastness || 'See TDS';
-      document.getElementById('modalMelt').textContent = p.melting_point || 'See TDS';
-      document.getElementById('modalMig').textContent = p.migration || 'See TDS';
-      document.getElementById('modalResins').innerHTML = getCompatibleList(p).map((r) => '<span class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-emerald-50 text-emerald-700 border border-emerald-200">✓ ' + r + '</span>').join('');
-      document.getElementById('modalInquiry').href = '/en/contact?product=' + encodeURIComponent(p.common_name_en + ' (' + p.code + ')') + '&type=sample';
-      const modal = document.getElementById('productModal');
+      const dye = allDyes.find(x => x.code === code);
+      if (!dye) return;
+
+      document.getElementById('modalBanner').style.backgroundColor = dye.color || '#0284c7';
+      document.getElementById('modalHeaderCode').textContent = `${dye.code} · ${dye.chemical_class_en}`;
+      document.getElementById('modalTitle').textContent = dye.common_name_en;
+      document.getElementById('modalCode').textContent = dye.code;
+      document.getElementById('modalCI').textContent = formatCI(dye.colour_index_no) + (dye.alt_ci ? ` / ${dye.alt_ci}` : '');
+      document.getElementById('modalCAS').textContent = dye.cas_no;
+
+      const altCasEl = document.getElementById('modalAltCASWrapper');
+      if (dye.alt_cas) {
+        altCasEl.textContent = `Alt. CAS: ${dye.alt_cas}`;
+        altCasEl.classList.remove('hidden');
+      } else {
+        altCasEl.classList.add('hidden');
+      }
+
+      const ecWrapper = document.getElementById('modalECWrapper');
+      if (dye.ec_no) {
+        document.getElementById('modalEC').textContent = dye.ec_no;
+        ecWrapper.classList.remove('hidden');
+      } else {
+        ecWrapper.classList.add('hidden');
+      }
+
+      document.getElementById('modalClass').textContent = dye.chemical_class_en;
+      document.getElementById('modalFluorescentTag').classList.toggle('hidden', !dye.is_fluorescent);
+
+      const appsList = document.getElementById('modalApps');
+      appsList.innerHTML = (dye.applications_en || []).map(a => `<li>${a}</li>`).join('');
+
+      document.getElementById('modalInquiry').href = `/en/contact?product=${encodeURIComponent(dye.common_name_en + ' (' + dye.code + ')')}&type=sample`;
+
+      const detailLink = document.getElementById('modalDetailLink');
+      if (dye.detail_url) {
+        detailLink.href = dye.detail_url;
+        detailLink.classList.remove('hidden');
+      } else {
+        detailLink.classList.add('hidden');
+      }
+
+      document.getElementById('modalHeat').textContent = dye.heat_stability || 'See TDS';
+      document.getElementById('modalLight').textContent = dye.light_fastness || 'See TDS';
+
+      const meltWrap = document.getElementById('modalMeltingWrapper');
+      if (dye.melting_point) {
+        document.getElementById('modalMelt').textContent = dye.melting_point;
+        meltWrap.classList.remove('hidden');
+      } else {
+        meltWrap.classList.add('hidden');
+      }
+
+      const migWrap = document.getElementById('modalMigrationWrapper');
+      if (dye.migration_resistance) {
+        document.getElementById('modalMig').textContent = dye.migration_resistance;
+        migWrap.classList.remove('hidden');
+      } else {
+        migWrap.classList.add('hidden');
+      }
+
+      const resinContainer = document.getElementById('modalResins');
+      resinContainer.innerHTML = '';
+      (dye.compatible_polymers || []).forEach(p => {
+        const badge = document.createElement('span');
+        if (p.status === 'recommended') {
+          badge.className = 'px-2.5 py-1 rounded-full text-xs font-semibold border bg-emerald-50 text-emerald-800 border-emerald-200';
+          badge.textContent = `✓ ${p.polymer}`;
+        } else if (p.status === 'limited') {
+          badge.className = 'px-2.5 py-1 rounded-full text-xs font-semibold border bg-amber-50 text-amber-800 border-amber-200';
+          badge.textContent = `△ ${p.polymer} (Limited)`;
+        } else {
+          badge.className = 'px-2.5 py-1 rounded-full text-xs font-medium border bg-slate-100 text-slate-500 border-slate-200';
+          badge.textContent = `✕ ${p.polymer} (Not rec.)`;
+        }
+        resinContainer.appendChild(badge);
+      });
+
+      const complexArea = document.getElementById('complexDataArea');
+      complexArea.innerHTML = '';
+
+      if (dye.physical_properties_en || dye.bulk_density || dye.metal_content) {
+        const box = document.createElement('div');
+        box.className = 'bg-sky-50/70 border border-sky-200 rounded-xl p-4 text-xs space-y-1.5 text-slate-700';
+        box.innerHTML = `<div class="font-bold text-slate-900 text-sm mb-1">Additional Physical &amp; Heavy-Metal Data</div>` +
+          (dye.physical_properties_en ? `<p><strong>Appearance &amp; Solubility:</strong> ${dye.physical_properties_en}</p>` : '') +
+          (dye.bulk_density ? `<p><strong>Bulk Density:</strong> <span class="font-mono">${dye.bulk_density}</span></p>` : '') +
+          (dye.metal_content ? `<p><strong>Heavy Metal Control:</strong> <span class="font-mono">${dye.metal_content}</span></p>` : '');
+        complexArea.appendChild(box);
+      }
+
+      if (Array.isArray(dye.heat_stability_data)) {
+        const title = document.createElement('h4');
+        title.className = 'font-bold text-xs text-slate-700 uppercase tracking-wider mt-2';
+        title.textContent = `Detailed Heat Stability (${dye.heat_stability_test || '°C'})`;
+        complexArea.appendChild(title);
+
+        const wrap = document.createElement('div');
+        wrap.className = 'overflow-x-auto border border-slate-200 rounded-lg';
+        wrap.innerHTML = `<table class="modal-spec-table min-w-full"><thead><tr><th>Polymer</th><th>Temperature (°C)</th></tr></thead><tbody>` +
+          dye.heat_stability_data.map(i => `<tr><td class="font-semibold">${i.polymer}</td><td class="font-mono">${i.temp}°C</td></tr>`).join('') +
+          `</tbody></table>`;
+        complexArea.appendChild(wrap);
+      }
+
+      if (dye.light_fastness_data && typeof dye.light_fastness_data === 'object') {
+        const title = document.createElement('h4');
+        title.className = 'font-bold text-xs text-slate-700 uppercase tracking-wider mt-2';
+        title.textContent = `Detailed Lightfastness (${dye.light_fastness_test || 'Rating'})`;
+        complexArea.appendChild(title);
+
+        const wrap = document.createElement('div');
+        wrap.className = 'overflow-x-auto border border-slate-200 rounded-lg';
+        const keys = Object.keys(dye.light_fastness_data);
+        const conditions = [];
+        keys.forEach(poly => {
+          Object.keys(dye.light_fastness_data[poly]).forEach(c => {
+            if (!conditions.includes(c)) conditions.push(c);
+          });
+        });
+
+        let html = `<table class="modal-spec-table min-w-full"><thead><tr><th>Polymer</th>` +
+          conditions.map(c => `<th>${c}</th>`).join('') + `</tr></thead><tbody>`;
+        keys.forEach(poly => {
+          html += `<tr><td class="font-semibold">${poly}</td>` +
+            conditions.map(c => `<td class="font-mono">${dye.light_fastness_data[poly][c] || '-'}</td>`).join('') +
+            `</tr>`;
+        });
+        html += `</tbody></table>`;
+        wrap.innerHTML = html;
+        complexArea.appendChild(wrap);
+      }
+
       modal.classList.remove('hidden');
-      modal.classList.add('flex');
+      document.body.style.overflow = 'hidden';
     }
 
     function closeModal() {
-      const modal = document.getElementById('productModal');
       modal.classList.add('hidden');
-      modal.classList.remove('flex');
+      document.body.style.overflow = '';
+    }
+
+    function resetAllFilters() {
+      searchInput.value = '';
+      resinFilter.value = 'all';
+      activeCategory = 'all';
+      document.querySelectorAll('#categoryPills .sd-pill').forEach(btn => {
+        btn.classList.toggle('active', btn.dataset.cat === 'all');
+      });
+      render();
     }
 
     document.addEventListener('DOMContentLoaded', () => {
-      document.getElementById('searchInput').addEventListener('input', render);
-      document.getElementById('categoryFilter').addEventListener('change', render);
-      document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeModal(); });
+      updateCategoryCounts();
       render();
+
+      searchInput.addEventListener('input', render);
+      clearSearchBtn.addEventListener('click', () => {
+        searchInput.value = '';
+        render();
+        searchInput.focus();
+      });
+      resinFilter.addEventListener('change', render);
+      resetFiltersBtn.addEventListener('click', resetAllFilters);
+
+      document.querySelectorAll('#categoryPills .sd-pill').forEach(btn => {
+        btn.addEventListener('click', () => {
+          activeCategory = btn.dataset.cat;
+          document.querySelectorAll('#categoryPills .sd-pill').forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
+          render();
+        });
+      });
+
+      document.getElementById('btnGridView').addEventListener('click', () => {
+        viewMode = 'grid';
+        document.getElementById('btnGridView').classList.add('active');
+        document.getElementById('btnTableView').classList.remove('active');
+        render();
+      });
+
+      document.getElementById('btnTableView').addEventListener('click', () => {
+        viewMode = 'table';
+        document.getElementById('btnTableView').classList.add('active');
+        document.getElementById('btnGridView').classList.remove('active');
+        render();
+      });
+
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && !modal.classList.contains('hidden')) closeModal();
+      });
     });
   </script>
 </body>
