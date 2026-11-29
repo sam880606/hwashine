@@ -4,8 +4,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="icon" href="/favicon.ico" type="image/x-icon">
-  <title>Product Catalog | 40 Organic Pigments, Solvent Dyes &amp; MXD6 — Hwa Shine</title>
-  <meta name="description" content="Explore Hwa Shine's complete catalog of 44 specialty chemical grades: 40 organic pigments (Blue, Orange, Red, Violet, Yellow), solvent dyes, optical brighteners, MXD6 barrier nylon, and Photoinitiator TPO.">
+  <title>Product Catalog | 44 Organic Pigments, Solvent Dyes &amp; MXD6 — Hwa Shine</title>
+  <meta name="description" content="Explore Hwa Shine's complete catalog of 48 specialty chemical grades: 44 organic pigments (Blue, Orange, Red, Violet, Yellow, Brown), solvent dyes, optical brighteners, MXD6 barrier nylon, and Photoinitiator TPO.">
 
   <link rel="canonical" href="https://hwashine.tw/en/products">
   <link rel="alternate" hreflang="zh-Hant" href="https://hwashine.tw/products">
@@ -74,16 +74,16 @@
 <custom-header compact="true"></custom-header>
 <section class="hs-hero">
   <div class="hs-hero-inner">
-    <div class="hs-hero-badge">PRODUCT CATALOG · 46 GRADES</div>
+    <div class="hs-hero-badge">PRODUCT CATALOG · 48 GRADES</div>
     <h1>Product Catalog</h1>
-    <p>Complete portfolio of 40 organic pigments (Blue, Orange, Red, Violet, Yellow), solvent dyes, optical brighteners, MXD6 barrier nylon, and Photoinitiator TPO. Click any product to request 50g lab samples or TDS.</p>
+    <p>Complete portfolio of 44 organic pigments (Blue, Orange, Red, Violet, Yellow, Brown), solvent dyes, optical brighteners, MXD6 barrier nylon, and Photoinitiator TPO. Click any product to request 50g lab samples or TDS.</p>
   </div>
 </section>
 
 <main>
   <div class="catalog-tabs" role="tablist">
-    <button type="button" class="cat-tab active" data-cat="all">All Products <span class="cat-count">46</span></button>
-    <button type="button" class="cat-tab" data-cat="organic"><span class="cat-star">CORE</span> Organic Pigments <span class="cat-count">42</span></button>
+    <button type="button" class="cat-tab active" data-cat="all">All Products <span class="cat-count">48</span></button>
+    <button type="button" class="cat-tab" data-cat="organic"><span class="cat-star">CORE</span> Organic Pigments <span class="cat-count">44</span></button>
     <button type="button" class="cat-tab" data-cat="solvent">Solvent Dyes <span class="cat-count">1</span></button>
     <button type="button" class="cat-tab" data-cat="fluorescent">Optical Brighteners <span class="cat-count">1</span></button>
     <button type="button" class="cat-tab" data-cat="other">Additives &amp; Resins <span class="cat-count">2</span></button>
@@ -112,13 +112,14 @@
         <button type="button" class="pill-btn" data-color="Orange"><span class="color-dot" style="background:#f97316;"></span>Orange (6)</button>
         <button type="button" class="pill-btn" data-color="Red"><span class="color-dot" style="background:#dc2626;"></span>Red (13)</button>
         <button type="button" class="pill-btn" data-color="Violet"><span class="color-dot" style="background:#9333ea;"></span>Violet (2)</button>
-        <button type="button" class="pill-btn" data-color="Yellow"><span class="color-dot" style="background:#facc15;"></span>Yellow (15)</button>
+        <button type="button" class="pill-btn" data-color="Yellow"><span class="color-dot" style="background:#facc15;"></span>Yellow (16)</button>
+        <button type="button" class="pill-btn" data-color="Brown"><span class="color-dot" style="background:#7c2d12;"></span>Brown (1)</button>
       </div>
     </div>
   </div>
 
   <div class="result-bar">
-    <div class="result-count">Showing <strong id="visible-count">46</strong> / 46 products</div>
+    <div class="result-count">Showing <strong id="visible-count">48</strong> / 48 products</div>
     <button type="button" class="reset-btn" id="reset-filters">Reset Filters</button>
   </div>
 
@@ -176,6 +177,8 @@ const PRODUCTS = [
   { code:"PY181", name:"Pigment Yellow 181 (High-Heat Benzimidazolone)", cat:"organic", color:"Yellow", apps:["Halogen-Free"], c1:"#FFA722", c2:"#FFCC76", l:8, h:5, c:5 },
   { code:"PY191", name:"Pigment Yellow 191 (Pyrazolone Calcium Lake)", cat:"organic", color:"Yellow", apps:[], c1:"#FFB300", c2:"#FFE082", l:6, h:5, c:2 },
   { code:"PY192", name:"Pigment Yellow 192 (Heterocyclic Nylon Yellow)", cat:"organic", color:"Yellow", apps:["Nylon","Halogen-Free"], c1:"#FBC02D", c2:"#FFF176", l:7, h:5, c:3 },
+
+  { code:"PBr25", name:"Pigment Brown 25 (Benzimidazolone Reddish Brown)", cat:"organic", color:"Brown", apps:["High Weatherability"], c1:"#5C2318", c2:"#B87A6A", l:8, h:4, c:4 },
 
   { code:"Solvent Dyes", name:"Polymer-Soluble Solvent Dyes (Full Spectrum)", cat:"solvent", color:"Solvent", apps:["Nylon"], c1:"linear-gradient(135deg,#ef4444,#eab308,#3b82f6)", desc:"High-transparency anthraquinone, perinone, and fluorescent solvent dyes for PS, ABS, PC, PMMA, PET, and PA." },
   { code:"OB / OB-1 / KCB", name:"Optical Brightening Agents (OB, OB-1, KCB, KSN, FP-127)", cat:"fluorescent", color:"Brightener", apps:[], c1:"linear-gradient(135deg,#0284c7,#38bdf8)", desc:"Industrial fluorescent brighteners to neutralize polymer yellowing and maximize brightness in plastics, fibers, and coatings." },
