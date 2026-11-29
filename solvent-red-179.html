@@ -321,7 +321,7 @@
                         <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-4 pb-3 border-b border-gray-200">
                             <div>
                                 <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-xs font-bold bg-sky-100 text-sky-800 border border-sky-200">
-                                    <i class="fas fa-project-diagram"></i> IUPAC 標準 2D 化學結構式（SMILES 自動渲染）
+                                    <i class="fas fa-project-diagram"></i> IUPAC 標準 2D 向量結構式
                                 </span>
                                 <h3 class="text-base md:text-lg font-bold text-gray-800 mt-1.5">
                                     C.I. Solvent Red 179 (CAS 6829-22-7) 紫環酮系（無鹵架構）分子結構
@@ -333,10 +333,39 @@
                             </button>
                         </div>
 
-                        <!-- SmilesDrawer Auto-Rendered Standard 2D Vector Structure -->
+                        <!-- Mathematically Derived Planar 2D Vector Perinone Structure (CID 81271) -->
                         <div class="w-full bg-white rounded-lg border border-gray-100 p-4 md:p-6 flex flex-col items-center justify-center">
-                            <svg id="sr179-smiles-svg" width="560" height="300" class="w-full max-w-lg h-auto select-none" role="img" aria-label="溶劑紅 179 (Solvent Red 179, C22H12N2O, CAS 6829-22-7) 標準化學結構式"></svg>
-                            <img id="sr179-fallback-img" src="https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/81271/PNG?image_size=large" alt="溶劑紅 179 (SR179) PubChem 標準化學結構式" class="hidden max-w-md w-full h-auto" />
+                            <svg id="sr179-smiles-svg" viewBox="0 0 540 280" width="540" height="280" class="w-full max-w-lg h-auto select-none" role="img" aria-label="溶劑紅 179 (Solvent Red 179, C22H12N2O, CAS 6829-22-7) 標準化學結構式">
+                            <rect width="540" height="280" fill="#ffffff" rx="8" />
+                            <g stroke="#1e293b" stroke-width="2" stroke-linejoin="round" fill="none">
+                                <polygon points="222.5,99.09 203.5,132 165.5,132 146.5,99.09 165.5,66.18 203.5,66.18" />
+                                <polygon points="222.5,164.91 203.5,197.82 165.5,197.82 146.5,164.91 165.5,132 203.5,132" />
+                                <polygon points="279.5,132 260.5,164.91 222.5,164.91 203.5,132 222.5,99.09 260.5,99.09" />
+                                <polygon points="336.5,164.91 317.5,197.82 279.5,197.82 260.5,164.91 279.5,132 317.5,132" />
+                                <polygon points="393.5,132 374.5,164.91 336.5,164.91 317.5,132 336.5,99.09 374.5,99.09" />
+                                <polygon points="393.5,197.82 374.5,230.73 336.5,230.73 317.5,197.82 336.5,164.91 374.5,164.91" />
+                                <line x1="170.82" y1="70.38" x2="198.18" y2="70.38" stroke-width="1.5" />
+                                <line x1="152.8" y1="101.6" x2="166.48" y2="125.29" stroke-width="1.5" />
+                                <line x1="202.52" y1="125.29" x2="216.2" y2="101.6" stroke-width="1.5" />
+                                <line x1="152.8" y1="167.42" x2="166.48" y2="191.11" stroke-width="1.5" />
+                                <line x1="202.52" y1="191.11" x2="216.2" y2="167.42" stroke-width="1.5" />
+                                <line x1="266.8" y1="167.42" x2="280.48" y2="191.11" stroke-width="1.5" />
+                                <line x1="323.8" y1="129.49" x2="337.48" y2="105.8" stroke-width="1.5" />
+                                <line x1="373.52" y1="105.8" x2="387.2" y2="129.49" stroke-width="1.5" />
+                                <line x1="341.82" y1="160.71" x2="369.18" y2="160.71" stroke-width="1.5" />
+                                <line x1="323.8" y1="200.33" x2="337.48" y2="224.02" stroke-width="1.5" />
+                                <line x1="373.52" y1="224.02" x2="387.2" y2="200.33" stroke-width="1.5" />
+                            </g>
+                            <line x1="262.49" y1="100.24" x2="281.49" y2="67.33" stroke="#dc2626" stroke-width="2" />
+                            <line x1="258.51" y1="97.94" x2="277.51" y2="65.03" stroke="#dc2626" stroke-width="2" />
+                            <!-- Atom Halos & Labels -->
+                            <circle cx="279.5" cy="66.18" r="10" fill="#ffffff" />
+                            <text x="279.5" y="71.18" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="bold" fill="#dc2626">O</text>
+                            <circle cx="279.5" cy="132" r="10" fill="#ffffff" />
+                            <text x="279.5" y="137" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="bold" fill="#0284c7">N</text>
+                            <circle cx="279.5" cy="197.82" r="10" fill="#ffffff" />
+                            <text x="279.5" y="202.82" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="bold" fill="#0284c7">N</text>
+                            </svg>
                             <div class="mt-3 pt-3 border-t border-gray-100 w-full flex flex-wrap justify-center gap-x-6 gap-y-1 text-xs text-slate-500 font-mono">
                                 <span>分子式：C₂₂H₁₂N₂O</span>
                                 <span>分子量：320.34 g/mol</span>
@@ -345,10 +374,9 @@
                                 <span>EC：229-904-5</span>
                             </div>
                         </div>
-                        <script src="https://cdn.jsdelivr.net/npm/smiles-drawer@2.0.1/dist/smiles-drawer.min.js"></script>
                         <script>
                             (function () {
-                                const DYE_SMILES = 'O=C1c2cccc3cccc(c23)C4=Nc5cccc6cccc(c56)N14';
+                                const DYE_SMILES = 'C1=CC2=C3C(=C1)C4=NC5=CC=CC6=C5C(=CC=C6)N4C(=O)C3=CC=C2';
                                 window.copysr179Smiles = function () {
                                     if (navigator.clipboard) {
                                         navigator.clipboard.writeText(DYE_SMILES).then(() => {
@@ -357,41 +385,6 @@
                                         });
                                     }
                                 };
-                                function showFallback() {
-                                    const svg = document.getElementById('sr179-smiles-svg');
-                                    const img = document.getElementById('sr179-fallback-img');
-                                    if (svg) svg.classList.add('hidden');
-                                    if (img) img.classList.remove('hidden');
-                                }
-                                function renderStructure() {
-                                    try {
-                                        if (typeof SmilesDrawer === 'undefined') { showFallback(); return; }
-                                        const drawer = new SmilesDrawer.SvgDrawer({
-                                            width: 560,
-                                            height: 300,
-                                            bondThickness: 2.0,
-                                            padding: 24
-                                        });
-                                        SmilesDrawer.parse(DYE_SMILES, function (tree) {
-                                            drawer.draw(tree, 'sr179-smiles-svg', 'light', false);
-                                            const thumbEl = document.getElementById('sr179-smiles-thumb');
-                                            if (thumbEl) {
-                                                const thumbDrawer = new SmilesDrawer.SvgDrawer({ width: 260, height: 120, bondThickness: 1.8, padding: 10 });
-                                                thumbDrawer.draw(tree, 'sr179-smiles-thumb', 'light', false);
-                                            }
-                                        }, function () {
-                                            showFallback();
-                                        });
-                                    } catch (e) {
-                                        console.error('SmilesDrawer error:', e);
-                                        showFallback();
-                                    }
-                                }
-                                if (document.readyState === 'loading') {
-                                    document.addEventListener('DOMContentLoaded', renderStructure);
-                                } else {
-                                    renderStructure();
-                                }
                             })();
                         </script>
 
@@ -734,7 +727,37 @@
                                 <div class="text-[11px] font-semibold text-gray-400 group-hover:text-perinone-600 mb-1 flex items-center justify-center gap-1">
                                     <i class="fas fa-project-diagram"></i> 分子結構式 (C₂₂H₁₂N₂O)
                                 </div>
-                                <svg id="sr179-smiles-thumb" width="260" height="120" class="w-full h-24 mx-auto"></svg>
+                                <svg id="sr179-smiles-thumb" viewBox="0 0 540 280" width="260" height="120" class="w-full h-28 mx-auto select-none" role="img" aria-label="溶劑紅 179 分子結構縮圖">
+                            <rect width="540" height="280" fill="#ffffff" rx="8" />
+                            <g stroke="#1e293b" stroke-width="2" stroke-linejoin="round" fill="none">
+                                <polygon points="222.5,99.09 203.5,132 165.5,132 146.5,99.09 165.5,66.18 203.5,66.18" />
+                                <polygon points="222.5,164.91 203.5,197.82 165.5,197.82 146.5,164.91 165.5,132 203.5,132" />
+                                <polygon points="279.5,132 260.5,164.91 222.5,164.91 203.5,132 222.5,99.09 260.5,99.09" />
+                                <polygon points="336.5,164.91 317.5,197.82 279.5,197.82 260.5,164.91 279.5,132 317.5,132" />
+                                <polygon points="393.5,132 374.5,164.91 336.5,164.91 317.5,132 336.5,99.09 374.5,99.09" />
+                                <polygon points="393.5,197.82 374.5,230.73 336.5,230.73 317.5,197.82 336.5,164.91 374.5,164.91" />
+                                <line x1="170.82" y1="70.38" x2="198.18" y2="70.38" stroke-width="1.5" />
+                                <line x1="152.8" y1="101.6" x2="166.48" y2="125.29" stroke-width="1.5" />
+                                <line x1="202.52" y1="125.29" x2="216.2" y2="101.6" stroke-width="1.5" />
+                                <line x1="152.8" y1="167.42" x2="166.48" y2="191.11" stroke-width="1.5" />
+                                <line x1="202.52" y1="191.11" x2="216.2" y2="167.42" stroke-width="1.5" />
+                                <line x1="266.8" y1="167.42" x2="280.48" y2="191.11" stroke-width="1.5" />
+                                <line x1="323.8" y1="129.49" x2="337.48" y2="105.8" stroke-width="1.5" />
+                                <line x1="373.52" y1="105.8" x2="387.2" y2="129.49" stroke-width="1.5" />
+                                <line x1="341.82" y1="160.71" x2="369.18" y2="160.71" stroke-width="1.5" />
+                                <line x1="323.8" y1="200.33" x2="337.48" y2="224.02" stroke-width="1.5" />
+                                <line x1="373.52" y1="224.02" x2="387.2" y2="200.33" stroke-width="1.5" />
+                            </g>
+                            <line x1="262.49" y1="100.24" x2="281.49" y2="67.33" stroke="#dc2626" stroke-width="2" />
+                            <line x1="258.51" y1="97.94" x2="277.51" y2="65.03" stroke="#dc2626" stroke-width="2" />
+                            <!-- Atom Halos & Labels -->
+                            <circle cx="279.5" cy="66.18" r="10" fill="#ffffff" />
+                            <text x="279.5" y="71.18" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="bold" fill="#dc2626">O</text>
+                            <circle cx="279.5" cy="132" r="10" fill="#ffffff" />
+                            <text x="279.5" y="137" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="bold" fill="#0284c7">N</text>
+                            <circle cx="279.5" cy="197.82" r="10" fill="#ffffff" />
+                            <text x="279.5" y="202.82" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="bold" fill="#0284c7">N</text>
+                                </svg>
                             </a>
                         </div>
 
