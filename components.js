@@ -220,7 +220,7 @@
         <header class="hs-navbar" role="banner">
           <div class="hs-navbar-inner">
             <a href="${homeHref}" class="hs-brand" aria-label="${isEn ? 'Hwa Shine Co., Ltd. Home' : '華翔興業有限公司首頁'}">
-              <span class="hs-brand-mark">HS</span>
+              <span class="hs-brand-mark"><img src="/images/favicon-logo.png" alt="${isEn ? 'Hwa Shine Logo' : '華翔興業企業標誌'}" width="36" height="36" onerror="this.onerror=null;this.src='/favicon.ico';" /></span>
               <span class="hs-brand-text">
                 <span class="hs-brand-name">${brandName}</span>
                 <span class="hs-brand-sub">${brandSub}</span>
@@ -276,7 +276,7 @@
             <div class="hs-footer-inner">
               <div>
                 <div class="hs-brand" style="margin-bottom: 1rem;">
-                  <span class="hs-brand-mark">HS</span>
+                  <span class="hs-brand-mark"><img src="/images/favicon-logo.png" alt="Hwa Shine Logo" width="36" height="36" onerror="this.onerror=null;this.src='/favicon.ico';" /></span>
                   <span class="hs-brand-text">
                     <span class="hs-brand-name">Hwa Shine Co., Ltd.</span>
                     <span class="hs-brand-sub">TAIWAN SPECIALTY CHEMICALS</span>
@@ -328,7 +328,7 @@
           <div class="hs-footer-inner">
             <div>
               <div class="hs-brand" style="margin-bottom: 1rem;">
-                <span class="hs-brand-mark">HS</span>
+                <span class="hs-brand-mark"><img src="/images/favicon-logo.png" alt="華翔興業企業標誌" width="36" height="36" onerror="this.onerror=null;this.src='/favicon.ico';" /></span>
                 <span class="hs-brand-text">
                   <span class="hs-brand-name">華翔興業有限公司</span>
                   <span class="hs-brand-sub">HWA SHINE CO., LTD.</span>
