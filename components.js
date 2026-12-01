@@ -97,7 +97,7 @@
     { label: '有機顏料', href: '/products?category=organic' },
     { label: '溶劑染料', href: '/solvent-dyes-showcase' },
     { label: '螢光增白劑', href: '/fluorescent/' },
-    { label: '其他', href: '/products?category=other' },
+    { label: '其他產品', href: '/products?category=other' },
     { label: '產品總表', href: '/products' },
     { label: '關於我們', href: '/about' },
   ];
@@ -338,7 +338,7 @@
             </div>
 
             <div>
-              <h4>產品線</h4>
+              <h4>主要供應產品</h4>
               <ul>
                 <li><a href="/products?category=organic">有機顏料</a></li>
                 <li><a href="/titanium-dioxide-showcase">鈦白粉 (TiO₂)</a></li>
