@@ -630,9 +630,6 @@
     <button type="button" class="cat-tab" data-cat="organic">
       <span class="cat-star">主力</span> 有機顏料 <span class="cat-count">44</span>
     </button>
-    <button type="button" class="cat-tab" data-cat="tio2">
-      鈦白粉 TiO₂ <span class="cat-count">1</span>
-    </button>
     <button type="button" class="cat-tab" data-cat="solvent">
       溶劑染料 <span class="cat-count">1</span>
     </button>
@@ -640,7 +637,7 @@
       螢光增白劑 <span class="cat-count">1</span>
     </button>
     <button type="button" class="cat-tab" data-cat="other">
-      助劑 / 機能材料 <span class="cat-count">2</span>
+      其他 <span class="cat-count">3</span>
     </button>
   </div>
 
@@ -1441,20 +1438,20 @@
         <div class="app-tags"><span class="tag highlight">高耐候</span></div>
       </div>
     </a>
-    <!-- ==================== 鈦白粉 (TiO2) 專區 ==================== -->
-    <a href="/titanium-dioxide-showcase" class="product-card" data-type="tio2" data-color="白色" data-apps="高耐候,台灣現貨" data-search="tio2 鈦白粉 二氧化鈦 惠雲鈦業 r-666 r-668 r-k95 r-18 r-2021 hta-301 hta-201 金紅石 銳鈦 台灣現貨">
+    <!-- ==================== 其他產品類別 ==================== -->
+
+    <!-- 鈦白粉系列（惠雲鈦業） -->
+    <a href="/titanium-dioxide-showcase" class="product-card" data-type="other" data-color="其他" data-apps="高耐候,台灣現貨" data-search="tio2 鈦白粉 二氧化鈦 惠雲鈦業 r-666 r-668 r-k95 r-18 r-2021 hta-301 hta-201 金紅石 銳鈦 台灣現貨 其他">
       <div class="color-display">
         <div class="color-full" style="background: linear-gradient(135deg, #ffffff 0%, #f1f5f9 55%, #e0f2fe 100%);"></div>
       </div>
       <div class="card-body">
         <div class="card-header"><span class="product-code">TiO₂</span><span class="ci-badge">Titanium Dioxide</span></div>
         <h2 class="product-name">鈦白粉系列（惠雲鈦業）</h2>
-        <p class="product-desc">收錄惠雲鈦業 7 款金紅石／銳鈦型 TiO₂；R-666（塑膠級）與 R-668（塗料級）台灣現貨供應。</p>
+        <p class="product-desc">供應惠雲鈦業 7 款金紅石／銳鈦型 TiO₂；R-666（塑膠級）與 R-668（塗料級）為台灣現貨庫存。</p>
         <div class="app-tags"><span class="tag highlight">R-666 / R-668 台灣現貨</span><span class="tag highlight">金紅石 / 銳鈦</span></div>
       </div>
     </a>
-
-    <!-- ==================== 其他產品類別 ==================== -->
 
     <!-- 光啟始劑 TPO（點擊開啟介紹視窗） -->
     <div role="button" tabindex="0" onclick="openModal('TPO')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openModal('TPO');}" class="product-card" data-type="other" data-color="其他" data-apps="UV塗料,UV油墨" data-search="tpo 光啟始劑 tpo 吸收波長: 295, 380, 393nm。固化快，適合厚膜。">
@@ -1632,7 +1629,7 @@ function filterProducts() {
 document.addEventListener('DOMContentLoaded', () => {
   const urlParams = new URLSearchParams(window.location.search);
   const categoryParam = urlParams.get('category');
-  if (['all', 'organic', 'tio2', 'solvent', 'fluorescent', 'other'].includes(categoryParam)) {
+  if (['all', 'organic', 'solvent', 'fluorescent', 'other'].includes(categoryParam)) {
     state.cat = categoryParam;
   }
 

@@ -96,7 +96,6 @@
     { label: '首頁', href: '/' },
     { label: '有機顏料', href: '/products?category=organic' },
     { label: '溶劑染料', href: '/solvent-dyes-showcase' },
-    { label: '鈦白粉', href: '/titanium-dioxide-showcase' },
     { label: '螢光增白劑', href: '/fluorescent/' },
     { label: '其他', href: '/products?category=other' },
     { label: '產品總表', href: '/products' },
