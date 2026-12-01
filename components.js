@@ -341,7 +341,7 @@
               <h4>產品線</h4>
               <ul>
                 <li><a href="/products?category=organic">有機顏料</a></li>
-                <li><a href="/titanium-dioxide-showcase">鈦白粉 (R-666 / R-668 現貨)</a></li>
+                <li><a href="/titanium-dioxide-showcase">鈦白粉 (TiO₂)</a></li>
                 <li><a href="/solvent-dyes-showcase">溶劑染料</a></li>
                 <li><a href="/fluorescent/">螢光增白劑</a></li>
                 <li><a href="/PA-MXD6/indexMXD6">MXD6 阻氣尼龍</a></li>
