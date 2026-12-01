@@ -615,9 +615,9 @@
 <custom-header compact="true"></custom-header>
 <section class="hs-hero">
   <div class="hs-hero-inner">
-    <div class="hs-hero-badge">PRODUCT CATALOG · 48 ITEMS</div>
+    <div class="hs-hero-badge">PRODUCT CATALOG · 49 ITEMS</div>
     <h1>產品總表</h1>
-    <p>完整收錄華翔興業主力有機顏料（藍・橙・紅・紫・黃・棕全色系）、溶劑染料、螢光增白劑、光起始劑 TPO 與 MXD6 高性能材料</p>
+    <p>完整收錄華翔興業主力有機顏料（藍・橙・紅・紫・黃・棕全色系）、鈦白粉 (TiO₂)、溶劑染料、螢光增白劑、光起始劑 TPO 與 MXD6 高性能材料</p>
   </div>
 </section>
 
@@ -625,10 +625,13 @@
   <!-- 1. 產品大類頁籤 -->
   <div class="catalog-tabs" role="tablist" aria-label="產品分類">
     <button type="button" class="cat-tab active" data-cat="all">
-      全部產品 <span class="cat-count">48</span>
+      全部產品 <span class="cat-count">49</span>
     </button>
     <button type="button" class="cat-tab" data-cat="organic">
       <span class="cat-star">主力</span> 有機顏料 <span class="cat-count">44</span>
+    </button>
+    <button type="button" class="cat-tab" data-cat="tio2">
+      鈦白粉 TiO₂ <span class="cat-count">1</span>
     </button>
     <button type="button" class="cat-tab" data-cat="solvent">
       溶劑染料 <span class="cat-count">1</span>
@@ -1438,6 +1441,19 @@
         <div class="app-tags"><span class="tag highlight">高耐候</span></div>
       </div>
     </a>
+    <!-- ==================== 鈦白粉 (TiO2) 專區 ==================== -->
+    <a href="/titanium-dioxide-showcase" class="product-card" data-type="tio2" data-color="白色" data-apps="高耐候,台灣現貨" data-search="tio2 鈦白粉 二氧化鈦 惠雲鈦業 r-666 r-668 r-k95 r-18 r-2021 hta-301 hta-201 金紅石 銳鈦 台灣現貨">
+      <div class="color-display">
+        <div class="color-full" style="background: linear-gradient(135deg, #ffffff 0%, #f1f5f9 55%, #e0f2fe 100%);"></div>
+      </div>
+      <div class="card-body">
+        <div class="card-header"><span class="product-code">TiO₂</span><span class="ci-badge">Titanium Dioxide</span></div>
+        <h2 class="product-name">鈦白粉系列（惠雲鈦業）</h2>
+        <p class="product-desc">收錄惠雲鈦業 7 款金紅石／銳鈦型 TiO₂；R-666（塑膠級）與 R-668（塗料級）台灣現貨供應。</p>
+        <div class="app-tags"><span class="tag highlight">R-666 / R-668 台灣現貨</span><span class="tag highlight">金紅石 / 銳鈦</span></div>
+      </div>
+    </a>
+
     <!-- ==================== 其他產品類別 ==================== -->
 
     <!-- 光啟始劑 TPO（點擊開啟介紹視窗） -->
@@ -1616,7 +1632,7 @@ function filterProducts() {
 document.addEventListener('DOMContentLoaded', () => {
   const urlParams = new URLSearchParams(window.location.search);
   const categoryParam = urlParams.get('category');
-  if (['all', 'organic', 'solvent', 'fluorescent', 'other'].includes(categoryParam)) {
+  if (['all', 'organic', 'tio2', 'solvent', 'fluorescent', 'other'].includes(categoryParam)) {
     state.cat = categoryParam;
   }
 
