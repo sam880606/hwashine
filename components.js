@@ -47,6 +47,12 @@
     'py14','py74','py83','py110','py128','py138','py139','py150','py151','py154','py155','py175','py180','py181','py191','py192',
     'pbr25',
     'solvent-dyes-showcase',
+    'solvent-yellow-33','solvent-yellow-98','solvent-yellow-114','solvent-yellow-133',
+    'so60','solvent-orange-63','sr135',
+    'solvent-red-52','solvent-red-111','solvent-red-149','solvent-red-168','solvent-red-179','solvent-red-195','solvent-red-207',
+    'solvent-violet-13',
+    'solvent-blue-35','solvent-blue-67','solvent-blue-78','solvent-blue-97','solvent-blue-104',
+    'sg5','solvent-green-3','solvent-green-28','solvent-black-27',
     'test-standards-guide'
   ]);
 
