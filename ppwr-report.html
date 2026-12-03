@@ -406,7 +406,7 @@
         const mobileMenu = document.getElementById('mobile-menu');
         const menuIcon = document.getElementById('menu-icon');
 
-        menuBtn.addEventListener('click', () => {
+        if (menuBtn && mobileMenu && menuIcon) { menuBtn.addEventListener('click', () => {
             if (mobileMenu.classList.contains('menu-closed')) {
                 mobileMenu.classList.remove('menu-closed');
                 mobileMenu.classList.add('menu-open');
@@ -419,6 +419,7 @@
             lucide.createIcons(); // 重新渲染 icon
         });
 
+        }
         // 動態生成目錄
         document.addEventListener('DOMContentLoaded', () => {
             const tocContainer = document.getElementById('toc-container');
