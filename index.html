@@ -540,6 +540,43 @@
                         </div>
                     </a>
                 </div>
+                <!-- 色母載體材質選型專區 (Masterbatch Cluster) -->
+                <div class="mt-5 mb-5 p-5 sm:p-6 rounded-2xl bg-gradient-to-br from-sky-50/90 to-slate-50 border border-sky-200/80">
+                    <div class="flex flex-col md:flex-row md:items-center justify-between gap-3 mb-4">
+                        <div>
+                            <div class="text-xs font-mono font-bold text-sky-700 mb-0.5">MASTERBATCH MATERIAL CLUSTER · 五大塑膠載體</div>
+                            <h3 class="text-lg font-bold text-slate-900 m-0">色母（Masterbatch）載體材質與原料適配指南</h3>
+                        </div>
+                        <a href="/masterbatch-guide" class="text-xs font-bold text-sky-700 hover:underline shrink-0">查看色母選型總指南樞紐 →</a>
+                    </div>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3">
+                        <a href="/masterbatch-polyolefin" class="p-3.5 rounded-xl bg-white border border-slate-200 hover:border-sky-400 hover:shadow-sm transition-all no-underline">
+                            <div class="text-[11px] font-mono font-bold text-sky-600 mb-1">01 · PE / PP</div>
+                            <div class="text-sm font-bold text-slate-900 mb-1">聚烯烴吹膜與低翹曲色母</div>
+                            <p class="text-[11px] text-slate-500 m-0 leading-relaxed">R-666 / R-K95、PY180/191、PO64、PR149、PB60</p>
+                        </a>
+                        <a href="/masterbatch-pet" class="p-3.5 rounded-xl bg-white border border-slate-200 hover:border-sky-400 hover:shadow-sm transition-all no-underline">
+                            <div class="text-[11px] font-mono font-bold text-emerald-600 mb-1">02 · PET / rPET</div>
+                            <div class="text-sm font-bold text-slate-900 mb-1">化纖紡絲與透明瓶胚色母</div>
+                            <p class="text-[11px] text-slate-500 m-0 leading-relaxed">SR135/179、SY133、SB104、HTA-201、OB-1</p>
+                        </a>
+                        <a href="/masterbatch-engineering-transparent" class="p-3.5 rounded-xl bg-white border border-slate-200 hover:border-sky-400 hover:shadow-sm transition-all no-underline">
+                            <div class="text-[11px] font-mono font-bold text-purple-600 mb-1">03 · PC / PMMA / ABS</div>
+                            <div class="text-sm font-bold text-slate-900 mb-1">透明與光學工程塑膠色母</div>
+                            <p class="text-[11px] text-slate-500 m-0 leading-relaxed">高耐熱溶劑染料、螢光紅 305、SO63、R-666</p>
+                        </a>
+                        <a href="/masterbatch-polyamide" class="p-3.5 rounded-xl bg-white border border-slate-200 hover:border-sky-400 hover:shadow-sm transition-all no-underline">
+                            <div class="text-[11px] font-mono font-bold text-amber-600 mb-1">04 · PA6 / 66 / MXD6</div>
+                            <div class="text-sm font-bold text-slate-900 mb-1">尼龍抗還原與高模溫色母</div>
+                            <p class="text-[11px] text-slate-500 m-0 leading-relaxed">PY192、PR149、SR52、SB97、OB-1 與禁忌表</p>
+                        </a>
+                        <a href="/masterbatch-pvc-elastomers" class="p-3.5 rounded-xl bg-white border border-slate-200 hover:border-sky-400 hover:shadow-sm transition-all no-underline">
+                            <div class="text-[11px] font-mono font-bold text-rose-600 mb-1">05 · PVC / EVA / 橡膠</div>
+                            <div class="text-sm font-bold text-slate-900 mb-1">軟質抗遷移 5 級與發泡色母</div>
+                            <p class="text-[11px] text-slate-500 m-0 leading-relaxed">PR185/176、PO64、PR144、KCB、FP-127</p>
+                        </a>
+                    </div>
+                </div>
             </div>
         </section>
 
@@ -743,6 +780,11 @@
 
         // --- 2. 新聞與技術專欄資料 (categories: 'pigment', 'functional', 'tech') ---
         const newsData = [
+            { date: "2026-12-04", link: "/masterbatch-polyolefin", title: "PE / PP 聚烯烴色母選型指南：吹膜抗黃變、HDPE 低翹曲與抗遷移配方", category: "functional" },
+            { date: "2026-12-04", link: "/masterbatch-pet", title: "PET 聚酯色母選型指南：化纖原液紡絲、BOPET 薄膜、瓶胚與 rPET 提白", category: "functional" },
+            { date: "2026-12-04", link: "/masterbatch-engineering-transparent", title: "PC / PMMA / PS / ABS 透明與工程塑膠色母選型指南", category: "pigment" },
+            { date: "2026-12-04", link: "/masterbatch-polyamide", title: "PA6 / PA66 / PA-MXD6 尼龍色母選型指南：耐高溫抗還原配方與避雷清單", category: "tech" },
+            { date: "2026-12-04", link: "/masterbatch-pvc-elastomers", title: "PVC 軟硬質、EVA 發泡與 TPR / 橡膠色母選型指南：5 級抗遷移配方", category: "pigment" },
             { date: "2026-12-02", link: "/solvent-dye-intermediates-price-surge-2026", title: "2026年中國大陸溶劑染料中間體暴漲之根本成因與受衝擊品種深度研究", category: "pigment" },
             { date: "2026-11-26", link: "/yellow-pigment-guide", title: "黃色有機顏料選型指南：PY74, PY83, PY110, PY138, PY150, PY175, PY180, PY192 等 16 款完整比較", category: "pigment" },
             { date: "2026-11-25", link: "/red-pigment-guide.html", title: "紅色有機顏料選型指南：PR122, PR144, PR149, PR168, PR242, PR254 等 13 款完整比較", category: "pigment" },

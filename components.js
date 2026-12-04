@@ -362,6 +362,7 @@
                 <li><a href="/about">關於我們</a></li>
                 <li><a href="/products">產品中心</a></li>
                 <li><a href="/test-standards-guide">塑膠與塗料測試標準</a></li>
+                <li><a href="/masterbatch-guide">色母載體與配方指南</a></li>
                 <li><a href="/tool.html">顏料資料分析工具</a></li>
                 <li><a href="/en/">English Version</a></li>
                 <li><a href="/contact">聯絡我們</a></li>
