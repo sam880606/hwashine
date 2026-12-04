@@ -541,10 +541,25 @@
         ec_no: '232-318-2',
         chemical_class_en: 'Quinoline (Quinophthalone)',
         physical_properties_en: 'Greenish-yellow powder; soluble in sulfuric acid, DMF and pyridine, sparingly soluble in ethanol, practically insoluble in water (~5.4 mg/L).',
-        melting_point: '230–240°C',
+        melting_point: '~240°C',
         bulk_density: '0.20–0.21 g/cm³',
-        heat_stability: '280°C',
-        light_fastness: '5–6',
+        acid_resistance: '5',
+        alkali_resistance: '2',
+        heat_stability: '250–320°C (10 min)',
+        heat_stability_test: '10 min dwell test (PC 320°C, GP-PS/HI-PS 280°C, ABS/PMMA 250°C)',
+        heat_stability_data: [
+          { polymer: 'PC', temp: '320' },
+          { polymer: 'GP-PS', temp: '280' },
+          { polymer: 'HI-PS', temp: '280' },
+          { polymer: 'ABS', temp: '250' },
+          { polymer: 'PMMA', temp: '250' }
+        ],
+        light_fastness: '5–6 (Transp, PC 6) / 4–5 (Opaque)',
+        light_fastness_test: 'Blue Wool 1-8 (Transparent vs. Opaque)',
+        light_fastness_data: {
+          'General (PS/ABS/PMMA)': { 'Transparent': '5–6', 'Opaque': '4–5' },
+          PC: { 'Transparent': '6', 'Opaque': '4–5' }
+        },
         migration_resistance: '4-5',
         metal_content: 'Total <200 ppm (Fe <100, As <4, Ba <4, Cr <3, Hg <0.05, Zn <10, Pb <1, Se <4, Sb <4, Cd <0.05 ppm)',
         compatible_polymers: [
@@ -566,8 +581,9 @@
         common_name_en: 'Solvent Yellow 98',
         colour_index_no: 'C.I. 56238',
         cas_no: '12671-74-8',
+        alt_cas: '27870-92-4',
         chemical_class_en: 'Thioxanthene',
-        heat_stability: '300°C (PS)',
+        heat_stability: '300–340°C',
         heat_stability_test: 'Tested at Transparent (0.05%) and Reduction (0.2% + 1.0% TiO2) concentrations',
         heat_stability_data: [
           { polymer: 'PS', temp: '300' },
@@ -575,7 +591,7 @@
           { polymer: 'PC', temp: '340' },
           { polymer: 'PET', temp: '300' }
         ],
-        light_fastness: '7 (PS)',
+        light_fastness: '7 (PS) / 7–8 (PC)',
         light_fastness_test: 'Tested at Transparent (0.05%) and Reduction (0.2% + 1.0% TiO2) concentrations',
         light_fastness_data: {
           PS: { 'Transparent (0.05%)': '7', 'Reduction (0.2%+1.0%TiO₂)': '4-5' },
@@ -588,7 +604,7 @@
           { polymer: 'PVC-R', status: 'recommended' },
           { polymer: 'PS', status: 'recommended' },
           { polymer: 'ABS', status: 'recommended' },
-          { polymer: 'PA6', status: 'recommended' },
+          { polymer: 'PA6', status: 'limited' },
           { polymer: 'PC', status: 'recommended' },
           { polymer: 'PMMA', status: 'recommended' },
           { polymer: 'PET', status: 'recommended' },
@@ -611,17 +627,23 @@
         cas_no: '7576-65-0',
         alt_cas: '75216-45-4',
         chemical_class_en: 'Quinophthalone',
+        melting_point: '265–270°C',
+        density: '1.435 g/cm³',
+        bulk_density: '0.26 g/mL',
         heat_stability: '300°C',
-        light_fastness: '7-8',
+        light_fastness: '7',
+        migration_resistance: '4–5 (Transfer)',
         compatible_polymers: [
           { polymer: 'PS', status: 'recommended' },
           { polymer: 'ABS', status: 'recommended' },
           { polymer: 'SAN', status: 'recommended' },
           { polymer: 'PMMA', status: 'recommended' },
           { polymer: 'PET', status: 'recommended' },
-          { polymer: 'PC', status: 'recommended' }
+          { polymer: 'PC', status: 'recommended' },
+          { polymer: 'PE', status: 'not recommended' },
+          { polymer: 'PP', status: 'not recommended' }
         ],
-        applications_en: ['High-heat transparent pure yellow for engineering plastics (PS, PC, PMMA)', 'Non-subliming grade suitable for PET polyester fiber spin dyeing and injection molding'],
+        applications_en: ['High-heat transparent pure yellow for engineering plastics (PS, PC, PMMA)', 'Non-subliming grade suitable for PET polyester fiber spin dyeing and injection molding (not recommended for PE/PP)'],
         detail_url: '/en/solvent-yellow-114'
       },
       {
@@ -791,19 +813,38 @@
         colour_index_no: 'C.I. 68550',
         cas_no: '16294-75-0',
         chemical_class_en: 'Benzothioxanthene',
-        heat_stability: '300°C',
-        light_fastness: '7-8',
+        melting_point: '320°C',
+        density: '1.51 g/cm³',
+        heat_stability: '300–340°C',
+        heat_stability_test: 'PS/ABS/PET 300°C; PC 340°C (Transparent) / 320°C (Reduction)',
+        heat_stability_data: [
+          { polymer: 'PS', temp: '300' },
+          { polymer: 'ABS', temp: '300' },
+          { polymer: 'PC (Transparent)', temp: '340' },
+          { polymer: 'PC (Reduction)', temp: '320' },
+          { polymer: 'PET', temp: '300' }
+        ],
+        light_fastness: '7 (Transp max) / 4–7 (Opaque)',
+        light_fastness_test: 'Blue Wool 1-8 (Transparent max 7 vs. TiO₂ Reduction)',
+        light_fastness_data: {
+          PS: { 'Transparent': '7', 'TiO₂ Reduction': '4' },
+          ABS: { 'Transparent': '6–7', 'TiO₂ Reduction': '4' },
+          PC: { 'Transparent': '7', 'TiO₂ Reduction': '6' },
+          PET: { 'Transparent': '7', 'TiO₂ Reduction': '7' },
+          'PVC-R': { 'Transparent': '6–7', 'TiO₂ Reduction': '5' }
+        },
         compatible_polymers: [
           { polymer: 'PS', status: 'recommended' },
           { polymer: 'SAN', status: 'recommended' },
           { polymer: 'ABS', status: 'recommended' },
           { polymer: 'PMMA', status: 'recommended' },
           { polymer: 'PC', status: 'recommended' },
-          { polymer: 'PA6', status: 'recommended' },
+          { polymer: 'PVC-R', status: 'recommended' },
+          { polymer: 'PA6', status: 'limited' },
           { polymer: 'PET', status: 'recommended' },
           { polymer: 'PBT', status: 'recommended' }
         ],
-        applications_en: ['High-brightness fluorescent reddish-orange transparent plastics and masterbatches', 'PA6, PC, PET engineering polymers and high-visibility safety articles'],
+        applications_en: ['High-brightness fluorescent reddish-orange transparent plastics and masterbatches', 'PC, PET, PS, ABS, and rigid PVC safety articles (limited in PA6)'],
         detail_url: '/en/solvent-orange-63'
       },
       {
@@ -898,23 +939,34 @@
         is_fluorescent: false,
         common_name_en: 'Solvent Red 135',
         colour_index_no: 'C.I. 564120',
-        cas_no: '20749-68-2 / 71902-17-5',
-        alt_cas: '20749-68-2',
+        cas_no: '20749-68-2',
+        alt_cas: '71902-17-5',
         ec_no: '244-007-9',
         chemical_class_en: 'Perinone',
         melting_point: '~318°C',
-        heat_stability: '300–340°C',
-        light_fastness: '7–8',
+        bulk_density: '~0.4 g/cm³',
+        heat_stability: '290–340°C',
+        heat_stability_test: 'PS 300°C / ABS 290°C / PC 340°C / PETP 320°C',
+        heat_stability_data: [
+          { polymer: 'PS', temp: '300' },
+          { polymer: 'ABS', temp: '290' },
+          { polymer: 'PC', temp: '340' },
+          { polymer: 'PETP', temp: '320' }
+        ],
+        light_fastness: '7–8 (Transp) / 7–7-8 (Opaque)',
+        light_fastness_test: 'Blue Wool 1-8 (Transparent vs. Opaque)',
+        light_fastness_data: {
+          Standard: { 'Transparent': '7–8', 'Opaque': '7–7-8' }
+        },
         compatible_polymers: [
           { polymer: 'PS', status: 'recommended' },
           { polymer: 'ABS', status: 'recommended' },
           { polymer: 'PC', status: 'recommended' },
           { polymer: 'PMMA', status: 'recommended' },
           { polymer: 'SAN', status: 'recommended' },
-          { polymer: 'PET', status: 'recommended' },
-          { polymer: 'PA6', status: 'recommended' }
+          { polymer: 'PET', status: 'recommended' }
         ],
-        applications_en: ['Automotive tail-light lenses (PMMA, PC) and outdoor Grade-8 weather-resistant transparent red', 'High-heat engineering plastics and PA6 polyamide coloration'],
+        applications_en: ['Automotive tail-light lenses (PMMA, PC) and outdoor Grade 7–8 weather-resistant transparent red', 'High-heat engineering plastics (PS 300°C, ABS 290°C, PC 340°C, PETP 320°C)'],
         detail_url: '/en/SR135'
       },
       {
@@ -1053,17 +1105,37 @@
         colour_index_no: 'Unassigned',
         cas_no: '164251-88-1',
         chemical_class_en: 'Heterocyclic Azo',
-        heat_stability: '300°C',
-        light_fastness: '7-8',
+        melting_point: '214°C',
+        density: '1.29 g/cm³',
+        heat_stability: '280–330°C',
+        heat_stability_test: 'PS/PET 300°C, ABS 280°C, PC 330°C (Reduction) / 300°C (Transparent)',
+        heat_stability_data: [
+          { polymer: 'PS', temp: '300' },
+          { polymer: 'ABS', temp: '280' },
+          { polymer: 'PC (Reduction)', temp: '330' },
+          { polymer: 'PC (Transparent)', temp: '300' },
+          { polymer: 'PET', temp: '300' }
+        ],
+        light_fastness: '8 (Transp, ABS 6–7) / 5–7 (Opaque)',
+        light_fastness_test: 'Blue Wool 1-8 (Transparent vs. TiO₂ Reduction)',
+        light_fastness_data: {
+          PS: { 'Transparent': '8', 'TiO₂ Reduction': '6' },
+          ABS: { 'Transparent': '6–7', 'TiO₂ Reduction': '5–6' },
+          PC: { 'Transparent': '8', 'TiO₂ Reduction': '7' },
+          PET: { 'Transparent': '8', 'TiO₂ Reduction': '7' },
+          'PVC-R': { 'Transparent': '8', 'TiO₂ Reduction': '7' }
+        },
         compatible_polymers: [
           { polymer: 'PS', status: 'recommended' },
           { polymer: 'ABS', status: 'recommended' },
           { polymer: 'PC', status: 'recommended' },
           { polymer: 'PMMA', status: 'recommended' },
           { polymer: 'SAN', status: 'recommended' },
-          { polymer: 'PET', status: 'recommended' }
+          { polymer: 'PET', status: 'recommended' },
+          { polymer: 'PVC-R', status: 'recommended' },
+          { polymer: 'PA6', status: 'limited' }
         ],
-        applications_en: ['High-chroma bluish-red (BBR) transparent coloration for PC and PMMA', 'PET spin dyeing and weather-resistant optical-grade red'],
+        applications_en: ['High-chroma bluish-red (BBR) transparent coloration for PC, PMMA, and rigid PVC', 'PET spin dyeing and optical-grade transparent red (limited in PA6)'],
         detail_url: '/en/solvent-red-195'
       },
       {
@@ -1361,14 +1433,14 @@
           PS: { 'Standard': '5' }
         },
         compatible_polymers: [
-          { polymer: 'PS', status: 'recommended' },
-          { polymer: 'ABS', status: 'recommended' },
-          { polymer: 'PC', status: 'recommended' },
-          { polymer: 'PMMA', status: 'recommended' },
           { polymer: 'PET', status: 'recommended' },
-          { polymer: 'PA6', status: 'recommended' }
+          { polymer: 'PC', status: 'recommended' },
+          { polymer: 'PS', status: 'recommended' },
+          { polymer: 'ABS', status: 'not recommended' },
+          { polymer: 'PMMA', status: 'not recommended' },
+          { polymer: 'PA6', status: 'not recommended' }
         ],
-        applications_en: ['Bright greenish-blue (cyan) in PET 300°C & PC 300°C (PS baseline 260°C)', 'High-heat PA6, haze-free transparent blue, and PET spin dyeing at 1.0% (6-7 lightfastness)'],
+        applications_en: ['Bright greenish-blue (cyan) in PET 300°C, PC 300°C & PS 260°C baseline', 'Haze-free transparent blue, solvent inks, and PET spin dyeing at 1.0% (6-7 lightfastness; not recommended for ABS, PMMA, PA6)'],
         detail_url: '/en/solvent-blue-67'
       },
       {
@@ -1380,17 +1452,19 @@
         cas_no: '2475-44-7',
         chemical_class_en: 'Anthraquinone',
         melting_point: '220–222°C',
-        heat_stability: '260–280°C',
-        light_fastness: '6-7',
+        bulk_density: '0.263 g/mL',
+        heat_stability: '260°C (5 min)',
+        light_fastness: '6',
+        migration_resistance: '5–6 (Transfer)',
         compatible_polymers: [
           { polymer: 'PS', status: 'recommended' },
           { polymer: 'ABS', status: 'recommended' },
-          { polymer: 'PC', status: 'recommended' },
           { polymer: 'PMMA', status: 'recommended' },
-          { polymer: 'PET', status: 'recommended' },
-          { polymer: 'SAN', status: 'recommended' }
+          { polymer: 'SAN', status: 'recommended' },
+          { polymer: 'PC', status: 'limited' },
+          { polymer: 'PET', status: 'limited' }
         ],
-        applications_en: ['High-concentration transparent blue for engineering and commodity plastics', 'Color masterbatches and process-conditional PET spin dyeing'],
+        applications_en: ['Primarily suited for PS / styrene polymers (ABS, SAN, PMMA) transparent blue (260°C / 5 min)', 'Solvent printing inks, coatings, and low-temperature masterbatches'],
         detail_url: '/en/solvent-blue-78'
       },
       {
@@ -1401,16 +1475,21 @@
         colour_index_no: 'C.I. 615290',
         cas_no: '32724-62-2',
         alt_cas: '61969-44-6',
+        ec_no: '251-178-3',
         chemical_class_en: 'Anthraquinone',
         melting_point: 'approx. 200°C',
-        heat_stability: '300–340°C',
-        heat_stability_test: 'PC 340°C / PET·PS·PMMA·PA6 300°C',
+        heat_stability: '280–340°C',
+        heat_stability_test: 'PC 340°C / PET·PS·PMMA·PA6 300°C / ABS·SAN·PA6.6·PBT 280°C',
         heat_stability_data: [
           { polymer: 'PC', temp: '340' },
           { polymer: 'PET', temp: '300' },
           { polymer: 'PS', temp: '300' },
           { polymer: 'PMMA', temp: '300' },
-          { polymer: 'PA6', temp: '300' }
+          { polymer: 'PA6', temp: '300' },
+          { polymer: 'ABS', temp: '280' },
+          { polymer: 'SAN', temp: '280' },
+          { polymer: 'PA6.6', temp: '280' },
+          { polymer: 'PBT', temp: '280' }
         ],
         light_fastness: '8 (Transparent) / 6 (Opaque)',
         light_fastness_test: 'Transparent (8) vs. Opaque (6)',
@@ -1424,9 +1503,11 @@
           { polymer: 'PMMA', status: 'recommended' },
           { polymer: 'SAN', status: 'recommended' },
           { polymer: 'PET', status: 'recommended' },
-          { polymer: 'PA6', status: 'recommended' }
+          { polymer: 'PA6', status: 'recommended' },
+          { polymer: 'PA6.6', status: 'recommended' },
+          { polymer: 'PBT', status: 'recommended' }
         ],
-        applications_en: ['High-heat engineering plastics (PC 340°C; PET/PS/PMMA/PA6 300°C), optical anti-yellowing toner & automotive lighting components', 'PET preforms and high-purity polyester/PA (food-contact status must be verified per batch & local regulation)'],
+        applications_en: ['High-heat engineering plastics (PC 340°C; PET/PS/PMMA/PA6 300°C; ABS/SAN/PA6.6/PBT 280°C), optical anti-yellowing toner & automotive lighting components', 'PET preforms and high-purity polyester/PA (food-contact status must be verified per batch & local regulation)'],
         detail_url: '/en/solvent-blue-97'
       },
       {
@@ -1436,10 +1517,19 @@
         common_name_en: 'Solvent Blue 104',
         colour_index_no: 'C.I. 61568',
         cas_no: '116-75-6',
+        ec_no: '204-155-7',
         chemical_class_en: 'Anthraquinone',
         melting_point: '~240°C',
+        bulk_density: '~1.25 g/cm³',
         heat_stability: '300–340°C',
-        light_fastness: '6–7 (Transparent up to 7–8)',
+        light_fastness: '6–8 (Transp) / 4–6 (Opaque)',
+        light_fastness_test: 'Blue Wool 1-8 (Transparent vs. Opaque)',
+        light_fastness_data: {
+          PS: { 'Transparent': '7–8', 'Opaque': '6' },
+          PC: { 'Transparent': '7–8', 'Opaque': '6' },
+          PETP: { 'Transparent': '7', 'Opaque': '5–6' },
+          ABS: { 'Transparent': '6', 'Opaque': '4' }
+        },
         compatible_polymers: [
           { polymer: 'PS', status: 'recommended' },
           { polymer: 'ABS', status: 'recommended' },
@@ -1449,7 +1539,7 @@
           { polymer: 'PET', status: 'recommended' },
           { polymer: 'PA6', status: 'limited' }
         ],
-        applications_en: ['Ultra-high-temp engineering plastics molding (PC 340°C, PETP 320°C, PS/ABS 300°C)', 'PET / PA6 spin dyeing (210°C dry-heat setting PET staining 3–4; process evaluation required)'],
+        applications_en: ['Ultra-high-temp engineering plastics molding (PC 340°C, PETP 320°C, PS/ABS 300°C)', 'PET spin dyeing (210°C dry-heat setting PET staining 3–4; process evaluation required)'],
         detail_url: '/en/solvent-blue-104'
       },
 
@@ -1506,19 +1596,34 @@
         colour_index_no: 'C.I. 59075',
         cas_no: '2744-50-5',
         alt_cas: '79869-59-3',
+        ec_no: '220-379-8',
         chemical_class_en: 'Perylene',
         melting_point: '205–211°C',
-        heat_stability: '280°C',
-        light_fastness: '5–6 (Full transparent 6–7)',
+        density: '1.3 g/cm³',
+        bulk_density: '0.3 g/cm³',
+        heat_stability: '300°C',
+        heat_stability_test: 'PS / ABS / PC / PET 300°C',
+        heat_stability_data: [
+          { polymer: 'PS', temp: '300' },
+          { polymer: 'ABS', temp: '300' },
+          { polymer: 'PC', temp: '300' },
+          { polymer: 'PET', temp: '300' }
+        ],
+        light_fastness: '7 (Transp) / 4 (Opaque)',
+        light_fastness_test: 'Blue Wool 1-8 (Transparent vs. TiO₂ Opaque)',
+        light_fastness_data: {
+          Standard: { 'Transparent': '7', 'TiO₂ Opaque': '4' }
+        },
         compatible_polymers: [
           { polymer: 'PS', status: 'recommended' },
           { polymer: 'ABS', status: 'recommended' },
           { polymer: 'SAN', status: 'recommended' },
           { polymer: 'PMMA', status: 'recommended' },
-          { polymer: 'PET', status: 'limited' },
-          { polymer: 'PC', status: 'limited' }
+          { polymer: 'PC', status: 'recommended' },
+          { polymer: 'PET', status: 'recommended' },
+          { polymer: 'PVC-R', status: 'recommended' }
         ],
-        applications_en: ['Fluorescent yellow-green PMMA, PS, and ABS (6–7 lightfastness in full transparent shade; ~280°C heat ceiling)', 'Security marking, safety warning strips, and NDT inspection'],
+        applications_en: ['Fluorescent yellow-green engineering & transparent plastics (PS, ABS, PC, PET, rigid PVC; 300°C heat stability, Grade 7 transparent lightfastness)', 'Security marking, safety warning strips, and NDT inspection'],
         detail_url: '/en/SG5'
       },
       {
@@ -1532,7 +1637,7 @@
         ec_no: '248-895-9',
         chemical_class_en: 'Anthraquinone',
         melting_point: 'approx. 193°C',
-        bulk_density: '0.39–0.50 cm³/g',
+        bulk_density: '0.39–0.50 g/cm³',
         heat_stability: '260–340°C',
         heat_stability_test: 'DIN EN 12877 (PC 340°C, PS/SAN/PMMA 300°C, PET/PBT 280°C)',
         heat_stability_data: [
@@ -1877,12 +1982,14 @@
       const complexArea = document.getElementById('complexDataArea');
       complexArea.innerHTML = '';
 
-      if (dye.physical_properties_en || dye.bulk_density || dye.metal_content) {
+      if (dye.physical_properties_en || dye.density || dye.bulk_density || dye.acid_resistance || dye.alkali_resistance || dye.metal_content) {
         const box = document.createElement('div');
         box.className = 'bg-sky-50/70 border border-sky-200 rounded-xl p-4 text-xs space-y-1.5 text-slate-700';
         box.innerHTML = `<div class="font-bold text-slate-900 text-sm mb-1">Additional Physical Properties &amp; Heavy-Metal Data</div>` +
           (dye.physical_properties_en ? `<p><strong>Appearance &amp; Solubility:</strong> ${dye.physical_properties_en}</p>` : '') +
+          (dye.density ? `<p><strong>Density:</strong> <span class="font-mono">${dye.density}</span></p>` : '') +
           (dye.bulk_density ? `<p><strong>Bulk Density:</strong> <span class="font-mono">${dye.bulk_density}</span></p>` : '') +
+          ((dye.acid_resistance || dye.alkali_resistance) ? `<p><strong>Acid / Alkali Resistance:</strong> <span class="font-mono">Acid ${dye.acid_resistance || '-'} / Alkali ${dye.alkali_resistance || '-'}</span></p>` : '') +
           (dye.metal_content ? `<p><strong>Heavy Metal Control:</strong> <span class="font-mono">${dye.metal_content}</span></p>` : '');
         complexArea.appendChild(box);
       }
