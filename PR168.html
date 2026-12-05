@@ -288,7 +288,7 @@
                 <div class="w-10 h-10 rounded-lg bg-indigo-50 text-indigo-600 flex items-center justify-center shrink-0"><i class="fas fa-shield-alt"></i></div>
                 <div>
                     <div class="text-xs text-slate-500 font-medium">法規與重金屬</div>
-                    <div class="text-base sm:text-lg font-extrabold text-slate-900">無鉛 / RoHS 合規</div>
+                    <div class="text-base sm:text-lg font-extrabold text-slate-900">無鉛 / RoHS 合規（含結構溴／非無鹵）</div>
                 </div>
             </div>
         </div>
@@ -1009,7 +1009,7 @@
                         <a href="/contact" class="block w-full py-3.5 bg-original-scarlet-600 text-white text-center font-bold rounded-lg hover:bg-original-scarlet-700 transition-colors shadow-md transform hover:-translate-y-0.5">
                             <i class="fas fa-file-invoice-dollar mr-2"></i> 索取報價單與 TDS / SDS
                         </a>
-                        <p class="text-xs text-center text-gray-500">提供 50g 樣品測試及批次 COA 檢測報告</p>
+                        <p class="text-xs text-center text-gray-500">可洽詢申請測試樣品及依批次評估提供 COA 檢測參考資料</p>
                     </div>
 
                 </div>
@@ -1026,26 +1026,6 @@
     </button>
 
     <script>
-        function toggleFunctionalGroups() {
-            const highlights = document.getElementById('functionalHighlights');
-            const legend = document.getElementById('structureLegendGrid');
-            const btnText = document.getElementById('toggleBtnText');
-            const toggleBtn = document.getElementById('toggleStructureGroups');
-            if (!highlights || !btnText) return;
-
-            const isVisible = highlights.style.opacity !== '0';
-            if (isVisible) {
-                highlights.style.opacity = '0';
-                if (legend) legend.classList.add('opacity-60');
-                btnText.textContent = '顯示官能基標註';
-                if (toggleBtn) toggleBtn.setAttribute('aria-pressed', 'false');
-            } else {
-                highlights.style.opacity = '1';
-                if (legend) legend.classList.remove('opacity-60');
-                btnText.textContent = '隱藏官能基標註';
-                if (toggleBtn) toggleBtn.setAttribute('aria-pressed', 'true');
-            }
-        }
 
         // 監聽頁面捲動，超過 300px 才顯示回到頂端按鈕
         window.addEventListener('scroll', function () {

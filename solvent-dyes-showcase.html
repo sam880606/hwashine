@@ -653,6 +653,7 @@
           { polymer: 'PMMA', status: 'recommended' },
           { polymer: 'PET', status: 'recommended' },
           { polymer: 'PC', status: 'recommended' },
+          { polymer: 'PA6', status: 'not recommended' },
           { polymer: 'PE', status: 'not recommended' },
           { polymer: 'PP', status: 'not recommended' }
         ],
@@ -827,11 +828,12 @@
           { polymer: 'PMMA', status: 'recommended' },
           { polymer: 'PC', status: 'recommended' },
           { polymer: 'PA6', status: 'recommended' },
+          { polymer: 'PA6.6', status: 'limited' },
           { polymer: 'PET', status: 'recommended' },
           { polymer: 'PBT', status: 'recommended' }
         ],
-        applications_zh: ['PC（可達 350°C）、PA6/PA6.6 與超高溫工程塑膠著色', '車用轉向燈罩與高透明琥珀橙光學件'],
-        applications_en: ['High-temp engineering plastics (PC up to 350°C, PA6/PA6.6)', 'Automotive signal lenses and transparent amber parts'],
+        applications_zh: ['PC（可達 350°C）、PA6（300°C）與高溫工程塑膠著色（PA6.6 高溫強還原環境須先保溫預試或改用耐還原方案）', '車用轉向燈罩與高透明琥珀橙光學件'],
+        applications_en: ['High-temp engineering plastics (PC up to 350°C, PA6 300°C; PA6.6 requires strict dwell pre-trial or reduction-resistant alternative)', 'Automotive signal lenses and transparent amber parts'],
         detail_url: '/SO60'
       },
       {
@@ -925,10 +927,10 @@
           { polymer: 'PMMA', status: 'recommended' },
           { polymer: 'SAN', status: 'recommended' },
           { polymer: 'PET', status: 'recommended' },
-          { polymer: 'PA6', status: 'recommended' }
+          { polymer: 'PA6', status: 'limited' }
         ],
-        applications_zh: ['工程塑膠藍光透明桃紅／紫紅著色', 'PET 與 PA6 聚醯胺纖維紡絲染色'],
-        applications_en: ['Transparent bluish-red shading in engineering plastics', 'Spin dyeing for PET and PA6 polyamide fibers'],
+        applications_zh: ['工程塑膠藍光透明桃紅／紫紅著色', 'PET 原液紡絲染色（PA6 須依實際配方試樣確認後評估）'],
+        applications_en: ['Transparent bluish-red shading in engineering plastics', 'PET fiber spin dyeing (PA6 requires verification via actual formulation trials)'],
         detail_url: '/solvent-red-52'
       },
       {
@@ -968,10 +970,10 @@
           { polymer: 'PMMA', status: 'recommended' },
           { polymer: 'SAN', status: 'recommended' },
           { polymer: 'PC', status: 'recommended' },
-          { polymer: 'PA6', status: 'recommended' }
+          { polymer: 'PA6', status: 'limited' }
         ],
-        applications_zh: ['經典藍光紅（Bluish red）透明 PS、PMMA 與 SAN 射出著色', 'PC/ABS/PA 工程塑料調色與高性價比通用母粒（長滯留注意小分子昇華）'],
-        applications_en: ['Classic bluish-red transparent tinting for PS, PMMA, and SAN', 'Cost-effective masterbatches and PC/ABS/PA molding (mind sublimation under long residence)'],
+        applications_zh: ['經典藍光紅（Bluish red）透明 PS、PMMA 與 SAN 射出著色', 'PC/ABS 工程塑料調色與高性價比通用母粒（PA6 僅限預試評估；長滯留注意小分子昇華）'],
+        applications_en: ['Classic bluish-red transparent tinting for PS, PMMA, and SAN', 'Cost-effective masterbatches and PC/ABS molding (PA6: pre-trial evaluation only; mind sublimation under long residence)'],
         detail_url: '/solvent-red-111'
       },
       {
@@ -1033,7 +1035,7 @@
           { polymer: 'PMMA', status: 'recommended' },
           { polymer: 'SAN', status: 'recommended' },
           { polymer: 'PET', status: 'recommended' },
-          { polymer: 'PA6', status: 'recommended' }
+          { polymer: 'PA6', status: 'limited' }
         ],
         applications_zh: ['鮮豔正紅透明塑膠與包裝材著色', '通用硬質塑膠與室內工程組件'],
         applications_en: ['Bright transparent red for general plastics', 'Transparent consumer packaging and indoor moldings']
@@ -1373,10 +1375,10 @@
           { polymer: 'PMMA', status: 'recommended' },
           { polymer: 'PC', status: 'recommended' },
           { polymer: 'PET', status: 'recommended' },
-          { polymer: 'PA6', status: 'recommended' }
+          { polymer: 'PA6', status: 'limited' }
         ],
-        applications_zh: ['高透明度工程塑膠著色（PC、PMMA、PET、PA6、PS、ABS）', '高分子去黃調色與高耐候透明紫色射出製品'],
-        applications_en: ['Transparent engineering plastics coloring (PC, PMMA, PET, PA6, PS, ABS)', 'Optical anti-yellowing shading and weather-resistant moldings']
+        applications_zh: ['高透明度工程塑膠著色（PC、PMMA、PET、PS、ABS；PA6 僅限條件試樣評估）', '高分子去黃調色與高耐候透明紫色射出製品'],
+        applications_en: ['Transparent engineering plastics coloring (PC, PMMA, PET, PS, ABS; PA6: conditional trial evaluation only)', 'Optical anti-yellowing shading and weather-resistant moldings'],
       },
       {
         name: '溶劑紫 59',
@@ -1472,10 +1474,10 @@
           { polymer: 'PMMA', status: 'recommended' },
           { polymer: 'PC', status: 'recommended' },
           { polymer: 'PET', status: 'recommended' },
-          { polymer: 'PA6', status: 'recommended' }
+          { polymer: 'PA6', status: 'not recommended' }
         ],
-        applications_zh: ['高耐熱無金屬蒽醌藍工程塑膠著色（PC、PA6、PET、PMMA、PS、ABS）', 'PET / PA 聚酯與尼龍原液紡絲著色', '高溶解度溶劑型油墨與透明塗層'],
-        applications_en: ['High-heat metal-free anthraquinone blue for engineering plastics (PC, PA6, PET, PMMA, PS, ABS)', 'PET / PA polyester and polyamide spin dyeing', 'High-solubility solvent inks and transparent coatings']
+        applications_zh: ['高耐熱無金屬蒽醌藍工程塑膠著色（PC、PET、PMMA、PS、ABS）', 'PET 聚酯原液紡絲著色', '高溶解度溶劑型油墨與透明塗層'],
+        applications_en: ['High-heat metal-free anthraquinone blue for engineering plastics (PC, PET, PMMA, PS, ABS)', 'PET polyester spin dyeing', 'High-solubility solvent inks and transparent coatings']
       },
       {
         name: '溶劑藍 63',
@@ -1686,13 +1688,13 @@
           { polymer: 'SAN', status: 'recommended' },
           { polymer: 'PMMA', status: 'recommended' },
           { polymer: 'PET', status: 'recommended' },
-          { polymer: 'PA6', status: 'recommended' },
+          { polymer: 'PA6', status: 'limited' },
           { polymer: 'PVC-R', status: 'recommended' },
           { polymer: 'PPO', status: 'recommended' },
           { polymer: 'PC', status: 'recommended' }
         ],
-        applications_zh: ['深藍光綠透明工程塑膠與光學濾鏡著色（PC 350°C / PS·PMMA·PPO 300°C）', '油品染色、PA6/PET 280°C 著色與工業標識劑'],
-        applications_en: ['Bluish-green transparent plastics & optical filters (PC 350°C, PS/PMMA/PPO 300°C)', 'Hydrocarbon fuel marking, PA6/PET 280°C, and industrial identification'],
+        applications_zh: ['深藍光綠透明工程塑膠與光學濾鏡著色（PC 350°C / PS·PMMA·PPO 300°C）', '油品染色、PET 280°C 著色與工業標識劑（PA6 僅限依條件試樣評估，部分國際標準不建議）'],
+        applications_en: ['Bluish-green transparent plastics & optical filters (PC 350°C, PS/PMMA/PPO 300°C)', 'Hydrocarbon fuel marking, PET 280°C, and industrial identification (PA6: conditional trial evaluation only; not recommended by some standards)'],
         detail_url: '/solvent-green-3'
       },
       {
