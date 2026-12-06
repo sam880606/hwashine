@@ -656,6 +656,7 @@
         crystalLabel: '銳鈦型 Anatase（專用型高檔級）',
         tio2Content: '≥ 98.5%',
         rutileContent: '銳鈦型（L* ≥ 100%）',
+        whiteness: 'L* ≥ 100%',
         oilAbsorption: '≤ 24 g/100g',
         coating: '水分散強化（水分散性 ≥ 80% ・ 低重金屬）',
         summary: '專用型高檔銳鈦型鈦白粉，平均粒徑約 0.25–0.35 μm，具優異白度、純正藍相、高消色力（≥ 107%）、低吸水量與高達 ≥ 80% 之水分散性，粒度分佈均勻、無放射性且重金屬含量低。',
@@ -694,6 +695,7 @@
         crystalLabel: '銳鈦型 Anatase（通用型高檔級）',
         tio2Content: '≥ 98%',
         rutileContent: '銳鈦型（L* ≥ 98%）',
+        whiteness: 'L* ≥ 98%',
         oilAbsorption: '≤ 26 g/100g',
         coating: '高純度低重金屬・優異油分散性（化纖／色母適用）',
         summary: '通用型高檔銳鈦型鈦白粉，兼具高白度、帶藍相、高消色力（≥ 100%）、粒度分佈均勻與優良油分散性，專適化纖消光、色母料、油漆與乳膠漆體系。',
@@ -822,7 +824,7 @@
                 </div>
                 <div>
                   <div class="text-[10px] text-slate-400 font-semibold">${p.crystal === 'Rutile' ? '金紅石轉化' : '白度表現'}</div>
-                  <div class="font-mono font-bold text-slate-800 mt-0.5">${p.rutileContent.split('（')[0]}</div>
+                  <div class="font-mono font-bold text-slate-800 mt-0.5">${p.crystal === 'Rutile' ? p.rutileContent : (p.whiteness || p.rutileContent)}</div>
                 </div>
                 <div>
                   <div class="text-[10px] text-slate-400 font-semibold">吸油量</div>

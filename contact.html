@@ -3,6 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" href="/favicon.ico" type="image/x-icon">
 <title>聯絡我們 - 華翔興業有限公司</title>
   <meta name="description" content="聯絡華翔興業有限公司（台北 101 總部 37 樓），線上索取 50g 有機顏料樣品、TDS／SDS 技術規格表、溶劑染料與 PA-MXD6 專案報價諮詢。">
 <style>
@@ -104,7 +105,7 @@
     gap: 2rem;
   }
 
-  section {
+  main section {
     background-color: var(--hs-bg-card);
     border-radius: 8px;
     box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
@@ -112,7 +113,7 @@
     transition: transform 0.3s ease;
   }
 
-  section:hover {
+  main section:hover {
     transform: translateY(-5px);
   }
 
@@ -242,11 +243,15 @@
         <label for="subject">主題</label>
         <select id="subject" name="subject" required>
           <option value="" disabled selected>請選擇主題</option>
+          <option value="樣品索取">50g 樣品索取</option>
           <option value="產品替代">產品替代</option>
           <option value="新開發案">新開發案</option>
           <option value="技術交流">技術交流</option>
           <option value="其他">其他</option>
         </select>
+
+        <label for="product">產品／型號</label>
+        <input type="text" id="product" name="product" placeholder="例如：PY192、PR122、MXD6 (選填)">
 
         <label for="message">訊息</label>
         <textarea id="message" name="message" rows="5" placeholder="請告知您的應用領域或想連絡的內容" required></textarea>
@@ -264,11 +269,11 @@
         </div>
         <div class="contact-item">
           <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
-          <span>info@hwashine.tw</span>
+          <a href="mailto:info@hwashine.tw">info@hwashine.tw</a>
         </div>
         <div class="contact-item">
           <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
-          <span>02-77337581</span>
+          <a href="tel:0277337581">02-77337581</a>
         </div>
       </div>
     </section>
@@ -331,9 +336,22 @@
       });
     });
 
-    // Animation for sections
-    document.addEventListener('DOMContentLoaded', (event) => {
-      const sections = document.querySelectorAll('section');
+    // Animation for main sections & URL query pre-fill
+    document.addEventListener('DOMContentLoaded', () => {
+      const params = new URLSearchParams(window.location.search);
+      const type = params.get('type');
+      const prod = params.get('product');
+      const subjectSelect = document.getElementById('subject');
+      const productInput = document.getElementById('product');
+      if (subjectSelect) {
+        if (type === 'sample') subjectSelect.value = '樣品索取';
+        else if (type === 'replace') subjectSelect.value = '產品替代';
+      }
+      if (prod && productInput) {
+        productInput.value = prod;
+      }
+
+      const sections = document.querySelectorAll('main section');
       
       const observerOptions = {
         root: null,

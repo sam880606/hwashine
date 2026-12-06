@@ -70,7 +70,8 @@
       if (path === '/products' || path === '/products.html') return '/en/products' + search;
       if (path === '/about' || path === '/about.html') return '/en/about';
       if (path === '/contact' || path === '/contact.html') return '/en/contact' + search;
-      if (path.startsWith('/fluorescent')) return '/en' + rawPath;
+      if (path === '/fluorescent/' || path.startsWith('/fluorescent/')) return '/en' + rawPath;
+      if (path === '/fluorescent') return '/en/fluorescent/';
       const slug = path.replace(/^\//, '').replace(/\.html$/, '');
       if (BILINGUAL_SLUGS.has(slug)) return '/en' + rawPath;
       return '/en/';
@@ -84,7 +85,7 @@
     const target = href.toLowerCase();
 
     if (target.includes('?')) {
-      return full === target || full === target.replace('/products?', '/products.html?');
+      return full === target || full === target.replace('?', '.html?');
     }
     if (target === '/' || target === '/index.html') {
       return path === '/' || path === '/index' || path === '/index.html';
@@ -113,6 +114,7 @@
     { label: 'Organic Pigments', href: '/en/products?category=organic' },
     { label: 'Solvent Dyes', href: '/en/solvent-dyes-showcase' },
     { label: 'Brighteners', href: '/en/fluorescent/' },
+    { label: 'Specialties', href: '/en/products?category=other' },
     { label: 'Catalog', href: '/en/products' },
     { label: 'About', href: '/en/about' },
   ];
@@ -288,7 +290,7 @@
                     <span class="hs-brand-sub">TAIWAN SPECIALTY CHEMICALS</span>
                   </span>
                 </div>
-                <p>Trusted Taiwan supplier of high-performance organic pigments, solvent dyes, optical brighteners, MXD6 barrier nylon, and photoinitiator TPO for coatings, inks, plastics, and engineering polymers.</p>
+                <p>Trusted Taiwan supplier of high-performance organic pigments, solvent dyes, optical brighteners, and MXD6 barrier nylon for coatings, inks, plastics, and engineering polymers.</p>
               </div>
 
               <div>
@@ -297,7 +299,7 @@
                   <li><a href="/en/products?category=organic">Organic Pigments (44 Grades)</a></li>
                   <li><a href="/en/solvent-dyes-showcase">Solvent Dyes (36 Grades)</a></li>
                   <li><a href="/en/fluorescent/">Optical Brighteners (5 Grades)</a></li>
-                  <li><a href="/en/products?category=other">MXD6 Nylon &amp; Photoinitiator TPO</a></li>
+                  <li><a href="/en/products?category=other">MXD6 High-Barrier Nylon</a></li>
                 </ul>
               </div>
 

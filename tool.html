@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-TW">
+<html lang="zh-Hant">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -18,6 +18,7 @@
     <meta property="og:title" content="顏料 Hue & Chroma 座標圖與耐溫耐光查詢系統 | 華翔興業">
     <meta property="og:description" content="線上互動式顏料色相(Hue)與彩度(Chroma)座標分析工具。支援材質篩選與耐溫、耐光、耐候、耐遷移等關鍵指標快速檢索。">
     <meta property="og:url" content="https://hwashine.tw/tool">
+    <meta property="og:image" content="https://hwashine.tw/images/og-brand.jpg">
     <meta property="og:locale" content="zh_TW">
 
     <!-- Twitter Card -->
@@ -26,7 +27,7 @@
     <meta name="twitter:description" content="線上互動式顏料色相(Hue)與彩度(Chroma)座標分析工具，快速檢索塑膠顏料與染料之耐溫、耐光、耐候指標。">
 
     <!-- 企業標識 Favicon -->
-    <link rel="icon" href="favicon.ico" type="image/x-icon">
+    <link rel="icon" href="/favicon.ico" type="image/x-icon">
 
     <!-- JSON-LD 結構化資料 (Schema.org：包含 WebApplication、Organization 與 FAQPage) -->
     <script type="application/ld+json">
@@ -118,7 +119,6 @@
     <!-- 全站統一深色質感工業風設計系統 -->
     <link rel="stylesheet" href="/assets/css/theme.css">
     <script src="/components.js" defer></script>
-  <meta property="og:image" content="https://hwashine.tw/images/og-brand.jpg">
 </head>
 <body class="hs-dark min-h-screen flex flex-col justify-between">
 
@@ -481,21 +481,31 @@
                     let cleanKey = key.toString().trim();
                     const lowerKey = cleanKey.toLowerCase();
 
+                    let multiplyTen = false;
                     // 統一關鍵欄位名稱
                     if (lowerKey === 'hue' || cleanKey === '色相' || lowerKey.includes('hue')) {
                         cleanKey = 'Hue';
                     } else if (lowerKey === 'chroma' || cleanKey === '彩度' || lowerKey.includes('chroma')) {
                         cleanKey = 'Chroma';
-                    } else if (cleanKey === 'SD 1/3所需濃度%' || cleanKey === 'SD 1/3') {
+                    } else if (cleanKey === 'SD 1/3所需濃度%') {
+                        cleanKey = 'SD 1/3所用量g/kg';
+                        multiplyTen = true;
+                    } else if (cleanKey === 'SD 1/3') {
                         cleanKey = 'SD 1/3所用量g/kg';
                     } else if (cleanKey === '品名' || cleanKey === '顏料名稱' || cleanKey === '型號' || cleanKey === 'Color Index' || cleanKey === 'CI') {
                         if (!row['色號']) cleanKey = '色號';
                     }
 
                     const val = row[key];
-                    const trimmedVal = typeof val === 'string' ? val.trim() : val;
+                    let trimmedVal = typeof val === 'string' ? val.trim() : val;
                     if (trimmedVal !== '' && trimmedVal !== null && trimmedVal !== undefined) {
                         hasMeaningfulContent = true;
+                        if (multiplyTen) {
+                            const num = typeof trimmedVal === 'number' ? trimmedVal : Number(trimmedVal);
+                            if (!isNaN(num)) {
+                                trimmedVal = Number((num * 10).toPrecision(6));
+                            }
+                        }
                     }
                     cleanRow[cleanKey] = trimmedVal;
                 }
@@ -623,25 +633,25 @@
                 return 'RED';
             }
 
-            // 識別字首 (含顏料 P 與溶劑染料 S、分散染料 D、螢光顏料 F 等，以及中文關鍵字)
-            const isPBr = /^PBR\d*/.test(normalized) || /^SBR\d*/.test(normalized) || nameStr.includes('棕');
-            const isPBk = /^PBK\d*/.test(normalized) || /^SBK\d*/.test(normalized) || nameStr.includes('黑');
-            const isPW  = /^PW\d*/.test(normalized)  || nameStr.includes('白') || nameStr.includes('鈦白');
-            const isPR  = /^PR\d*/.test(normalized)  || /^SR\d*/.test(normalized) || /^DR\d*/.test(normalized) || nameStr.includes('紅');
-            const isPO  = /^PO\d*/.test(normalized)  || /^SO\d*/.test(normalized) || nameStr.includes('橘') || nameStr.includes('橙');
-            const isPY  = /^PY\d*/.test(normalized)  || /^SY\d*/.test(normalized) || /^DY\d*/.test(normalized) || nameStr.includes('黃');
-            const isPG  = /^PG\d*/.test(normalized)  || /^SG\d*/.test(normalized) || nameStr.includes('綠');
-            const isPB  = (/^PB\d*/.test(normalized) || /^SB\d*/.test(normalized) || nameStr.includes('藍')) && !isPBr && !isPBk;
-            const isPV  = /^PV\d*/.test(normalized)  || /^SV\d*/.test(normalized) || nameStr.includes('紫');
+            // 1. 優先比對標準代號前綴（避免如「紅光藍 PB15:1」「綠光藍 PB15:3」被中文敘述誤判）
+            if (/^(PBK|SBK)\d*/.test(normalized) || /^PW\d*/.test(normalized)) return 'OTHER';
+            if (/^(PBR|SBR)\d*/.test(normalized)) return 'BROWN';
+            if (/^(PR|SR|DR)\d*/.test(normalized)) return 'RED';
+            if (/^(PO|SO)\d*/.test(normalized)) return 'ORANGE';
+            if (/^(PY|SY|DY)\d*/.test(normalized)) return 'YELLOW';
+            if (/^(PG|SG)\d*/.test(normalized)) return 'GREEN';
+            if (/^(PB|SB)\d*/.test(normalized)) return 'BLUE';
+            if (/^(PV|SV)\d*/.test(normalized)) return 'PURPLE';
 
-            if (isPBk || isPW) return 'OTHER';
-            if (isPBr) return 'BROWN';
-            if (isPR)  return 'RED';
-            if (isPO)  return 'ORANGE';
-            if (isPY)  return 'YELLOW';
-            if (isPG)  return 'GREEN';
-            if (isPB)  return 'BLUE';
-            if (isPV)  return 'PURPLE';
+            // 2. 無標準代號前綴時，再比對中文色系關鍵字
+            if (nameStr.includes('黑') || nameStr.includes('白') || nameStr.includes('鈦白')) return 'OTHER';
+            if (nameStr.includes('棕')) return 'BROWN';
+            if (nameStr.includes('紅')) return 'RED';
+            if (nameStr.includes('橘') || nameStr.includes('橙')) return 'ORANGE';
+            if (nameStr.includes('黃')) return 'YELLOW';
+            if (nameStr.includes('綠')) return 'GREEN';
+            if (nameStr.includes('藍')) return 'BLUE';
+            if (nameStr.includes('紫')) return 'PURPLE';
 
             // 若無標準字首，則依賴 Hue 與 Chroma 角度進行無縫分類 (確保 0~360 度沒有任何死角)
             if (!isNaN(hue)) {
@@ -657,6 +667,17 @@
             }
 
             return 'OTHER';
+        }
+
+        function meetsMinThreshold(rawVal, minVal) {
+            if (isNaN(minVal)) return true;
+            if (rawVal === undefined || rawVal === null) return false;
+            const str = rawVal.toString().trim();
+            if (str === '' || str === '~' || str === '-' || str.toUpperCase() === 'N/A' || str.startsWith('<') || str.startsWith('＜')) {
+                return false;
+            }
+            const num = extractNumber(str);
+            return !isNaN(num) && num >= minVal;
         }
 
         function updateView() {
@@ -689,42 +710,12 @@
                     if (!matched) return false;
                 }
 
-                // 3. 進階理化指標篩選 (只要欄位是 ~ 或空值，一律放行)
-                if (!isNaN(minTintLight)) {
-                    const rawVal = row['沖淡色耐光'];
-                    if (rawVal !== '~' && rawVal !== '' && rawVal !== undefined) {
-                        const val = extractNumber(rawVal);
-                        if (!isNaN(val) && val < minTintLight) return false;
-                    }
-                }
-                if (!isNaN(minFullLight)) {
-                    const rawVal = row['本色耐光'];
-                    if (rawVal !== '~' && rawVal !== '' && rawVal !== undefined) {
-                        const val = extractNumber(rawVal);
-                        if (!isNaN(val) && val < minFullLight) return false;
-                    }
-                }
-                if (!isNaN(minHeat)) {
-                    const rawVal = row['耐溫'];
-                    if (rawVal !== '~' && rawVal !== '' && rawVal !== undefined) {
-                        const val = extractNumber(rawVal);
-                        if (!isNaN(val) && val < minHeat) return false;
-                    }
-                }
-                if (!isNaN(minWeather)) {
-                    const rawVal = row['耐候'];
-                    if (rawVal !== '~' && rawVal !== '' && rawVal !== undefined) {
-                        const val = extractNumber(rawVal);
-                        if (!isNaN(val) && val < minWeather) return false;
-                    }
-                }
-                if (!isNaN(minMigration)) {
-                    const rawVal = row['耐遷移'];
-                    if (rawVal !== '~' && rawVal !== '' && rawVal !== undefined) {
-                        const val = extractNumber(rawVal);
-                        if (!isNaN(val) && val < minMigration) return false;
-                    }
-                }
+                // 3. 進階理化指標篩選（設定門檻時，缺值、非數值與 '<' 前綴數值不放行通過）
+                if (!meetsMinThreshold(row['沖淡色耐光'], minTintLight)) return false;
+                if (!meetsMinThreshold(row['本色耐光'], minFullLight)) return false;
+                if (!meetsMinThreshold(row['耐溫'], minHeat)) return false;
+                if (!meetsMinThreshold(row['耐候'], minWeather)) return false;
+                if (!meetsMinThreshold(row['耐遷移'], minMigration)) return false;
 
                 // 4. 解析 Hue 與 Chroma
                 const hue = extractNumber(row['Hue']);

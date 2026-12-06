@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="icon" href="/favicon.ico" type="image/x-icon">
   <title>Product Catalog | 44 Organic Pigments &amp; Solvent Dyes — Hwa Shine</title>
-  <meta name="description" content="Explore Hwa Shine's complete catalog of 49 specialty chemical grades: 44 organic pigments (Blue, Orange, Red, Violet, Yellow, Brown), titanium dioxide (TiO₂), solvent dyes, optical brighteners, MXD6 barrier nylon, and Photoinitiator TPO.">
+  <meta name="description" content="Explore Hwa Shine's complete catalog of 47 specialty chemical grades: 44 organic pigments (Blue, Orange, Red, Violet, Yellow, Brown), solvent dyes, optical brighteners, and MXD6 barrier nylon.">
 
   <link rel="canonical" href="https://hwashine.tw/en/products">
   <link rel="alternate" hreflang="zh-Hant" href="https://hwashine.tw/products">
@@ -80,19 +80,19 @@
 <custom-header compact="true"></custom-header>
 <section class="hs-hero">
   <div class="hs-hero-inner">
-    <div class="hs-hero-badge">PRODUCT CATALOG · 49 GRADES</div>
+    <div class="hs-hero-badge">PRODUCT CATALOG · 47 GRADES</div>
     <h1>Product Catalog</h1>
-    <p>Complete portfolio of 44 organic pigments (Blue, Orange, Red, Violet, Yellow, Brown), titanium dioxide (TiO₂), solvent dyes, optical brighteners, MXD6 barrier nylon, and Photoinitiator TPO. Click any product to request 50g lab samples or TDS.</p>
+    <p>Complete portfolio of 44 organic pigments (Blue, Orange, Red, Violet, Yellow, Brown), solvent dyes, optical brighteners, and MXD6 barrier nylon. Click any product to request 50g lab samples or TDS.</p>
   </div>
 </section>
 
 <main>
   <div class="catalog-tabs" role="tablist">
-    <button type="button" class="cat-tab active" data-cat="all">All Products <span class="cat-count">49</span></button>
+    <button type="button" class="cat-tab active" data-cat="all">All Products <span class="cat-count">47</span></button>
     <button type="button" class="cat-tab" data-cat="organic"><span class="cat-star">CORE</span> Organic Pigments <span class="cat-count">44</span></button>
     <button type="button" class="cat-tab" data-cat="solvent">Solvent Dyes <span class="cat-count">1</span></button>
     <button type="button" class="cat-tab" data-cat="fluorescent">Optical Brighteners <span class="cat-count">1</span></button>
-    <button type="button" class="cat-tab" data-cat="other">Additives &amp; Resins <span class="cat-count">3</span></button>
+    <button type="button" class="cat-tab" data-cat="other">Specialties <span class="cat-count">1</span></button>
   </div>
 
   <div class="filter-panel">
@@ -125,7 +125,7 @@
   </div>
 
   <div class="result-bar">
-    <div class="result-count">Showing <strong id="visible-count">49</strong> / 49 products</div>
+    <div class="result-count">Showing <strong id="visible-count">47</strong> / 47 products</div>
     <button type="button" class="reset-btn" id="reset-filters">Reset Filters</button>
   </div>
 
@@ -143,7 +143,7 @@
 
 <script>
 const PRODUCTS = [
-  { code:"PB15:0", name:"Pigment Blue 15:0 (α-CuPc)", cat:"organic", color:"Blue", apps:["High Weatherability","Halogen-Free"], c1:"#1941E6", c2:"#2A8CF5", l:7, h:3, c:1 },
+  { code:"PB15:0", name:"Pigment Blue 15:0 (α-CuPc)", cat:"organic", color:"Blue", apps:["High Weatherability","Halogen-Free"], c1:"#1941E6", c2:"#2A8CF5", l:8, h:2, c:1 },
   { code:"PB15:1", name:"Pigment Blue 15:1 (Stabilized α-CuPc)", cat:"organic", color:"Blue", apps:["High Weatherability"], c1:"#1941E6", c2:"#2A8CF5", l:8, h:3, c:1 },
   { code:"PB15:3", name:"Pigment Blue 15:3 (β-CuPc Cyan)", cat:"organic", color:"Blue", apps:["Nylon","High Weatherability","Halogen-Free"], c1:"#1755DC", c2:"#16A0E6", l:8, h:5, c:1 },
   { code:"PB15:4", name:"Pigment Blue 15:4 (Anti-Flocculating β-CuPc)", cat:"organic", color:"Blue", apps:["High Weatherability","Halogen-Free"], c1:"#1755DC", c2:"#16A0E6", l:8, h:3, c:2 },
@@ -154,12 +154,12 @@ const PRODUCTS = [
   { code:"PO34", name:"Pigment Orange 34 (Diarylide Orange)", cat:"organic", color:"Orange", apps:[], c1:"#EC2800", c2:"#FF976A", l:5, h:3, c:2 },
   { code:"PO36", name:"Pigment Orange 36 (Benzimidazolone Orange)", cat:"organic", color:"Orange", apps:["High Weatherability"], c1:"#D84012", c2:"#FF7D4D", l:8, h:2, c:3 },
   { code:"PO43", name:"Pigment Orange 43 (Perinone Orange)", cat:"organic", color:"Orange", apps:["High Weatherability","Halogen-Free"], c1:"#E84A1A", c2:"#FBA67A", l:8, h:4, c:5 },
-  { code:"PO64", name:"Pigment Orange 64 (Benzimidazolone Orange)", cat:"organic", color:"Orange", apps:["Halogen-Free"], c1:"#E84A05", c2:"#FF9E5E", l:7, h:4, c:4 },
+  { code:"PO64", name:"Pigment Orange 64 (Benzimidazolone Orange)", cat:"organic", color:"Orange", apps:["Halogen-Free"], c1:"#E84A05", c2:"#FF9E5E", l:7, h:5, c:4 },
   { code:"PO72", name:"Pigment Orange 72 (High-Heat Benzimidazolone)", cat:"organic", color:"Orange", apps:["High Weatherability","Halogen-Free"], c1:"#EF6C00", c2:"#FFCC80", l:8, h:5, c:5 },
 
-  { code:"PR122", name:"Pigment Red 122 (Quinacridone Magenta)", cat:"organic", color:"Red", apps:["Nylon","High Weatherability","Halogen-Free"], c1:"#5B0011", c2:"#E88FD3", l:8, h:5, c:4 },
-  { code:"PR144", name:"Pigment Red 144 (Disazo Condensation Red)", cat:"organic", color:"Red", apps:["300°C Plastics","PVC Migration-Fast"], c1:"#B81420", c2:"#F28B9E", l:7, h:5, c:3 },
-  { code:"PR149", name:"Pigment Red 149 (Halogen-Free Perylene Red)", cat:"organic", color:"Red", apps:["Nylon","High Weatherability","Halogen-Free"], c1:"#D91E26", c2:"#F87171", l:8, h:5, c:5 },
+  { code:"PR122", name:"Pigment Red 122 (Quinacridone Magenta)", cat:"organic", color:"Red", apps:["Nylon (PA6 Limited)","High Weatherability","Halogen-Free"], c1:"#5B0011", c2:"#E88FD3", l:8, h:5, c:4 },
+  { code:"PR144", name:"Pigment Red 144 (Disazo Condensation Red)", cat:"organic", color:"Red", apps:["300°C Plastics","PVC Migration-Fast"], c1:"#B81420", c2:"#F28B9E", l:8, h:5, c:3 },
+  { code:"PR149", name:"Pigment Red 149 (Halogen-Free Perylene Red)", cat:"organic", color:"Red", apps:["Nylon (PA6 Limited)","High Weatherability","Halogen-Free","PP/PET Fiber"], c1:"#D91E26", c2:"#F87171", l:8, h:5, c:5 },
   { code:"PR146", name:"Pigment Red 146 (Naphthol AS Bluish Red)", cat:"organic", color:"Red", apps:[], c1:"#D3170E", c2:"#E89FC1", l:6, h:3, c:2 },
   { code:"PR166", name:"Pigment Red 166 (Disazo Condensation Scarlet)", cat:"organic", color:"Red", apps:[], c1:"#E34234", c2:"#FF7F7F", l:8, h:5, c:3 },
   { code:"PR168", name:"Pigment Red 168 (Dibromoanthanthrone Red)", cat:"organic", color:"Red", apps:["High Weatherability"], c1:"#DC2626", c2:"#FCA5A5", l:8, h:3, c:5 },
@@ -180,12 +180,12 @@ const PRODUCTS = [
   { code:"PY110", name:"Pigment Yellow 110 (Isoindolinone Yellow)", cat:"organic", color:"Yellow", apps:["High Weatherability"], c1:"#FB8C00", c2:"#FFCC80", l:8, h:5, c:5 },
   { code:"PY128", name:"Pigment Yellow 128 (Disazo Condensation Yellow)", cat:"organic", color:"Yellow", apps:["High Weatherability"], c1:"#FFEE58", c2:"#FFF9C4", l:8, h:3, c:5 },
   { code:"PY138", name:"Pigment Yellow 138 (Quinophthalone Yellow)", cat:"organic", color:"Yellow", apps:["High Weatherability"], c1:"#F9DA2E", c2:"#FFF176", l:8, h:5, c:4 },
-  { code:"PY139", name:"Pigment Yellow 139 (Isoindoline Yellow)", cat:"organic", color:"Yellow", apps:["High Weatherability","Halogen-Free"], c1:"#FFA000", c2:"#FFECB3", l:8, h:4, c:3 },
+  { code:"PY139", name:"Pigment Yellow 139 (Isoindoline Yellow)", cat:"organic", color:"Yellow", apps:["High Weatherability","Halogen-Free"], c1:"#FFA000", c2:"#FFECB3", l:8, h:3, c:3 },
   { code:"PY150", name:"Pigment Yellow 150 (Nickel Azo Complex)", cat:"organic", color:"Yellow", apps:["High Weatherability"], c1:"#9E7E08", c2:"#FFD600", l:8, h:5, c:3 },
   { code:"PY151", name:"Pigment Yellow 151 (Benzimidazolone Yellow)", cat:"organic", color:"Yellow", apps:["Halogen-Free"], c1:"#FFEB3B", c2:"#FFFF8D", l:7, h:3, c:3 },
   { code:"PY154", name:"Pigment Yellow 154 (Benzimidazolone Yellow)", cat:"organic", color:"Yellow", apps:["High Weatherability"], c1:"#FFC107", c2:"#FFE57F", l:8, h:2, c:3 },
   { code:"PY155", name:"Pigment Yellow 155 (Disazo Greenish Yellow)", cat:"organic", color:"Yellow", apps:["Halogen-Free"], c1:"#FFCA28", c2:"#FFF59D", l:7, h:3, c:3 },
-  { code:"PY175", name:"Pigment Yellow 175 (Coating Grade · Halogen-Free Lemon Yellow)", cat:"organic", color:"Yellow", apps:["Coating Grade","High Weatherability","Halogen-Free"], c1:"#F2E205", c2:"#F7F07A", l:8, h:3, c:4 },
+  { code:"PY175", name:"Pigment Yellow 175 (Coating Grade · Halogen-Free Lemon Yellow)", cat:"organic", color:"Yellow", apps:["Coating Grade","High Weatherability","Halogen-Free"], c1:"#F2E205", c2:"#F7F07A", l:8, h:2, c:4 },
   { code:"PY180", name:"Pigment Yellow 180 (Benzimidazolone Yellow)", cat:"organic", color:"Yellow", apps:["Halogen-Free"], c1:"#FDD835", c2:"#FFF9C4", l:7, h:4, c:3 },
   { code:"PY181", name:"Pigment Yellow 181 (High-Heat Benzimidazolone)", cat:"organic", color:"Yellow", apps:["Halogen-Free"], c1:"#FFA722", c2:"#FFCC76", l:8, h:5, c:5 },
   { code:"PY191", name:"Pigment Yellow 191 (Pyrazolone Calcium Lake)", cat:"organic", color:"Yellow", apps:[], c1:"#FFB300", c2:"#FFE082", l:6, h:5, c:2 },
@@ -195,9 +195,7 @@ const PRODUCTS = [
 
   { code:"Solvent Dyes", name:"Polymer-Soluble Solvent Dyes (Full Spectrum)", cat:"solvent", color:"Solvent", apps:["Nylon"], c1:"linear-gradient(135deg,#ef4444,#eab308,#3b82f6)", desc:"High-transparency anthraquinone, perinone, and fluorescent solvent dyes for PS, ABS, PC, PMMA, PET, and PA." },
   { code:"OB / OB-1 / KCB", name:"Optical Brightening Agents (OB, OB-1, KCB, KSN, FP-127)", cat:"fluorescent", color:"Brightener", apps:[], c1:"linear-gradient(135deg,#0284c7,#38bdf8)", desc:"Industrial fluorescent brighteners to neutralize polymer yellowing and maximize brightness in plastics, fibers, and coatings." },
-  { code:"TiO₂", name:"Titanium Dioxide Series (TiO2 / Rutile & Anatase)", cat:"other", color:"Other", apps:["High Weatherability"], c1:"linear-gradient(135deg,#ffffff 0%,#f1f5f9 55%,#e0f2fe 100%)", desc:"Industrial Rutile and Anatase titanium dioxide grades for plastics masterbatch, coatings, and printing inks.", url:"/titanium-dioxide-showcase", cta:"Open TiO₂ Catalog" },
-  { code:"MXD6", name:"High-Barrier Polyamide MXD6 (M5800 / M5800H / M6100 / M6400)", cat:"other", color:"Polymer", apps:["Nylon","High Weatherability","Halogen-Free"], c1:"linear-gradient(135deg,#1e293b,#475569)", desc:"Meta-xylylene adipamide nylon with exceptional oxygen barrier, low water absorption, and high modulus for metal replacement and packaging." },
-  { code:"TPO", name:"Photoinitiator TPO (UV Curing)", cat:"other", color:"Additive", apps:[], c1:"linear-gradient(135deg,#475569,#94a3b8)", desc:"Free-radical Type I UV photoinitiator with strong 350–400nm absorption, ideal for TiO2-pigmented white coatings, inks, and thick UV films." }
+  { code:"MXD6", name:"High-Barrier Polyamide MXD6 (M5800 / M5800H / M6100 / M6400)", cat:"other", color:"Polymer", apps:["Nylon","High Weatherability","Halogen-Free"], c1:"linear-gradient(135deg,#1e293b,#475569)", desc:"Meta-xylylene adipamide nylon with exceptional oxygen barrier, low water absorption, and high modulus for metal replacement and packaging." }
 ];
 
 function makeBars(val, max, cls) {
@@ -214,7 +212,7 @@ function render() {
   const filtered = PRODUCTS.filter((p) => {
     if (state.cat !== 'all' && p.cat !== state.cat) return false;
     if (state.color && p.color !== state.color) return false;
-    if (state.app && !p.apps.includes(state.app)) return false;
+    if (state.app && !p.apps.some((a) => a === state.app || a.startsWith(state.app + ' ('))) return false;
     if (state.term) {
       const hay = `${p.code} ${p.name} ${p.color} ${p.apps.join(' ')} ${p.desc || ''}`.toLowerCase();
       if (!hay.includes(state.term)) return false;

@@ -69,7 +69,7 @@
                                "name":  "PR242 適合用於哪些塑膠？",
                                "acceptedAnswer":  {
                                                       "@type":  "Answer",
-                                                      "text":  "非常廣泛。由於耐熱高達 300℃ 且不遷移，它適用於 PP, PE, PVC, ABS, PS, PET 甚至部分工程塑料，是高端塑膠著色的主力紅。"
+                                                      "text":  "適用於 PP, PE, PVC, ABS, PS 等常用塑膠（耐熱達 300°C 且不遷移）；至於 PC、PET、PBT 等高溫工程塑膠則為有限推薦，須依實際加工溫度與滯留時間實測確認。"
                                                   }
                            }
                        ]
@@ -199,7 +199,7 @@
                     </h2>
                     <div class="prose max-w-none text-gray-600 leading-relaxed">
                         <p class="mb-4">
-                            <strong>顏料紅 242 (Pigment Red 242)</strong> 是一種艷麗的<strong>黃光大紅色</strong>有機顏料，屬於高性能的<strong>偶氮縮合 (Disazo Condensation)</strong> 類別。它以優異的耐光性、耐熱性及耐化學性著稱。
+                            <strong>顏料紅 242 (Pigment Red 242，分子式 <code>C₄₂H₂₂Cl₄F₆N₆O₄</code>)</strong> 是一種艷麗的<strong>黃光大紅色</strong>有機顏料，屬於高性能的<strong>偶氮縮合 (Disazo Condensation)</strong> 類別。它以優異的耐光性、耐熱性及耐化學性著稱；須留意其分子結構同時含有共價氯與三氟甲基（<code>-CF₃</code>），不屬於 IEC 無鹵素顏料，且含氟結構須配合評估 PFAS 法規趨勢。
                         </p>
                         <p class="mb-4">
                             在調配粉紅色時，PR242 具有獨特的戰略地位。一般使用 PR122 或 PV19 配鈦白粉會得到「藍相粉紅」；若要獲得高飽和度的<strong>「黃相粉紅」</strong>，PR242 是無可取代的選擇，能避免使用黃色顏料拼色導致的彩度下降。
@@ -217,7 +217,7 @@
                             <div class="bg-orange-50 p-4 rounded-lg">
                                 <h3 class="!mt-0 !mb-2 !text-orange-800">應用領域</h3>
                                 <ul class="space-y-2 text-sm">
-                                    <li class="flex items-start gap-2"><i class="fas fa-cube text-orange-500 mt-1"></i> <strong>塑膠：</strong>PP, PE, PVC, ABS, PS, PET 等。</li>
+                                    <li class="flex items-start gap-2"><i class="fas fa-cube text-orange-500 mt-1"></i> <strong>塑膠：</strong>PP, PE, PVC, ABS, PS 等（PC / PET / PBT 須依加工溫度與滯留時間實測）。</li>
                                     <li class="flex items-start gap-2"><i class="fas fa-print text-orange-500 mt-1"></i> <strong>油墨：</strong>高耐蒸煮包裝油墨、UV油墨。</li>
                                 </ul>
                             </div>
@@ -254,7 +254,7 @@
                                     <td class="px-4 py-3 font-bold text-gray-800">PR254</td>
                                     <td class="px-4 py-3 text-red-600">中性正紅</td>
                                     <td class="px-4 py-3 text-gray-600 text-center">中性粉紅</td>
-                                    <td class="px-4 py-3 text-center">300℃</td>
+                                    <td class="px-4 py-3 text-center">塗料 200°C / 塑膠 300°C</td>
                                     <td class="px-4 py-3">標準正紅、汽車漆</td>
                                 </tr>
                                 <tr class="hover:bg-gray-50 opacity-80">
@@ -268,7 +268,7 @@
                                     <td class="px-4 py-3 font-bold text-gray-800">PR170</td>
                                     <td class="px-4 py-3 text-red-500">中性紅</td>
                                     <td class="px-4 py-3 text-gray-600 text-center">一般粉紅</td>
-                                    <td class="px-4 py-3 text-center">240℃</td>
+                                    <td class="px-4 py-3 text-center">180°C（聚烯烴專用級 200–240°C）</td>
                                     <td class="px-4 py-3">工業塗料、中溫塑膠</td>
                                 </tr>
                             </tbody>
@@ -399,7 +399,7 @@
                                         <tbody class="divide-y divide-gray-100">
                                             <tr><td class="px-4 py-2">PVC / PP / PE</td><td class="px-4 py-2 text-right text-green-600 font-bold">● 推薦</td></tr>
                                             <tr><td class="px-4 py-2">PS / ABS / Rubber</td><td class="px-4 py-2 text-right text-green-600 font-bold">● 推薦</td></tr>
-                                            <tr><td class="px-4 py-2">PC / PET / PBT</td><td class="px-4 py-2 text-right text-green-600 font-bold">● 推薦</td></tr>
+                                            <tr><td class="px-4 py-2">PC / PET / PBT</td><td class="px-4 py-2 text-right text-amber-600 font-bold">○ 有限推薦／需依加工溫度與滯留時間實測</td></tr>
                                             <tr><td class="px-4 py-2">PA-6 (尼龍)</td><td class="px-4 py-2 text-right text-red-600 font-bold">― 不推薦</td></tr>
                                         </tbody>
                                     </table>
@@ -557,9 +557,17 @@
                                     <span class="text-gray-500">CAS 編號</span>
                                     <span class="font-mono text-gray-700">52238-92-3</span>
                                 </li>
-                                <li class="flex justify-between">
+                                <li class="flex justify-between border-b border-gray-100 pb-2">
+                                    <span class="text-gray-500">分子式</span>
+                                    <span class="font-mono text-gray-700">C₄₂H₂₂Cl₄F₆N₆O₄</span>
+                                </li>
+                                <li class="flex justify-between border-b border-gray-100 pb-2">
                                     <span class="text-gray-500">化學結構</span>
                                     <span class="text-gray-700 font-bold">Disazo Condensation</span>
+                                </li>
+                                <li class="flex justify-between gap-2">
+                                    <span class="text-gray-500 whitespace-nowrap">法規提示</span>
+                                    <span class="text-amber-700 text-xs font-bold text-right">含共價氯與 -CF₃（非 IEC 無鹵；含氟須留意 PFAS 法規趨勢）</span>
                                 </li>
                             </ul>
                         </div>
