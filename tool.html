@@ -501,10 +501,8 @@
                     if (trimmedVal !== '' && trimmedVal !== null && trimmedVal !== undefined) {
                         hasMeaningfulContent = true;
                         if (multiplyTen) {
-                            const num = typeof trimmedVal === 'number' ? trimmedVal : Number(trimmedVal);
-                            if (!isNaN(num)) {
-                                trimmedVal = Number((num * 10).toPrecision(6));
-                            }
+                            const num = typeof trimmedVal === 'number' ? trimmedVal : Number(String(trimmedVal).replace(/%$/, '').trim());
+                            if (!isNaN(num)) { trimmedVal = Number((num * 10).toPrecision(6)); } else if (/^\s*\d+(?:\.\d+)?\s*[~–-]\s*\d+(?:\.\d+)?\s*%?\s*$/.test(String(trimmedVal))) { trimmedVal = String(trimmedVal).replace(/\d+(?:\.\d+)?/g, (m) => Number((Number(m) * 10).toPrecision(6))).replace(/%/g, '').trim(); }
                         }
                     }
                     cleanRow[cleanKey] = trimmedVal;
@@ -634,14 +632,14 @@
             }
 
             // 1. 優先比對標準代號前綴（避免如「紅光藍 PB15:1」「綠光藍 PB15:3」被中文敘述誤判）
-            if (/^(PBK|SBK)\d*/.test(normalized) || /^PW\d*/.test(normalized)) return 'OTHER';
-            if (/^(PBR|SBR)\d*/.test(normalized)) return 'BROWN';
-            if (/^(PR|SR|DR)\d*/.test(normalized)) return 'RED';
-            if (/^(PO|SO)\d*/.test(normalized)) return 'ORANGE';
-            if (/^(PY|SY|DY)\d*/.test(normalized)) return 'YELLOW';
-            if (/^(PG|SG)\d*/.test(normalized)) return 'GREEN';
-            if (/^(PB|SB)\d*/.test(normalized)) return 'BLUE';
-            if (/^(PV|SV)\d*/.test(normalized)) return 'PURPLE';
+            if (/(?:^|[^A-Z])(PBK|SBK)\d+/.test(normalized) || /(?:^|[^A-Z])PW\d+/.test(normalized) || /^SOLVENT\s*(?:BLACK|WHITE)/.test(upper)) return 'OTHER';
+            if (/(?:^|[^A-Z])(PBR|SBR)\d+/.test(normalized) || /^SOLVENT\s*BROWN/.test(upper)) return 'BROWN';
+            if (/(?:^|[^A-Z])(PR|SR|DR)\d+/.test(normalized) || /^SOLVENT\s*RED/.test(upper)) return 'RED';
+            if (/(?:^|[^A-Z])(PO|SO)\d+/.test(normalized) || /^SOLVENT\s*ORANGE/.test(upper)) return 'ORANGE';
+            if (/(?:^|[^A-Z])(PY|SY|DY)\d+/.test(normalized) || /^SOLVENT\s*YELLOW/.test(upper)) return 'YELLOW';
+            if (/(?:^|[^A-Z])(PG|SG)\d+/.test(normalized) || /^SOLVENT\s*GREEN/.test(upper)) return 'GREEN';
+            if (/(?:^|[^A-Z])(PB|SB)\d+/.test(normalized) || /^SOLVENT\s*BLUE/.test(upper)) return 'BLUE';
+            if (/(?:^|[^A-Z])(PV|SV)\d+/.test(normalized) || /^SOLVENT\s*VIOLET/.test(upper)) return 'PURPLE';
 
             // 2. 無標準代號前綴時，再比對中文色系關鍵字
             if (nameStr.includes('黑') || nameStr.includes('白') || nameStr.includes('鈦白')) return 'OTHER';

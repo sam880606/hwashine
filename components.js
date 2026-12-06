@@ -62,7 +62,8 @@
     const search = window.location.search || '';
     if (isEn) {
       if (path === '/en' || path === '/en/' || path === '/en/index' || path === '/en/index.html') return '/';
-      if (path.startsWith('/en/fluorescent')) return rawPath.replace(/^\/en/i, '') || '/fluorescent/';
+      if (path === '/en/fluorescent' || path === '/en/fluorescent.html') return '/fluorescent/';
+      if (path.startsWith('/en/fluorescent/')) return rawPath.replace(/^\/en/i, '');
       const stripped = rawPath.replace(/^\/en/i, '');
       return (stripped || '/') + search;
     } else {
@@ -71,7 +72,7 @@
       if (path === '/about' || path === '/about.html') return '/en/about';
       if (path === '/contact' || path === '/contact.html') return '/en/contact' + search;
       if (path === '/fluorescent/' || path.startsWith('/fluorescent/')) return '/en' + rawPath;
-      if (path === '/fluorescent') return '/en/fluorescent/';
+      if (path === '/fluorescent' || path === '/fluorescent.html') return '/en/fluorescent/';
       const slug = path.replace(/^\//, '').replace(/\.html$/, '');
       if (BILINGUAL_SLUGS.has(slug)) return '/en' + rawPath;
       return '/en/';
@@ -96,7 +97,7 @@
     if (target === '/products' || target === '/en/products') {
       return (path === target || path === target + '.html') && !search.includes('category=organic') && !search.includes('category=other');
     }
-    return path === target || path === target + '.html' || path.startsWith(target + '/');
+    return path === target || path === target + '.html' || (target.endsWith('/') ? path.startsWith(target) : path.startsWith(target + '/'));
   }
 
   const NAV_ITEMS_ZH = [
