@@ -1,0 +1,44 @@
+# Hwa Shine Co., Ltd. (華翔興業有限公司)
+
+> Hwa Shine Co., Ltd. is a Taipei-based specialty chemical supplier with 30+ years of experience serving the plastics, masterbatch, industrial & automotive coatings, printing inks, and synthetic fiber industries. We supply 44 organic pigments, 36 polymer-soluble solvent dyes, 5 optical brighteners (FWAs), 7 titanium dioxide (TiO₂) grades, PA-MXD6 high-barrier semi-aromatic nylon, polyurethane/polyamide intermediates, and photoinitiator TPO, with 50g lab evaluation samples, TDS, SDS, and RoHS / Halogen-Free / PFAS-Free / FDA regulatory support.
+
+- Website (Traditional Chinese): https://hwashine.tw/
+- Website (English): https://hwashine.tw/en/
+- Sitemap: https://hwashine.tw/sitemap.xml
+- Product Catalog (ZH / EN): https://hwashine.tw/products | https://hwashine.tw/en/products
+- Contact & 50g Sample Request (ZH / EN): https://hwashine.tw/contact | https://hwashine.tw/en/contact
+- Taipei Office: 37F., No. 7, Sec. 5, Xinyi Rd., Xinyi Dist., Taipei City 110, Taiwan
+- Phone: +886-2-7733-7581 | Email: info@hwashine.tw
+
+## Core Product Catalogs & Technical Guides
+
+- [Product Catalog (49 items, ZH)](https://hwashine.tw/products): Interactive catalog covering 44 organic pigments, TiO₂, TPO, MXD6, solvent dyes, and optical brighteners.
+- [Product Catalog (47 grades, EN)](https://hwashine.tw/en/products): English catalog of 44 organic pigments, solvent dyes, optical brighteners, and MXD6.
+- [Solvent Dyes Showcase (36 grades, ZH)](https://hwashine.tw/solvent-dyes-showcase): Polymer-soluble dyes for PS, ABS, SAN, PMMA, PC, PET, and PA6.
+- [Solvent Dyes Showcase (36 grades, EN)](https://hwashine.tw/en/solvent-dyes-showcase): English catalog of 36 polymer-soluble solvent dyes with CAS, C.I., heat stability, and lightfastness data.
+- [Optical Brighteners Hub (ZH / EN)](https://hwashine.tw/fluorescent/) | [EN](https://hwashine.tw/en/fluorescent/): Industrial OB, OB-1, KCB, KSN, and FP-127 specifications (MOQ 25 kg).
+- [Titanium Dioxide Showcase (7 grades, ZH)](https://hwashine.tw/titanium-dioxide-showcase): Rutile (R-666, R-668, R-K95, R-18, R-2021) and Anatase (HTA-301, HTA-201) TiO₂ grades.
+- [PA-MXD6 High-Barrier Nylon Hub (ZH)](https://hwashine.tw/PA-MXD6/indexMXD6): Aibaoli™ M5800, M5800H, M6100, and M6400 barrier & engineering polymer grades.
+- [Plastics vs. Coatings Test Standards Guide (ZH / EN)](https://hwashine.tw/test-standards-guide) | [EN](https://hwashine.tw/en/test-standards-guide): DIN EN 12877 5-min plastics dwell vs. 20–30 min air-oven coatings baking and Blue Wool 1–8 vs. Grey Scale 1–5.
+- [Masterbatch Carrier & Formulation Guide (ZH)](https://hwashine.tw/masterbatch-guide): Carrier-specific colorant selection across Polyolefin, PET, PC/PMMA/PS/ABS, Polyamide, and PVC/Elastomers.
+
+## Organic Pigments (44 Bilingual Grades: `/[slug]` & `/en/[slug]`)
+
+- **Blue (6)**: [PB15:0](https://hwashine.tw/en/PB15-0), [PB15:1](https://hwashine.tw/en/PB15-1), [PB15:3](https://hwashine.tw/en/PB15-3), [PB15:4](https://hwashine.tw/en/PB15-4), [PB15:6](https://hwashine.tw/en/PB15-6), [PB60](https://hwashine.tw/en/PB60) — [ZH Blue Guide](https://hwashine.tw/blue-pigment-guide)
+- **Orange (6)**: [PO13](https://hwashine.tw/en/PO13), [PO34](https://hwashine.tw/en/PO34), [PO36](https://hwashine.tw/en/PO36), [PO43](https://hwashine.tw/en/PO43), [PO64](https://hwashine.tw/en/PO64), [PO72](https://hwashine.tw/en/PO72)
+- **Red (13)**: [PR122](https://hwashine.tw/en/PR122), [PR144](https://hwashine.tw/en/PR144), [PR146](https://hwashine.tw/en/PR146), [PR149](https://hwashine.tw/en/PR149), [PR166](https://hwashine.tw/en/PR166), [PR168](https://hwashine.tw/en/PR168), [PR170](https://hwashine.tw/en/PR170), [PR176](https://hwashine.tw/en/Pigmentred176), [PR177](https://hwashine.tw/en/PR177), [PR185](https://hwashine.tw/en/PR185), [PR208](https://hwashine.tw/en/PR208), [PR242](https://hwashine.tw/en/PR242), [PR254](https://hwashine.tw/en/PR254) — [ZH Red Guide](https://hwashine.tw/red-pigment-guide)
+- **Violet (2)**: [PV19](https://hwashine.tw/en/PV19), [PV23](https://hwashine.tw/en/PV23)
+- **Yellow (16)**: [PY14](https://hwashine.tw/en/PY14), [PY74](https://hwashine.tw/en/PY74), [PY83](https://hwashine.tw/en/PY83), [PY110](https://hwashine.tw/en/PY110), [PY128](https://hwashine.tw/en/PY128), [PY138](https://hwashine.tw/en/PY138), [PY139](https://hwashine.tw/en/PY139), [PY150](https://hwashine.tw/en/PY150), [PY151](https://hwashine.tw/en/PY151), [PY154](https://hwashine.tw/en/PY154), [PY155](https://hwashine.tw/en/PY155), [PY175](https://hwashine.tw/en/PY175), [PY180](https://hwashine.tw/en/PY180), [PY181](https://hwashine.tw/en/PY181), [PY191](https://hwashine.tw/en/PY191), [PY192](https://hwashine.tw/en/PY192) — [ZH Yellow Guide](https://hwashine.tw/yellow-pigment-guide)
+- **Brown (1)**: [PBr25](https://hwashine.tw/en/PBr25)
+
+## Solvent Dyes Dedicated Pages (Bilingual: `/[slug]` & `/en/[slug]`)
+
+- **Yellow**: [Solvent Yellow 33](https://hwashine.tw/en/solvent-yellow-33), [Solvent Yellow 98](https://hwashine.tw/en/solvent-yellow-98), [Solvent Yellow 114](https://hwashine.tw/en/solvent-yellow-114), [Solvent Yellow 133](https://hwashine.tw/en/solvent-yellow-133)
+- **Orange / Red**: [Solvent Orange 60](https://hwashine.tw/en/SO60), [Solvent Orange 63](https://hwashine.tw/en/solvent-orange-63), [Solvent Red 52](https://hwashine.tw/en/solvent-red-52), [Solvent Red 111](https://hwashine.tw/en/solvent-red-111), [Solvent Red 135](https://hwashine.tw/en/SR135), [Solvent Red 149](https://hwashine.tw/en/solvent-red-149), [Solvent Red 168](https://hwashine.tw/en/solvent-red-168), [Solvent Red 179](https://hwashine.tw/en/solvent-red-179), [Solvent Red 195](https://hwashine.tw/en/solvent-red-195), [Solvent Red 207](https://hwashine.tw/en/solvent-red-207)
+- **Violet / Blue / Green / Black**: [Solvent Violet 13](https://hwashine.tw/en/solvent-violet-13), [Solvent Blue 35](https://hwashine.tw/en/solvent-blue-35), [Solvent Blue 67](https://hwashine.tw/en/solvent-blue-67), [Solvent Blue 78](https://hwashine.tw/en/solvent-blue-78), [Solvent Blue 97](https://hwashine.tw/en/solvent-blue-97), [Solvent Blue 104](https://hwashine.tw/en/solvent-blue-104), [Solvent Green 3](https://hwashine.tw/en/solvent-green-3), [Solvent Green 5](https://hwashine.tw/en/SG5), [Solvent Green 28](https://hwashine.tw/en/solvent-green-28), [Solvent Black 27 (Coatings/Inks)](https://hwashine.tw/en/solvent-black-27)
+
+## Optical Brighteners, Intermediates & Regulatory Resources
+
+- **Optical Brighteners (ZH & EN)**: [OB](https://hwashine.tw/en/fluorescent/ob), [OB-1](https://hwashine.tw/en/fluorescent/ob-1), [KCB](https://hwashine.tw/en/fluorescent/kcb), [KSN](https://hwashine.tw/en/fluorescent/ksn), [FP-127](https://hwashine.tw/en/fluorescent/127)
+- **Specialty Intermediates (ZH)**: [MXDA](https://hwashine.tw/intermediates/mxda), [1,3-BAC](https://hwashine.tw/intermediates/1-3-bac), [1,4-BAC](https://hwashine.tw/intermediates/1-4-bac), [XDI](https://hwashine.tw/intermediates/xdi), [1,3-H6XDI](https://hwashine.tw/intermediates/1-3-h6xdi), [1,4-H6XDI](https://hwashine.tw/intermediates/1-4-h6xdi), [PPDI](https://hwashine.tw/intermediates/ppdi), [TCD Alcohol DM](https://hwashine.tw/intermediates/tcd-alcohol-dm), [TCD Alcohol M](https://hwashine.tw/intermediates/tcd-alcohol-m), [TCD Diamine](https://hwashine.tw/intermediates/tcd-diamine)
+- **Regulatory & Technical Reports (ZH)**: [PFAS-Free Pigments](https://hwashine.tw/pfas-regulation-pigment), [FDA Food-Contact PR122](https://hwashine.tw/fda-pigment-report), [EU PPWR Report](https://hwashine.tw/ppwr-report), [Nylon Color Shift](https://hwashine.tw/nylon-pigment-tech), [TiO₂ Photocatalysis](https://hwashine.tw/pigment-photocatalysis-report), [Heat Stability Dilution Paradox](https://hwashine.tw/organic-pigment-heat-stability)

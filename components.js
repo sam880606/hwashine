@@ -4,6 +4,21 @@
 // ==========================================================================
 
 (function () {
+  // 全站載入 Google Analytics 4 (GA4)，排除內部儀表板 /TT，並避免與已嵌入頁面重複初始化
+  (function initGA4() {
+    const p = window.location.pathname.toLowerCase();
+    if (p === '/tt' || p === '/tt.html') return;
+    if (document.querySelector('script[src*="googletagmanager.com/gtag/js"]')) return;
+    const s = document.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=G-CQFQG56RSK';
+    document.head.appendChild(s);
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = window.gtag || function () { window.dataLayer.push(arguments); };
+    window.gtag('js', new Date());
+    window.gtag('config', 'G-CQFQG56RSK');
+  })();
+
   function isEnglishPage() {
     const p = window.location.pathname.toLowerCase();
     return p === '/en' || p.startsWith('/en/') || (document.documentElement.lang || '').toLowerCase().startsWith('en');

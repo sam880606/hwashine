@@ -24,19 +24,38 @@
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "Organization",
-      "name": "Hwa Shine Co., Ltd.",
-      "url": "https://hwashine.tw/en/",
-      "logo": "https://hwashine.tw/images/logo.png",
-      "email": "info@hwashine.tw",
-      "telephone": "+886-2-7733-7581",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "37F., No. 7, Sec. 5, Xinyi Rd., Xinyi Dist.",
-        "addressLocality": "Taipei City",
-        "postalCode": "110",
-        "addressCountry": "TW"
-      }
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "@id": "https://hwashine.tw/en/#website",
+          "name": "Hwa Shine Co., Ltd.",
+          "alternateName": "Hwa Shine Specialty Chemicals",
+          "url": "https://hwashine.tw/en/",
+          "inLanguage": "en",
+          "publisher": { "@id": "https://hwashine.tw/en/#organization" },
+          "potentialAction": {
+            "@type": "SearchAction",
+            "target": "https://hwashine.tw/en/products?q={search_term_string}",
+            "query-input": "required name=search_term_string"
+          }
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://hwashine.tw/en/#organization",
+          "name": "Hwa Shine Co., Ltd.",
+          "url": "https://hwashine.tw/en/",
+          "logo": "https://hwashine.tw/images/logo.png",
+          "email": "info@hwashine.tw",
+          "telephone": "+886-2-7733-7581",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "37F., No. 7, Sec. 5, Xinyi Rd., Xinyi Dist.",
+            "addressLocality": "Taipei City",
+            "postalCode": "110",
+            "addressCountry": "TW"
+          }
+        }
+      ]
     }
     </script>
 
@@ -276,7 +295,7 @@
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
           <a href="/en/products?category=organic" class="product-bento-card group flex flex-col h-full">
             <div class="relative h-48 bg-slate-900 overflow-hidden">
-              <img src="/pigment.jpg" alt="Organic Pigments" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+              <img src="/pigment.jpg" alt="Organic Pigments" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" width="1024" height="1024" loading="lazy">
               <div class="absolute inset-0 bg-gradient-to-t from-slate-950/75 via-slate-900/15 to-transparent"></div>
               <span class="absolute top-3.5 left-3.5 px-2.5 py-1 rounded-md bg-slate-950/75 backdrop-blur text-[11px] font-mono font-bold text-sky-300 border border-white/10">01 / PIGMENTS</span>
               <span class="absolute bottom-3 left-3.5 text-xs font-semibold text-white/95">44 Industrial Grades</span>
@@ -292,7 +311,7 @@
 
           <a href="/en/solvent-dyes-showcase" class="product-bento-card group flex flex-col h-full">
             <div class="relative h-48 bg-slate-900 overflow-hidden">
-              <img src="/溶劑染料.webp" alt="Solvent Dyes" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+              <img src="/溶劑染料.webp" alt="Solvent Dyes" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" width="1024" height="1024" loading="lazy">
               <div class="absolute inset-0 bg-gradient-to-t from-slate-950/75 via-slate-900/15 to-transparent"></div>
               <span class="absolute top-3.5 left-3.5 px-2.5 py-1 rounded-md bg-slate-950/75 backdrop-blur text-[11px] font-mono font-bold text-sky-300 border border-white/10">02 / SOLVENT DYES</span>
               <span class="absolute bottom-3 left-3.5 text-xs font-semibold text-white/95">High Clarity · Polymer-Soluble</span>
@@ -308,7 +327,7 @@
 
           <a href="/en/fluorescent/" class="product-bento-card group flex flex-col h-full">
             <div class="relative h-48 bg-slate-900 overflow-hidden">
-              <img src="/增白.webp" alt="Optical Brighteners" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+              <img src="/增白.webp" alt="Optical Brighteners" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" width="1024" height="1024" loading="lazy">
               <div class="absolute inset-0 bg-gradient-to-t from-slate-950/75 via-slate-900/15 to-transparent"></div>
               <span class="absolute top-3.5 left-3.5 px-2.5 py-1 rounded-md bg-slate-950/75 backdrop-blur text-[11px] font-mono font-bold text-sky-300 border border-white/10">03 / BRIGHTENERS</span>
               <span class="absolute bottom-3 left-3.5 text-xs font-semibold text-white/95">OB · OB-1 · KCB · KSN · 127</span>
@@ -324,7 +343,7 @@
 
           <a href="/en/products?category=other" class="product-bento-card group flex flex-col h-full">
             <div class="relative h-48 bg-slate-900 overflow-hidden">
-              <img src="/PA-MXD6/engineering-plastics-app.png" alt="PA-MXD6 High-Barrier Semi-Aromatic Nylon" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+              <img src="/PA-MXD6/engineering-plastics-app.jpg" alt="PA-MXD6 High-Barrier Semi-Aromatic Nylon" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" width="1024" height="1024" loading="lazy">
               <div class="absolute inset-0 bg-gradient-to-t from-slate-950/75 via-slate-900/15 to-transparent"></div>
               <span class="absolute top-3.5 left-3.5 px-2.5 py-1 rounded-md bg-slate-950/75 backdrop-blur text-[11px] font-mono font-bold text-sky-300 border border-white/10">04 / SPECIALTIES</span>
               <span class="absolute bottom-3 left-3.5 text-xs font-semibold text-white/95">PA-MXD6 · BARRIER NYLON</span>

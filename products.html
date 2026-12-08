@@ -609,6 +609,45 @@
     <link rel="canonical" href="https://hwashine.tw/products">
   <meta property="og:title" content="產品總表｜有機顏料・溶劑染料・機能材料 - 華翔興業">
   <meta property="og:image" content="https://hwashine.tw/images/og-brand.jpg">
+  <script type="application/ld+json">
+{
+    "@context":  "https://schema.org",
+    "@graph":  [
+                   {
+                       "@type":  "CollectionPage",
+                       "@id":  "https://hwashine.tw/products#webpage",
+                       "url":  "https://hwashine.tw/products",
+                       "name":  "產品總表｜有機顏料・溶劑染料・機能材料 - 華翔興業",
+                       "description":  "華翔顏料產品總表，提供有機顏料（藍、橙、紅、紫、黃色系）、溶劑染料、螢光增白劑、光起始劑 TPO 與特殊尼龍 MXD6 等完整規格與應用資訊。",
+                       "inLanguage":  "zh-Hant",
+                       "isPartOf":  {
+                                        "@id":  "https://hwashine.tw/#website"
+                                    },
+                       "about":  {
+                                     "@id":  "https://hwashine.tw/#organization"
+                                 },
+                       "dateModified":  "2026-12-06"
+                   },
+                   {
+                       "@type":  "BreadcrumbList",
+                       "itemListElement":  [
+                                               {
+                                                   "@type":  "ListItem",
+                                                   "position":  1,
+                                                   "name":  "首頁",
+                                                   "item":  "https://hwashine.tw/"
+                                               },
+                                               {
+                                                   "@type":  "ListItem",
+                                                   "position":  2,
+                                                   "name":  "產品總表",
+                                                   "item":  "https://hwashine.tw/products"
+                                               }
+                                           ]
+                   }
+               ]
+}
+  </script>
 </head>
 <body class="hs-dark">
 
@@ -1665,6 +1704,11 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 
   const searchInput = document.getElementById('search-input');
+  const qParam = urlParams.get('q');
+  if (qParam) {
+    state.term = qParam.trim().toLowerCase();
+    searchInput.value = qParam.trim();
+  }
   searchInput.addEventListener('input', () => {
     state.term = searchInput.value.trim().toLowerCase();
     filterProducts();

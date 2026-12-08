@@ -25,7 +25,7 @@ main { padding: 24px 16px; }
 .hero { padding: 24px 0; }
 .hero.hero-with-bg {
   padding: 60px 20px;
-  background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('./hero-background.png');
+  background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('./hero-background.jpg');
   background-size: cover;
   background-position: center;
   color: #fff;

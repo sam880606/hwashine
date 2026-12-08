@@ -172,20 +172,39 @@
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "Organization",
-      "name": "華翔興業有限公司",
-      "alternateName": "Hwa Shine Co., Ltd.",
-      "url": "https://hwashine.tw/",
-      "logo": "https://hwashine.tw/images/logo.png",
-      "email": "info@hwashine.tw",
-      "telephone": "+886-2-7733-7581",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "信義路5段7號37樓",
-        "addressLocality": "信義區, 臺北市",
-        "postalCode": "110",
-        "addressCountry": "TW"
-      }
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "@id": "https://hwashine.tw/#website",
+          "name": "華翔興業有限公司 Hwa Shine Co., Ltd.",
+          "alternateName": "Hwa Shine Chemicals",
+          "url": "https://hwashine.tw/",
+          "inLanguage": ["zh-Hant", "en"],
+          "publisher": { "@id": "https://hwashine.tw/#organization" },
+          "potentialAction": {
+            "@type": "SearchAction",
+            "target": "https://hwashine.tw/products?q={search_term_string}",
+            "query-input": "required name=search_term_string"
+          }
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://hwashine.tw/#organization",
+          "name": "華翔興業有限公司",
+          "alternateName": "Hwa Shine Co., Ltd.",
+          "url": "https://hwashine.tw/",
+          "logo": "https://hwashine.tw/images/logo.png",
+          "email": "info@hwashine.tw",
+          "telephone": "+886-2-7733-7581",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "信義路5段7號37樓",
+            "addressLocality": "信義區, 臺北市",
+            "postalCode": "110",
+            "addressCountry": "TW"
+          }
+        }
+      ]
     }
     </script>
 </head>
@@ -385,7 +404,7 @@
                 <!-- 產品卡片 01：有機顏料 -->
                 <a href="/products?category=organic" class="product-bento-card group flex flex-col h-full">
                     <div class="relative h-48 bg-slate-900 overflow-hidden">
-                        <img src="/pigment.jpg" alt="有機顏料" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                        <img src="/pigment.jpg" alt="有機顏料" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" width="1024" height="1024" loading="lazy">
                         <div class="absolute inset-0 bg-gradient-to-t from-slate-950/75 via-slate-900/15 to-transparent"></div>
                         <span class="absolute top-3.5 left-3.5 px-2.5 py-1 rounded-md bg-slate-950/75 backdrop-blur text-[11px] font-mono font-bold text-sky-300 border border-white/10">01 / PIGMENTS</span>
                         <span class="absolute bottom-3 left-3.5 text-xs font-semibold text-white/95 flex items-center gap-1.5">
@@ -413,7 +432,7 @@
                 <!-- 產品卡片 02：溶劑染料 -->
                 <a href="/solvent-dyes-showcase" class="product-bento-card group flex flex-col h-full">
                     <div class="relative h-48 bg-slate-900 overflow-hidden">
-                        <img src="/溶劑染料.webp" alt="溶劑染料" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                        <img src="/溶劑染料.webp" alt="溶劑染料" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" width="1024" height="1024" loading="lazy">
                         <div class="absolute inset-0 bg-gradient-to-t from-slate-950/75 via-slate-900/15 to-transparent"></div>
                         <span class="absolute top-3.5 left-3.5 px-2.5 py-1 rounded-md bg-slate-950/75 backdrop-blur text-[11px] font-mono font-bold text-sky-300 border border-white/10">02 / SOLVENT DYES</span>
                         <span class="absolute bottom-3 left-3.5 text-xs font-semibold text-white/95">高透明 · 分子級溶解著色</span>
@@ -435,7 +454,7 @@
                 <!-- 產品卡片 03：螢光增白劑 -->
                 <a href="/fluorescent/" class="product-bento-card group flex flex-col h-full">
                     <div class="relative h-48 bg-slate-900 overflow-hidden">
-                        <img src="/增白.webp" alt="螢光增白劑" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                        <img src="/增白.webp" alt="螢光增白劑" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" width="1024" height="1024" loading="lazy">
                         <div class="absolute inset-0 bg-gradient-to-t from-slate-950/75 via-slate-900/15 to-transparent"></div>
                         <span class="absolute top-3.5 left-3.5 px-2.5 py-1 rounded-md bg-slate-950/75 backdrop-blur text-[11px] font-mono font-bold text-sky-300 border border-white/10">03 / BRIGHTENERS</span>
                         <span class="absolute bottom-3 left-3.5 text-xs font-semibold text-white/95">OB · OB-1 · KCB · KSN · 127</span>
@@ -457,7 +476,7 @@
                 <!-- 產品卡片 04：其他機能材料 (MXD6 & TPO) -->
                 <a href="/products?category=other" class="product-bento-card group flex flex-col h-full">
                     <div class="relative h-48 bg-slate-900 overflow-hidden">
-                        <img src="/PA-MXD6/engineering-plastics-app.png" alt="MXD6 高阻隔尼龍與光起始劑 TPO" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                        <img src="/PA-MXD6/engineering-plastics-app.jpg" alt="MXD6 高阻隔尼龍與光起始劑 TPO" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" width="1024" height="1024" loading="lazy">
                         <div class="absolute inset-0 bg-gradient-to-t from-slate-950/75 via-slate-900/15 to-transparent"></div>
                         <span class="absolute top-3.5 left-3.5 px-2.5 py-1 rounded-md bg-slate-950/75 backdrop-blur text-[11px] font-mono font-bold text-sky-300 border border-white/10">04 / SPECIALTIES</span>
                         <span class="absolute bottom-3 left-3.5 text-xs font-semibold text-white/95">鈦白粉 TiO₂ · PA-MXD6 · TPO</span>
