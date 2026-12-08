@@ -764,6 +764,37 @@ body.hs-dark tbody tr:hover {
   }
 }
 
+/* Mobile sticky CTA bottom clearance & reduced-motion animation safety */
+@media (max-width: 767px) {
+  body.hs-dark.hs-has-mobile-cta footer.hs-footer {
+    padding-bottom: 5.5rem !important;
+  }
+}
+
+@media (max-width: 1023px) {
+  body.hs-dark.hs-has-lg-cta footer.hs-footer {
+    padding-bottom: 5.5rem !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    scroll-behavior: auto !important;
+  }
+  .fade-in-section,
+  .fade-up,
+  .step-card,
+  .animate-fade-in-up,
+  .fade-in,
+  body.hs-dark main section,
+  body.hs-dark > section {
+    opacity: 1 !important;
+    transform: none !important;
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
 /* ==========================================================================
    7. Unified Brand Harmonization Layer (明亮風格統一品牌主色)
    ========================================================================== */

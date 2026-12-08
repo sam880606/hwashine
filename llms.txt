@@ -1,6 +1,6 @@
 # Hwa Shine Co., Ltd. (華翔興業有限公司)
 
-> Hwa Shine Co., Ltd. is a Taipei-based specialty chemical supplier with 30+ years of experience serving the plastics, masterbatch, industrial & automotive coatings, printing inks, and synthetic fiber industries. We supply 44 organic pigments, 36 polymer-soluble solvent dyes, 5 optical brighteners (FWAs), 7 titanium dioxide (TiO₂) grades, PA-MXD6 high-barrier semi-aromatic nylon, polyurethane/polyamide intermediates, and photoinitiator TPO, with 50g lab evaluation samples, TDS, SDS, and RoHS / Halogen-Free / PFAS-Free / FDA regulatory support.
+> Hwa Shine Co., Ltd. is a Taipei-based specialty chemical supplier with 30+ years of experience serving the plastics, masterbatch, industrial & automotive coatings, printing inks, and synthetic fiber industries. We supply 44 organic pigments, 36 polymer-soluble solvent dyes, 5 optical brighteners (FWAs), 7 titanium dioxide (TiO₂) grades, PA-MXD6 high-barrier semi-aromatic nylon, polyurethane/polyamide intermediates, and industrial photoinitiator TPO (with EU REACH SVHC Repr. 1B supply-chain compliance & alternative support), alongside 50g lab evaluation samples, TDS, SDS, and RoHS / Halogen-Free / PFAS-Free / FDA food-contact evaluation support.
 
 - Website (Traditional Chinese): https://hwashine.tw/
 - Website (English): https://hwashine.tw/en/
@@ -13,7 +13,7 @@
 ## Core Product Catalogs & Technical Guides
 
 - [Product Catalog (49 items, ZH)](https://hwashine.tw/products): Interactive catalog covering 44 organic pigments, TiO₂, TPO, MXD6, solvent dyes, and optical brighteners.
-- [Product Catalog (47 grades, EN)](https://hwashine.tw/en/products): English catalog of 44 organic pigments, solvent dyes, optical brighteners, and MXD6.
+- [Product Catalog (49 grades, EN)](https://hwashine.tw/en/products): English catalog of 44 organic pigments, TiO₂, photoinitiator TPO (REACH SVHC Repr. 1B notice), solvent dyes, optical brighteners, and MXD6.
 - [Solvent Dyes Showcase (36 grades, ZH)](https://hwashine.tw/solvent-dyes-showcase): Polymer-soluble dyes for PS, ABS, SAN, PMMA, PC, PET, and PA6.
 - [Solvent Dyes Showcase (36 grades, EN)](https://hwashine.tw/en/solvent-dyes-showcase): English catalog of 36 polymer-soluble solvent dyes with CAS, C.I., heat stability, and lightfastness data.
 - [Optical Brighteners Hub (ZH / EN)](https://hwashine.tw/fluorescent/) | [EN](https://hwashine.tw/en/fluorescent/): Industrial OB, OB-1, KCB, KSN, and FP-127 specifications (MOQ 25 kg).

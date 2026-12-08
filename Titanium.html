@@ -38,10 +38,14 @@
             font-size: 1.8rem;
             letter-spacing: 1px;
         }
+        body.hs-dark > main,
         main {
             background-color: var(--hs-bg-card);
+            width: min(860px, calc(100% - 2rem));
+            max-width: 860px;
+            margin: 1.5rem auto;
             padding: 30px;
-            border-radius: 0 0 10px 10px;
+            border-radius: 10px;
             box-shadow: 0 4px 10px rgba(0,0,0,0.05);
         }
         h2 {

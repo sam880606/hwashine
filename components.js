@@ -51,11 +51,82 @@
     return p === '/en' || p.startsWith('/en/') || (document.documentElement.lang || '').toLowerCase().startsWith('en');
   }
 
+  function initMobileCtaPadding() {
+    if (!document.body) return;
+    const bars = Array.from(document.querySelectorAll('.fixed.bottom-0')).filter(
+      (el) => el.id !== 'hs-cookie-banner' && !el.classList.contains('top-0') && !el.className.includes('top-[')
+    );
+    if (!bars.length) return;
+    const hasLg = bars.some((el) => el.classList.contains('lg:hidden') && !el.classList.contains('md:hidden'));
+    document.body.classList.add(hasLg ? 'hs-has-lg-cta' : 'hs-has-mobile-cta');
+  }
+
+  function revealScrollElement(el) {
+    if (el.classList.contains('fade-in-section')) {
+      el.classList.add('is-visible');
+    } else if (el.classList.contains('fade-up') || el.tagName === 'SECTION') {
+      el.classList.add('visible');
+    }
+    if (el.style && el.style.opacity === '0') {
+      el.style.opacity = '1';
+      if (el.style.transform && el.style.transform.includes('translate')) {
+        el.style.transform = 'translateY(0)';
+      }
+    }
+  }
+
+  function initScrollRevealFallback() {
+    const selectors = '.fade-in-section, .fade-up, .step-card, main section, body > section';
+    const reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const checkElements = (forceAll) => {
+      const vh = window.innerHeight || document.documentElement.clientHeight || 800;
+      document.querySelectorAll(selectors).forEach((el) => {
+        const comp = window.getComputedStyle(el);
+        const hiddenByInline = el.style && el.style.opacity === '0';
+        const hiddenByCss = comp.opacity === '0';
+        if (!hiddenByInline && !hiddenByCss) return;
+        const rect = el.getBoundingClientRect();
+        const inOrAboveView = rect.width > 0 && rect.height > 0 && rect.top <= vh * 1.05;
+        if (forceAll || reduceMotion || inOrAboveView) {
+          revealScrollElement(el);
+        }
+      });
+    };
+
+    if (reduceMotion) {
+      checkElements(true);
+      setTimeout(() => checkElements(true), 100);
+      return;
+    }
+
+    setTimeout(() => checkElements(false), 150);
+    window.addEventListener('scroll', () => checkElements(false), { passive: true });
+    if ('IntersectionObserver' in window) {
+      const safetyIo = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            revealScrollElement(entry.target);
+            safetyIo.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.01, rootMargin: '80px 0px' });
+      setTimeout(() => {
+        document.querySelectorAll(selectors).forEach((el) => {
+          if (el.style.opacity === '0' || window.getComputedStyle(el).opacity === '0') {
+            safetyIo.observe(el);
+          }
+        });
+      }, 200);
+    }
+  }
+
   // 確保 body 套用主題類名，並為全站未包覆捲動容器的表格自動加上橫向捲動保護
   function initSiteEnhancements() {
     if (document.body) {
       document.body.classList.add('hs-dark');
     }
+    initMobileCtaPadding();
+    initScrollRevealFallback();
     document.querySelectorAll('table').forEach((table) => {
       const parent = table.parentElement;
       if (!parent) return;
