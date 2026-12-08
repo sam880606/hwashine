@@ -1,11 +1,22 @@
 <!DOCTYPE html>
 <html lang="zh-Hant">
 <head>
-    <!-- Google tag (gtag.js) -->
+    <!-- Google tag (gtag.js) + Consent Mode v2 -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-CQFQG56RSK"></script>
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
+      (function () {
+        var saved = null;
+        try { saved = localStorage.getItem('hs_cookie_consent'); } catch (e) {}
+        gtag('consent', 'default', {
+          ad_storage: 'denied',
+          ad_user_data: 'denied',
+          ad_personalization: 'denied',
+          analytics_storage: saved === 'granted' ? 'granted' : 'denied',
+          wait_for_update: 500
+        });
+      })();
       gtag('js', new Date());
       gtag('config', 'G-CQFQG56RSK');
     </script>
@@ -483,7 +494,7 @@
                     </div>
                     <div class="p-6 flex flex-col flex-grow">
                         <h3 class="text-xl font-bold text-slate-900 mb-2 group-hover:text-sky-600 transition-colors">其他產品與機能材料</h3>
-                        <p class="text-slate-600 text-sm mb-4 flex-grow leading-relaxed">包含多款金紅石／銳鈦型鈦白粉 TiO₂、高阻氣半芳香族尼龍 MXD6 與 UV 固化光起始劑 TPO。</p>
+                        <p class="text-slate-600 text-sm mb-4 flex-grow leading-relaxed">包含多款金紅石／銳鈦型鈦白粉 TiO₂、高阻氣半芳香族尼龍 MXD6 與 UV 固化光起始劑 TPO（提供 REACH SVHC 合規告知與替代評估）。</p>
                         <div class="flex flex-wrap gap-1.5 mb-5">
                             <span class="text-[11px] px-2 py-0.5 rounded bg-slate-100 text-slate-600 font-medium">鈦白粉 TiO₂</span>
                             <span class="text-[11px] px-2 py-0.5 rounded bg-slate-100 text-slate-600 font-medium">MXD6 尼龍</span>

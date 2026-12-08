@@ -508,6 +508,7 @@
                 
                 <!-- 恢復為原生的 HTML 表單送出，target="_blank" 會開啟 Formspree 驗證頁面，避免被阻擋 -->
                 <form action="https://formspree.io/f/xblrnwnz" method="POST" target="_blank" class="space-y-6">
+                    <input type="text" name="_gotcha" style="display:none !important" tabindex="-1" autocomplete="off">
                     <div class="grid md:grid-cols-2 gap-6">
                         <div>
                             <label class="block text-sm font-medium text-textGray mb-2">公司名稱 *</label>
@@ -536,6 +537,13 @@
                         <label class="block text-sm font-medium text-textGray mb-2">應用領域或特殊需求備註</label>
                         <textarea rows="4" name="message" class="w-full bg-white border border-slate-300 rounded-lg px-4 py-3 text-slate-900 placeholder:text-slate-400 focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-all" placeholder="例如：預計應用於 PC 戶外機殼，需了解加工溫度限制..."></textarea>
                     </div>
+                    <div class="rounded-lg border border-white/15 bg-white/5 p-4 text-xs text-textGray space-y-2.5 leading-relaxed">
+                        <p><strong>個人資料蒐集告知（個資法第 8 條）：</strong>華翔興業為回覆報價、TDS／COA 與樣品測試需求，將蒐集上述聯絡資訊並經 Formspree 加密轉送本公司業務信箱，不作他途利用。詳見<a href="/privacy" target="_blank" rel="noopener" class="text-sky-400 underline font-semibold">隱私權與 Cookie 政策</a>。</p>
+                        <label for="red305-privacy-consent" class="flex items-start gap-2.5 font-medium text-white cursor-pointer">
+                            <input type="checkbox" id="red305-privacy-consent" required class="mt-1 shrink-0">
+                            <span>我已閱讀並同意華翔興業依《隱私權政策》處理上述聯絡資料。</span>
+                        </label>
+                    </div>
                     <button type="submit" class="w-full bg-primary hover:bg-primaryHover text-white py-4 rounded-lg font-bold text-lg transition-all glow-effect">
                         送出需求
                     </button>
@@ -544,7 +552,11 @@
         </div>
     </section>
 
-    <custom-footer></custom-footer>
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
+        <div class="rounded-xl border border-white/10 bg-white/5 p-4 text-xs text-textGray leading-relaxed">
+            <strong class="text-white">法律與技術免責聲明：</strong>本頁所載之物化數據、耐熱／耐光／耐遷移評級、顏色參考及各國法規評估資訊（含 RoHS、REACH / SVHC、無鹵素、PFAS-Free、FDA 食品接觸與 EN 71 等），均彙整自公開化學文獻與業界標準典型值，僅供工程研發與前期選型參考，不構成具法律約束力之規格保證、特定用途擔保或法規認證。實際產品之雜質含量與法規合規性可能因具體供應牌號、添加比例、樹脂配方及加工條件而異；正式量產或涉食品接觸／醫療／玩具等法規應用前，請務必向本公司索取對應批次之檢驗報告（COA）、安全資料表（SDS）與合規聲明（DoC），並於實際產線條件下完成獨立驗證測試。
+        </div>
+    </div><custom-footer></custom-footer>
 
     <script>
         // Mobile Menu Toggle

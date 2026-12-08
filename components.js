@@ -4,17 +4,44 @@
 // ==========================================================================
 
 (function () {
-  // 全站載入 Google Analytics 4 (GA4)，排除內部儀表板 /TT，並避免與已嵌入頁面重複初始化
+  // 全站載入 Google Analytics 4 (GA4) 與 Google Consent Mode v2，排除內部儀表板 /TT，並避免與已嵌入頁面重複初始化
+  const CONSENT_KEY = 'hs_cookie_consent';
+
+  function getSavedConsent() {
+    try {
+      const val = localStorage.getItem(CONSENT_KEY);
+      return val === 'granted' || val === 'denied' ? val : null;
+    } catch (_) {
+      return null;
+    }
+  }
+
+  function ensureGtagFn() {
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = window.gtag || function () { window.dataLayer.push(arguments); };
+  }
+
+  function applyConsentState(stateVal, isUpdate) {
+    ensureGtagFn();
+    window.gtag('consent', isUpdate ? 'update' : 'default', {
+      ad_storage: 'denied',
+      ad_user_data: 'denied',
+      ad_personalization: 'denied',
+      analytics_storage: stateVal === 'granted' ? 'granted' : 'denied',
+      ...(isUpdate ? {} : { wait_for_update: 500 })
+    });
+  }
+
   (function initGA4() {
     const p = window.location.pathname.toLowerCase();
     if (p === '/tt' || p === '/tt.html') return;
     if (document.querySelector('script[src*="googletagmanager.com/gtag/js"]')) return;
+    ensureGtagFn();
+    applyConsentState(getSavedConsent() || 'denied', false);
     const s = document.createElement('script');
     s.async = true;
     s.src = 'https://www.googletagmanager.com/gtag/js?id=G-CQFQG56RSK';
     document.head.appendChild(s);
-    window.dataLayer = window.dataLayer || [];
-    window.gtag = window.gtag || function () { window.dataLayer.push(arguments); };
     window.gtag('js', new Date());
     window.gtag('config', 'G-CQFQG56RSK');
   })();
@@ -68,7 +95,8 @@
     'solvent-violet-13',
     'solvent-blue-35','solvent-blue-67','solvent-blue-78','solvent-blue-97','solvent-blue-104',
     'sg5','solvent-green-3','solvent-green-28','solvent-black-27',
-    'test-standards-guide'
+    'test-standards-guide',
+    'privacy'
   ]);
 
   function getAlternateLangUrl(isEn) {
@@ -341,6 +369,10 @@
 
             <div class="hs-footer-bottom">
               <span>&copy; 2026 Hwa Shine Co., Ltd. All Rights Reserved.</span>
+              <div class="hs-footer-legal">
+                <a href="/en/privacy">Privacy &amp; Cookie Policy</a>
+                <button type="button" class="hs-cookie-settings-btn" onclick="if(window.hsOpenCookieBanner)window.hsOpenCookieBanner(true);">Cookie Settings</button>
+              </div>
             </div>
           </footer>
         `;
@@ -397,6 +429,10 @@
 
           <div class="hs-footer-bottom">
             <span>&copy; 2026 華翔興業有限公司 Hwa Shine Co., Ltd. 版權所有</span>
+            <div class="hs-footer-legal">
+              <a href="/privacy">隱私權與 Cookie 政策</a>
+              <button type="button" class="hs-cookie-settings-btn" onclick="if(window.hsOpenCookieBanner)window.hsOpenCookieBanner(true);">Cookie 設定</button>
+            </div>
           </div>
         </footer>
       `;
@@ -405,5 +441,59 @@
 
   if (!customElements.get('custom-footer')) {
     customElements.define('custom-footer', CustomFooter);
+  }
+
+  // Google Consent Mode v2 輕量雙語 Cookie 橫幅（排除 /TT）
+  function renderCookieBanner(forceOpen) {
+    const p = window.location.pathname.toLowerCase();
+    if (p === '/tt' || p === '/tt.html') return;
+    if (!forceOpen && getSavedConsent()) return;
+    const existing = document.getElementById('hs-cookie-banner');
+    if (existing) existing.remove();
+    if (!document.body) return;
+
+    const isEn = isEnglishPage();
+    const banner = document.createElement('aside');
+    banner.id = 'hs-cookie-banner';
+    banner.className = 'hs-cookie-banner';
+    banner.setAttribute('role', 'dialog');
+    banner.setAttribute('aria-label', isEn ? 'Cookie consent settings' : 'Cookie 與隱私同意設定');
+
+    banner.innerHTML = isEn
+      ? `<div class="hs-cookie-text">
+           <strong>Cookies &amp; Privacy:</strong> We use essential storage and optional Google Analytics cookies to improve site performance. Read our <a href="/en/privacy">Privacy &amp; Cookie Policy</a>.
+         </div>
+         <div class="hs-cookie-actions">
+           <button type="button" class="hs-cookie-btn-outline" data-consent="denied">Essential Only</button>
+           <button type="button" class="hs-cookie-btn-primary" data-consent="granted">Accept Analytics</button>
+         </div>`
+      : `<div class="hs-cookie-text">
+           <strong>Cookie 與隱私設定：</strong>本站使用必要本地儲存及選用性 Google Analytics 分析 Cookie 以改善技術內容品質，詳見 <a href="/privacy">隱私權與 Cookie 政策</a>。
+         </div>
+         <div class="hs-cookie-actions">
+           <button type="button" class="hs-cookie-btn-outline" data-consent="denied">僅限必要功能</button>
+           <button type="button" class="hs-cookie-btn-primary" data-consent="granted">接受分析 Cookie</button>
+         </div>`;
+
+    banner.querySelectorAll('button[data-consent]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const choice = btn.getAttribute('data-consent');
+        try { localStorage.setItem(CONSENT_KEY, choice); } catch (_) {}
+        applyConsentState(choice, true);
+        banner.remove();
+      });
+    });
+
+    document.body.appendChild(banner);
+  }
+
+  window.hsOpenCookieBanner = function () {
+    renderCookieBanner(true);
+  };
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', () => renderCookieBanner(false));
+  } else {
+    renderCookieBanner(false);
   }
 })();

@@ -1493,15 +1493,15 @@
     </a>
 
     <!-- 光起始劑 TPO（點擊開啟介紹視窗） -->
-    <div role="button" tabindex="0" onclick="openModal('TPO')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openModal('TPO');}" class="product-card" data-type="other" data-color="其他" data-apps="UV塗料,UV油墨" data-search="tpo 光起始劑 tpo 吸收波長: 295, 380, 393nm。固化快，適合厚膜。">
+    <div role="button" tabindex="0" onclick="openModal('TPO')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openModal('TPO');}" class="product-card" data-type="other" data-color="其他" data-apps="UV塗料,UV油墨,REACH SVHC 提示" data-search="tpo 光起始劑 tpo 吸收波長: 295, 380, 393nm svhc repr 1b 75980-60-8">
       <div class="color-display">
         <div class="color-full" style="background-color: #f5f5f5;"></div>
       </div>
       <div class="card-body">
-        <div class="card-header"><span class="product-code">TPO</span><span class="ci-badge">Additive</span></div>
-        <h2 class="product-name">光起始劑</h2>
-        <p class="product-desc">吸收波長: 295, 380, 393nm。固化快，適合厚膜。</p>
-        <div class="app-tags"><span class="tag highlight">UV塗料</span><span class="tag highlight">UV油墨</span></div>
+        <div class="card-header"><span class="product-code">TPO</span><span class="ci-badge">Additive · SVHC</span></div>
+        <h2 class="product-name">光起始劑 TPO</h2>
+        <p class="product-desc">吸收波長: 295, 380, 393nm。固化快、適白漆厚膜。⚠️ 屬 EU REACH SVHC (Repr. 1B) 清單物質，外銷與低遷移體系請注意合規與替代評估。</p>
+        <div class="app-tags"><span class="tag highlight">UV塗料</span><span class="tag highlight">UV油墨</span><span class="tag">REACH SVHC 提示</span></div>
       </div>
     </div>
 
@@ -1559,7 +1559,7 @@
   <div class="modal-card" onclick="event.stopPropagation()">
     <div class="modal-header">
       <div class="modal-title">
-        <h2 id="modal-name">光起始劑</h2>
+        <h2 id="modal-name">光起始劑 TPO</h2>
         <span class="modal-subtitle" id="modal-code">TPO</span>
       </div>
       <button class="close-modal-btn" onclick="closeModal()" aria-label="關閉">&times;</button>
@@ -1567,7 +1567,10 @@
     <div class="modal-body">
       <div id="modal-content">
         <span class="modal-section-title">產品介紹</span>
-        <p>TPO 是一種高效的自由基(I)型光起始劑，主要用於UV固化體系。它具有在長波長範圍（350-400nm）的有效吸收，這使得它非常適合於含鈦白粉的白色塗料和厚膜塗層的固化。特點包括：固化速度快、光漂白效果好（固化後不黃變）、低氣味。</p>
+        <p>TPO (CAS 75980-60-8) 是一種高效的自由基(I)型光起始劑，主要用於工業 UV 固化體系。它具有在長波長範圍（350–400nm）的有效吸收，非常適合含鈦白粉的白色工業塗料與厚膜塗層固化，固化速度快且光漂白效果佳。</p>
+        <div style="margin-top:0.85rem;padding:0.85rem 1rem;border-radius:8px;background:#fffbeb;border:1px solid #fcd34d;color:#78350f;font-size:0.85rem;line-height:1.6;">
+          <strong>⚠️ 法規重要提示（EU REACH SVHC / Repr. 1B）：</strong>TPO 已被歐盟 CLP 調和分類為生殖毒性 1B 級（Repr. 1B）並列入 EU REACH 高度關注物質（SVHC）候選清單。輸歐產品須依 REACH 第 31 / 33 條履行 SDS 與供應鏈告知義務，且禁用於歐盟化妝品規範及高度受限於食品包裝低遷移 UV 油墨；歡迎聯繫索取最新 SDS 或評估 TPO-L / BAPO 等低遷移替代方案。
+        </div>
         <span class="modal-section-title">常見用途</span>
         <div class="modal-tags">
           <span class="tag highlight">UV木器塗料</span>
@@ -1591,10 +1594,11 @@
 <script>
 const modalProducts = {
   TPO: {
-    code: "TPO",
-    name: "光起始劑",
-    details: "TPO 是一種高效的自由基(I)型光起始劑，主要用於UV固化體系。它具有在長波長範圍（350-400nm）的有效吸收，這使得它非常適合於含鈦白粉的白色塗料和厚膜塗層的固化。特點包括：固化速度快、光漂白效果好（固化後不黃變）、低氣味。",
-    usage: ["UV木器塗料", "UV絲印油墨", "平版印刷油墨", "光固化膠黏劑"]
+    code: "TPO (CAS 75980-60-8)",
+    name: "光起始劑 TPO",
+    details: "TPO (Diphenyl(2,4,6-trimethylbenzoyl)phosphine oxide) 為高效自由基(I)型工業 UV 光起始劑，具 350–400nm 長波長吸收，適合含鈦白粉之白色工業塗料與厚膜塗層快速固化與光漂白。",
+    regulatoryNote: "TPO 已被歐盟列為 CLP 生殖毒性 1B 級（Repr. 1B）及 REACH SVHC 高度關注物質；輸歐成品與油墨須依 REACH 第 31/33 條履行供應鏈告知，禁止用於化妝品且不建議用於未評估遷移風險之食品包材 UV 油墨。本公司可提供最新 SDS 並協助評估 TPO-L / BAPO 等替代方案。",
+    usage: ["工業UV木器塗料", "UV網印/平版油墨 (非食品接觸)", "工業光固化膠黏劑"]
   }
 };
 
@@ -1604,6 +1608,9 @@ function openModal(code) {
   document.getElementById('modal-name').textContent = product.name;
   document.getElementById('modal-code').textContent = product.code;
   let contentHtml = `<span class="modal-section-title">產品介紹</span><p>${product.details}</p>`;
+  if (product.regulatoryNote) {
+    contentHtml += `<div style="margin-top:0.85rem;padding:0.85rem 1rem;border-radius:8px;background:#fffbeb;border:1px solid #fcd34d;color:#78350f;font-size:0.85rem;line-height:1.6;"><strong>⚠️ REACH SVHC / 法規提示：</strong>${product.regulatoryNote}</div>`;
+  }
   if (product.usage && product.usage.length > 0) {
     contentHtml += `<span class="modal-section-title">常見用途</span><div class="modal-tags">`;
     product.usage.forEach(u => { contentHtml += `<span class="tag highlight">${u}</span>`; });

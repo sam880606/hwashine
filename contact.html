@@ -281,6 +281,7 @@
     <section>
       <h2>聯絡表單</h2>
       <form id="contact-form" action="https://formspree.io/f/xblrnwnz" method="POST">
+        <input type="text" name="_gotcha" style="display:none !important" tabindex="-1" autocomplete="off">
         <label for="name">姓名</label>
         <input type="text" id="name" name="name" placeholder="我們如何稱呼您" required>
 
@@ -309,6 +310,13 @@
         <label for="message">訊息</label>
         <textarea id="message" name="message" rows="5" placeholder="請告知您的應用領域或想連絡的內容" required></textarea>
 
+        <div style="background:#f8fafc;border:1px solid #cbd5e1;border-radius:8px;padding:0.9rem 1rem;font-size:0.82rem;line-height:1.6;color:#334155;">
+          <p style="margin:0 0 0.55rem 0;"><strong>個人資料蒐集告知（依個資法第 8 條）：</strong>華翔興業有限公司為回覆您的詢問、寄送 50g 樣品及技術／合規文件（TDS／SDS／COA），將蒐集您填寫之聯絡資料，並經加密表單服務 Formspree Inc. 轉寄本公司業務信箱，不作他途或轉售。未填具必要聯絡資訊將無法完成線上回覆；您得隨時依<a href="/privacy" target="_blank" rel="noopener" style="color:#0284c7;text-decoration:underline;font-weight:600;">隱私權與 Cookie 政策</a>請求查詢、更正或刪除。</p>
+          <label for="privacy-consent" style="display:flex;align-items:flex-start;gap:0.5rem;font-weight:600;cursor:pointer;margin:0;color:#0f172a;">
+            <input type="checkbox" id="privacy-consent" required style="width:auto;margin:0.25rem 0 0 0;flex-shrink:0;">
+            <span>我已閱讀並同意華翔興業依據《隱私權政策》蒐集與處理上述聯絡資料。</span>
+          </label>
+        </div>
         <button type="submit">發送訊息</button>
       </form>
     </section>

@@ -835,3 +835,102 @@ body.hs-dark hr {
 ::-webkit-scrollbar-thumb:hover {
   background: #0284c7;
 }
+
+/* Cookie Banner & Footer Consent Controls */
+.hs-cookie-settings-btn {
+  background: transparent;
+  border: 0;
+  padding: 0;
+  color: #cbd5e1;
+  font-size: 0.85rem;
+  font-family: inherit;
+  cursor: pointer;
+}
+.hs-cookie-settings-btn:hover {
+  color: #38bdf8;
+  text-decoration: underline;
+}
+
+.hs-cookie-banner {
+  position: fixed;
+  left: 1rem;
+  right: 1rem;
+  bottom: 1rem;
+  max-width: 960px;
+  margin: 0 auto;
+  z-index: 9990;
+  background: rgba(15, 23, 42, 0.96);
+  color: #e2e8f0;
+  border: 1px solid rgba(56, 189, 248, 0.35);
+  border-radius: 14px;
+  padding: 0.95rem 1.25rem;
+  box-shadow: 0 18px 40px rgba(2, 6, 23, 0.45);
+  backdrop-filter: blur(12px);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.85rem 1.25rem;
+  font-size: 0.85rem;
+  line-height: 1.55;
+}
+.hs-cookie-text {
+  flex: 1 1 360px;
+}
+.hs-cookie-text strong {
+  color: #ffffff;
+}
+.hs-cookie-text a {
+  color: #38bdf8 !important;
+  text-decoration: underline !important;
+}
+.hs-cookie-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+  flex-shrink: 0;
+}
+.hs-cookie-btn-outline {
+  background: transparent;
+  color: #cbd5e1;
+  border: 1px solid rgba(148, 163, 184, 0.45);
+  border-radius: 8px;
+  padding: 0.45rem 0.9rem;
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+  font-family: inherit;
+}
+.hs-cookie-btn-outline:hover {
+  border-color: #cbd5e1;
+  color: #ffffff;
+}
+.hs-cookie-btn-primary {
+  background: #0284c7;
+  color: #ffffff;
+  border: 1px solid #0284c7;
+  border-radius: 8px;
+  padding: 0.45rem 0.95rem;
+  font-size: 0.82rem;
+  font-weight: 700;
+  cursor: pointer;
+  font-family: inherit;
+}
+.hs-cookie-btn-primary:hover {
+  background: #0369a1;
+}
+
+.hs-disclaimer-box {
+  background: #f1f5f9;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 1rem 1.25rem;
+  margin: 1.5rem 0;
+  font-size: 0.78rem;
+  line-height: 1.65;
+  color: #475569;
+  text-align: left;
+}
+.hs-disclaimer-box strong {
+  color: #1e293b;
+}
