@@ -136,10 +136,6 @@ body.hs-dark .hs-table-scroll {
   -webkit-overflow-scrolling: touch;
 }
 
-body.hs-dark main {
-  flex: 1 0 auto;
-}
-
 :where(body.hs-dark) :where(h1, h2, h3, h4, h5, h6) {
   color: var(--hs-text-primary);
   letter-spacing: -0.01em;

@@ -36,6 +36,7 @@ main { padding: 24px 16px; }
 }
 .hero.hero-with-bg h1 {
   font-size: 32px;
+  color: #fff;
 }
 .hero.hero-with-bg p {
   color: #f0f0f0;
@@ -48,6 +49,7 @@ main { padding: 24px 16px; }
 }
 .hero.hero-with-bg .btn {
   border-color: #fff;
+  color: #fff;
 }
 .hero.hero-with-bg .btn.primary {
   background: #fff;
