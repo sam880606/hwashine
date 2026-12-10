@@ -339,7 +339,7 @@
                         <!-- SmilesDrawer Auto-Rendered Standard 2D Vector Structure -->
                         <div class="w-full bg-white rounded-lg border border-gray-100 p-4 md:p-6 flex flex-col items-center justify-center">
                             <svg id="sr149-smiles-svg" width="560" height="300" class="w-full max-w-lg h-auto select-none" role="img" aria-label="Solvent Red 149 (C23H22N2O2, CAS 21295-57-8) Standard 2D Chemical Structure"></svg>
-                            <div id="sr149-fallback-img" class="hidden max-w-md w-full p-4 rounded-lg bg-slate-50 border border-slate-200 text-xs font-mono text-slate-700 text-center break-all"><div class="font-sans font-bold text-slate-800 mb-1">SMILES Structure String:</div>C1CCC(CC1)Nc2ccc3c4c(c2)C(=O)c5ccccc5C4=CC(=O)N3C</div>
+                            <div id="sr149-fallback-img" class="hidden max-w-md w-full p-4 rounded-lg bg-slate-50 border border-slate-200 text-xs font-mono text-slate-700 text-center break-all"><div class="font-sans font-bold text-slate-800 mb-1">SMILES Structure String:</div>C1CCC(CC1)Nc2ccc3c4c2C(=O)c5ccccc5C4=CC(=O)N3C</div>
                             <div class="mt-3 pt-3 border-t border-gray-100 w-full flex flex-wrap justify-center gap-x-6 gap-y-1 text-xs text-slate-500 font-mono">
                                 <span>Formula: C₂₃H₂₂N₂O₂</span>
                                 <span>MW: 358.43 g/mol</span>
@@ -351,7 +351,7 @@
                         <script src="https://cdn.jsdelivr.net/npm/smiles-drawer@2.0.1/dist/smiles-drawer.min.js"></script>
                         <script>
                             (function () {
-                                const DYE_SMILES = 'C1CCC(CC1)Nc2ccc3c4c(c2)C(=O)c5ccccc5C4=CC(=O)N3C';
+                                const DYE_SMILES = 'C1CCC(CC1)Nc2ccc3c4c2C(=O)c5ccccc5C4=CC(=O)N3C';
                                 window.copysr149Smiles = function () {
                                     if (navigator.clipboard) {
                                         navigator.clipboard.writeText(DYE_SMILES).then(() => {
