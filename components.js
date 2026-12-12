@@ -461,7 +461,7 @@
                   <span class="hs-brand-sub">HWA SHINE CO., LTD.</span>
                 </span>
               </div>
-              <p>專注於高性能有機顏料、溶劑染料、螢光增白劑、MXD6 阻氣尼龍與光起始劑，為塗料、油墨、塑膠與工程材料產業提供專業色彩與機能解決方案。</p>
+              <p>專注於高性能有機顏料、溶劑染料、螢光增白劑、鈦白粉 TiO₂ 與 MXD6 阻氣尼龍，為塗料、油墨、塑膠與工程材料產業提供專業色彩與機能解決方案。</p>
             </div>
 
             <div>
@@ -472,7 +472,7 @@
                 <li><a href="/solvent-dyes-showcase">溶劑染料</a></li>
                 <li><a href="/fluorescent/">螢光增白劑</a></li>
                 <li><a href="/PA-MXD6/indexMXD6">MXD6 阻氣尼龍</a></li>
-                <li><a href="/products?category=other">光起始劑 TPO &amp; 其他</a></li>
+                <li><a href="/products?category=other">其他機能材料</a></li>
               </ul>
             </div>
 
