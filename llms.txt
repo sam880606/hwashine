@@ -1,12 +1,12 @@
 # Hwa Shine Co., Ltd. (華翔興業有限公司)
 
-> Hwa Shine Co., Ltd. is a Taipei-based specialty chemical supplier with 30+ years of experience serving the plastics, masterbatch, industrial & automotive coatings, printing inks, and synthetic fiber industries. We supply 44 organic pigments, 36 polymer-soluble solvent dyes, 5 optical brighteners (FWAs), 7 titanium dioxide (TiO₂) grades, PA-MXD6 high-barrier semi-aromatic nylon, polyurethane/polyamide intermediates, and industrial photoinitiator TPO (with EU REACH SVHC Repr. 1B supply-chain compliance & alternative support), alongside 50g lab evaluation samples, TDS, SDS, and RoHS / Halogen-Free / PFAS-Free / FDA food-contact evaluation support.
+> Hwa Shine Co., Ltd. is a Taipei-based specialty chemical supplier with 30+ years of experience serving the plastics, masterbatch, industrial & automotive coatings, printing inks, and synthetic fiber industries. We supply 44 organic pigments, 36 polymer-soluble solvent dyes, 5 optical brighteners (FWAs), 7 titanium dioxide (TiO₂) grades, PA-MXD6 high-barrier semi-aromatic nylon, polyurethane/polyamide intermediates, and industrial photoinitiator TPO (with EU REACH SVHC Repr. 1B supply-chain compliance & alternative support), alongside lab evaluation samples, TDS, SDS, and RoHS / Halogen-Free / PFAS-Free / FDA food-contact evaluation support.
 
 - Website (Traditional Chinese): https://hwashine.tw/
 - Website (English): https://hwashine.tw/en/
 - Sitemap: https://hwashine.tw/sitemap.xml
 - Product Catalog (ZH / EN): https://hwashine.tw/products | https://hwashine.tw/en/products
-- Contact & 50g Sample Request (ZH / EN): https://hwashine.tw/contact | https://hwashine.tw/en/contact
+- Contact & Sample Request (ZH / EN): https://hwashine.tw/contact | https://hwashine.tw/en/contact
 - Taipei Office: 37F., No. 7, Sec. 5, Xinyi Rd., Xinyi Dist., Taipei City 110, Taiwan
 - Phone: +886-2-7733-7581 | Email: info@hwashine.tw
 
