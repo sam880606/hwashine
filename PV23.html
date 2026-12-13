@@ -238,7 +238,7 @@
                                     IUPAC 標準 2D 化學結構（SMILES 即時繪製）
                                 </span>
                                 <h3 class="text-sm md:text-base font-bold text-slate-900 mt-1.5 break-words">
-                                    8,18-Dichloro-5,15-diethyl-5,15-dihydrodiindolo[3,2-b:3',2'-m]triphenodioxazine
+                                    9,19-Dichloro-5,15-diethyl-5,15-dihydrodiindolo[2,3-c:2',3'-n]triphenodioxazine
                                 </h3>
                             </div>
                             <button id="copySmilesBtn" type="button" onclick="copyPv23Smiles()" class="self-start sm:self-auto inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg text-xs font-bold bg-sky-600 text-white hover:bg-sky-700 transition-colors shadow-sm cursor-pointer">
@@ -249,11 +249,11 @@
 
                         <div class="w-full bg-white rounded-lg border border-slate-200 p-4 md:p-6 flex flex-col items-center justify-center">
                             <svg id="pv23-smiles-svg" width="560" height="280" class="w-full max-w-lg h-auto select-none" role="img" aria-label="顏料紫 23 (PV23, C₃₄H₂₂Cl₂N₄O₂) 標準化學結構圖"></svg>
-                            <img id="pv23-fallback-img" src="https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/6358-30-1/PNG?image_size=large" alt="顏料紫 23 (PV23, C₃₄H₂₂Cl₂N₄O₂) 標準化學結構圖" class="hidden max-w-md w-full h-auto" width="300" height="300" loading="lazy">
+                            <img id="pv23-fallback-img" src="https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/20813033/PNG?image_size=large" alt="顏料紫 23 (PV23, C₃₄H₂₂Cl₂N₄O₂) 標準化學結構圖" class="hidden max-w-md w-full h-auto" width="300" height="300" loading="lazy">
                             <div class="mt-3 pt-3 border-t border-slate-100 w-full flex flex-wrap justify-center gap-x-6 gap-y-1 text-xs text-slate-500 font-mono">
                                 <span>分子式：C₃₄H₂₂Cl₂N₄O₂</span>
                                 <span>分子量：589.47 g/mol</span>
-                                <span>CAS：6358-30-1</span>
+                                <span>CAS：6358-30-1（角型結構 215247-95-3）</span>
                                 <span>C.I. 51319</span>
                             </div>
                         </div>
@@ -261,7 +261,7 @@
                         <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 mt-4 text-xs">
                             <div class="bg-white border border-slate-200 rounded-lg p-3">
                                 <div class="font-bold text-slate-900 mb-1">1. 七元稠合咔唑二噁嗪平面共軛環</div>
-                                <p class="text-slate-600 m-0 leading-relaxed">極度延伸的線形多環二噁嗪-咔唑剛性共軛體系，創造極致高的著色力（僅需一般藍紫顏料 1/3 即可調白減黃）。</p>
+                                <p class="text-slate-600 m-0 leading-relaxed">極度延伸的角型（S 型中心對稱）多環二噁嗪-咔唑剛性共軛體系，創造極致高的著色力（僅需一般藍紫顏料 1/3 即可調白減黃）。</p>
                             </div>
                             <div class="bg-white border border-slate-200 rounded-lg p-3">
                                 <div class="font-bold text-slate-900 mb-1">2. 超飽和深藍紫調與分級耐性</div>
@@ -612,7 +612,7 @@
     <script src="https://cdn.jsdelivr.net/npm/smiles-drawer@2.0.1/dist/smiles-drawer.min.js"></script>
     <script>
       (function () {
-        const SMILES = 'CCN1C2=CC=CC=C2C3=CC4=C(C=C31)OC5=C(C6=NC7=C(C=C8C(=C7)C9=CC=CC=C9N8CC)OC6=C(C5=N4)Cl)Cl';
+        const SMILES = 'CCN1C2=C(C3=CC=CC=C31)C4=C(C=C2)N=C5C(=C(C6=NC7=C(C8=C(C=C7)N(C9=CC=CC=C98)CC)OC6=C5Cl)Cl)O4';
         window.copyPv23Smiles = function () {
           if (navigator.clipboard) {
             navigator.clipboard.writeText(SMILES).then(function () {
