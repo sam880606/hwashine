@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="-132 -94 264 140" role="img" aria-label="C.I. Pigment Yellow 150 (Nickel Azo Complex, CAS 68511-62-6) Chemical Structure">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-160 -98 320 200" role="img" aria-label="C.I. Pigment Yellow 150 (Nickel Azo Complex, CAS 68511-62-6) Chemical Structure">
   <title>C.I. Pigment Yellow 150 (Nickel Azo Complex, CAS 68511-62-6) Chemical Structure</title>
-  <rect x="-132" y="-94" width="264" height="140" fill="#ffffff" rx="12"/>
+  <rect x="-160" y="-98" width="320" height="200" fill="#ffffff" rx="12"/>
   <line x1="-34.15" y1="-25.5" x2="-55.8" y2="-38" stroke="#0f172a" stroke-width="2.1" stroke-linecap="round"/>
   <line x1="-55.8" y1="-38" x2="-77.45" y2="-25.5" stroke="#0f172a" stroke-width="2.1" stroke-linecap="round"/>
   <line x1="-77.45" y1="-25.5" x2="-77.45" y2="-0.5" stroke="#0f172a" stroke-width="2.1" stroke-linecap="round"/>
@@ -11,7 +11,8 @@
   <line x1="-57.9" y1="-38" x2="-57.9" y2="-61.5" stroke="#0f172a" stroke-width="1.9" stroke-linecap="round"/>
   <line x1="-78.5" y1="-2.32" x2="-98.85" y2="9.43" stroke="#0f172a" stroke-width="1.9" stroke-linecap="round"/>
   <line x1="-76.4" y1="1.32" x2="-96.75" y2="13.07" stroke="#0f172a" stroke-width="1.9" stroke-linecap="round"/>
-  <line x1="-34.15" y1="-0.5" x2="-15.5" y2="10.25" stroke="#0f172a" stroke-width="2.1" stroke-linecap="round"/>
+  <line x1="-34.15" y1="-0.5" x2="-20" y2="12" stroke="#0f172a" stroke-width="2.1" stroke-linecap="round"/>
+  <line x1="-37.95" y1="-21.5" x2="-37.95" y2="-4.5" stroke="#0f172a" stroke-width="1.85" stroke-linecap="round"/>
   <line x1="34.15" y1="-25.5" x2="55.8" y2="-38" stroke="#0f172a" stroke-width="2.1" stroke-linecap="round"/>
   <line x1="55.8" y1="-38" x2="77.45" y2="-25.5" stroke="#0f172a" stroke-width="2.1" stroke-linecap="round"/>
   <line x1="77.45" y1="-25.5" x2="77.45" y2="-0.5" stroke="#0f172a" stroke-width="2.1" stroke-linecap="round"/>
@@ -22,14 +23,15 @@
   <line x1="53.7" y1="-38" x2="53.7" y2="-61.5" stroke="#0f172a" stroke-width="1.9" stroke-linecap="round"/>
   <line x1="76.4" y1="1.32" x2="96.75" y2="13.07" stroke="#0f172a" stroke-width="1.9" stroke-linecap="round"/>
   <line x1="78.5" y1="-2.32" x2="98.85" y2="9.43" stroke="#0f172a" stroke-width="1.9" stroke-linecap="round"/>
-  <line x1="34.15" y1="-0.5" x2="15.5" y2="10.25" stroke="#0f172a" stroke-width="2.1" stroke-linecap="round"/>
+  <line x1="34.15" y1="-0.5" x2="20" y2="12" stroke="#0f172a" stroke-width="2.1" stroke-linecap="round"/>
+  <line x1="37.95" y1="-21.5" x2="37.95" y2="-4.5" stroke="#0f172a" stroke-width="1.85" stroke-linecap="round"/>
   <line x1="-34.15" y1="-25.5" x2="-12.5" y2="-38" stroke="#0f172a" stroke-width="2.1" stroke-linecap="round"/>
   <line x1="-12.5" y1="-35.9" x2="12.5" y2="-35.9" stroke="#0f172a" stroke-width="1.9" stroke-linecap="round"/>
   <line x1="-12.5" y1="-40.1" x2="12.5" y2="-40.1" stroke="#0f172a" stroke-width="1.9" stroke-linecap="round"/>
   <line x1="12.5" y1="-38" x2="34.15" y2="-25.5" stroke="#0f172a" stroke-width="2.1" stroke-linecap="round"/>
-  <line x1="-15.5" y1="10.25" x2="0" y2="-2" stroke="#0369a1" stroke-width="1.9" stroke-linecap="round" stroke-dasharray="4 3"/>
-  <line x1="15.5" y1="10.25" x2="0" y2="-2" stroke="#0369a1" stroke-width="1.9" stroke-linecap="round" stroke-dasharray="4 3"/>
-  <line x1="-12.5" y1="-38" x2="0" y2="-2" stroke="#0369a1" stroke-width="1.9" stroke-linecap="round" stroke-dasharray="4 3"/>
+  <line x1="-20" y1="12" x2="0" y2="26" stroke="#0369a1" stroke-width="1.9" stroke-linecap="round" stroke-dasharray="4 3"/>
+  <line x1="20" y1="12" x2="0" y2="26" stroke="#0369a1" stroke-width="1.9" stroke-linecap="round" stroke-dasharray="4 3"/>
+  <line x1="-12.5" y1="-38" x2="0" y2="26" stroke="#0369a1" stroke-width="1.9" stroke-linecap="round" stroke-dasharray="4 3"/>
   <text x="-12.5" y="-33.7" text-anchor="middle" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="700" fill="#0284c7" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">N</text>
   <text x="12.5" y="-33.7" text-anchor="middle" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="700" fill="#0284c7" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">N</text>
   <text x="-77.45" y="-21.2" text-anchor="middle" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="700" fill="#0284c7" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">HN</text>
@@ -38,9 +40,9 @@
   <text x="55.8" y="16.3" text-anchor="middle" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="700" fill="#0284c7" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">NH</text>
   <text x="-55.8" y="-57.2" text-anchor="middle" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="700" fill="#dc2626" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">O</text>
   <text x="-97.8" y="15.55" text-anchor="middle" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="700" fill="#dc2626" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">O</text>
-  <text x="-15.5" y="14.55" text-anchor="middle" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="700" fill="#dc2626" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">O</text>
+  <text x="-20" y="16.3" text-anchor="middle" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="700" fill="#dc2626" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">O<tspan dy="-5" font-size="9">−</tspan></text>
   <text x="55.8" y="-57.2" text-anchor="middle" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="700" fill="#dc2626" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">O</text>
   <text x="97.8" y="15.55" text-anchor="middle" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="700" fill="#dc2626" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">O</text>
-  <text x="15.5" y="14.55" text-anchor="middle" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="700" fill="#dc2626" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">O</text>
-  <text x="0" y="2.3" text-anchor="middle" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="700" fill="#0f766e" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Ni<tspan dy="-4" font-size="9">2+</tspan></text>
+  <text x="20" y="16.3" text-anchor="middle" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="700" fill="#dc2626" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">O<tspan dy="-5" font-size="9">−</tspan></text>
+  <text x="0" y="30.3" text-anchor="middle" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="700" fill="#0f766e" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Ni<tspan dy="-4" font-size="9">2+</tspan></text>
 </svg>
