@@ -35,6 +35,7 @@
   <line x1="125.01" y1="69.62" x2="142.29" y2="69.62" stroke="#0f172a" stroke-width="1.9" stroke-linecap="round"/>
   <line x1="145.65" y1="65.22" x2="156.45" y2="44.82" stroke="#0f172a" stroke-width="2.2" stroke-linecap="round"/>
   <line x1="156.45" y1="44.82" x2="176.13" y2="41.22" stroke="#0f172a" stroke-width="2.2" stroke-linecap="round"/>
+  <circle cx="156.45" cy="44.82" r="7.5" fill="#ffffff"/>
   <text x="156.45" y="49.68" text-anchor="middle" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="700" fill="#dc2626" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">O</text>
   <text x="176.13" y="45.54" text-anchor="start" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="12" font-weight="700" fill="#334155" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">CH<tspan dy="3" font-size="9.5">3</tspan></text>
   <line x1="340" y1="98" x2="360.78" y2="86" stroke="#0f172a" stroke-width="2.2" stroke-linecap="round"/>
@@ -52,6 +53,7 @@
   <line x1="436.22" y1="70.33" x2="444.86" y2="85.29" stroke="#0f172a" stroke-width="1.9" stroke-linecap="round"/>
   <line x1="414.35" y1="65.22" x2="403.55" y2="44.82" stroke="#0f172a" stroke-width="2.2" stroke-linecap="round"/>
   <line x1="403.55" y1="44.82" x2="383.87" y2="41.22" stroke="#0f172a" stroke-width="2.2" stroke-linecap="round"/>
+  <circle cx="403.55" cy="44.82" r="7.5" fill="#ffffff"/>
   <text x="403.55" y="49.68" text-anchor="middle" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="700" fill="#dc2626" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">O</text>
   <text x="383.87" y="45.54" text-anchor="end" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="12" font-weight="700" fill="#334155" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">H<tspan dy="3" font-size="9.5">3</tspan><tspan dy="-3">C</tspan></text>
 </svg>

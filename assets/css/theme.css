@@ -391,6 +391,7 @@ header.hs-navbar nav {
    2.5 Section Sub-Navigation Bar (MXD6 / 螢光增白劑專區次導航列)
    ========================================================================== */
 .hs-subnav {
+  position: relative;
   background: #13233b;
   border-bottom: 1px solid rgba(56, 189, 248, 0.22);
   box-shadow: 0 2px 10px rgba(8, 13, 23, 0.14);
@@ -449,6 +450,19 @@ header.hs-navbar nav {
 .hs-subnav-links a.active {
   background: #0284c7;
   color: #ffffff !important;
+}
+
+@media (max-width: 768px) {
+  .hs-subnav::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    width: 28px;
+    pointer-events: none;
+    background: linear-gradient(to left, #13233b 15%, rgba(19, 35, 59, 0));
+  }
 }
 
 /* ==========================================================================

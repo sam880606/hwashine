@@ -909,28 +909,6 @@
         }
 
         /**
-         * Render clickable quick CAS copy buttons in Hero section.
-         */
-        function renderHeroCasTags() {
-            const container = document.getElementById('hero-cas-tags');
-            if (!container) return;
-
-            container.innerHTML = chemicalsData.map(item => `
-                <button
-                    type="button"
-                    onclick="copyToClipboard('${item.cas}', '已複製 ${item.abbr} 之 CAS 號碼')"
-                    class="group inline-flex items-center space-x-1.5 bg-slate-900 hover:bg-sky-950 border border-slate-700 hover:border-sky-500 px-3 py-1.5 rounded-lg text-xs transition-all"
-                    title="點擊複製 ${item.zhName} CAS: ${item.cas}"
-                >
-                    <span class="font-bold text-white">${item.abbr}</span>
-                    <span class="text-slate-500">|</span>
-                    <span class="font-mono text-sky-400 group-hover:text-sky-300 font-semibold">CAS ${item.cas}</span>
-                    <i class="fa-regular fa-copy text-slate-500 group-hover:text-sky-400 text-[10px] ml-1"></i>
-                </button>
-            `).join('');
-        }
-
-        /**
          * Render filtered product cards with SVG chemical structure illustrations.
          */
         function renderCards() {
@@ -1247,7 +1225,6 @@
         // Initialize interactive views safely on DOM load
         window.addEventListener('DOMContentLoaded', () => {
             try {
-                renderHeroCasTags();
                 renderCards();
                 renderCasTable();
             } catch (err) {

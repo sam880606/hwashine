@@ -38,11 +38,17 @@
   <text x="-55.8" y="16.3" text-anchor="middle" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="700" fill="#0284c7" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">NH</text>
   <text x="77.45" y="-21.2" text-anchor="middle" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="700" fill="#0284c7" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">NH</text>
   <text x="55.8" y="16.3" text-anchor="middle" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="700" fill="#0284c7" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">NH</text>
+  <circle cx="-55.8" cy="-61.5" r="7" fill="#ffffff"/>
   <text x="-55.8" y="-57.2" text-anchor="middle" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="700" fill="#dc2626" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">O</text>
+  <circle cx="-97.8" cy="11.25" r="7" fill="#ffffff"/>
   <text x="-97.8" y="15.55" text-anchor="middle" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="700" fill="#dc2626" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">O</text>
+  <circle cx="-20" cy="12" r="7" fill="#ffffff"/>
   <text x="-20" y="16.3" text-anchor="middle" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="700" fill="#dc2626" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">O<tspan dy="-5" font-size="9">−</tspan></text>
+  <circle cx="55.8" cy="-61.5" r="7" fill="#ffffff"/>
   <text x="55.8" y="-57.2" text-anchor="middle" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="700" fill="#dc2626" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">O</text>
+  <circle cx="97.8" cy="11.25" r="7" fill="#ffffff"/>
   <text x="97.8" y="15.55" text-anchor="middle" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="700" fill="#dc2626" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">O</text>
+  <circle cx="20" cy="12" r="7" fill="#ffffff"/>
   <text x="20" y="16.3" text-anchor="middle" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="700" fill="#dc2626" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">O<tspan dy="-5" font-size="9">−</tspan></text>
   <text x="0" y="30.3" text-anchor="middle" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="700" fill="#0f766e" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Ni<tspan dy="-4" font-size="9">2+</tspan></text>
 </svg>
