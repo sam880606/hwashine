@@ -225,6 +225,55 @@
                     </div>
                 </section>
 
+                <!-- Chemical Identity & Structure -->
+                <section id="identity" class="scroll-mt-24 bg-white rounded-xl shadow-sm border border-gray-100 p-6 md:p-8">
+                    <h2 class="text-2xl font-bold text-gray-800 mb-6 flex items-center gap-2 border-b pb-4">
+                        <i class="fas fa-project-diagram text-sky-600"></i> 化學身分與分子結構
+                    </h2>
+                    <div class="bg-slate-50/70 border border-slate-200 rounded-xl p-4 md:p-6">
+                        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-4 pb-3 border-b border-slate-200">
+                            <div class="min-w-0">
+                                <span class="inline-block text-xs font-bold uppercase tracking-wider text-sky-700 bg-sky-50 px-2.5 py-1 rounded border border-sky-200">
+                                    IUPAC 標準 2D 化學結構（SMILES 即時繪製）
+                                </span>
+                                <h3 class="text-sm md:text-base font-bold text-slate-900 mt-1.5 break-words">
+                                    2,2'-[(3,3'-Dichlorobiphenyl-4,4'-diyl)bis(diazene-2,1-diyl)]bis[N-(2,3-dihydro-2-oxo-1H-benzimidazol-5-yl)-3-oxobutanamide]
+                                </h3>
+                            </div>
+                            <button id="copySmilesBtn" type="button" onclick="copyPo72Smiles()" class="self-start sm:self-auto inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg text-xs font-bold bg-sky-600 text-white hover:bg-sky-700 transition-colors shadow-sm cursor-pointer">
+                                <i class="fas fa-copy"></i>
+                                <span id="copySmilesText">複製 SMILES</span>
+                            </button>
+                        </div>
+
+                        <div class="w-full bg-white rounded-lg border border-slate-200 p-4 md:p-6 flex flex-col items-center justify-center">
+                            <svg id="po72-smiles-svg" width="560" height="280" class="w-full max-w-lg h-auto select-none" role="img" aria-label="顏料橙 72 (PO72, C₃₄H₂₆Cl₂N₁₀O₆) 標準化學結構圖"></svg>
+                            <img id="po72-fallback-img" src="https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/78245-94-0/PNG?image_size=large" alt="顏料橙 72 (PO72, C₃₄H₂₆Cl₂N₁₀O₆) 標準化學結構圖" class="hidden max-w-md w-full h-auto" width="300" height="300" loading="lazy">
+                            <div class="mt-3 pt-3 border-t border-slate-100 w-full flex flex-wrap justify-center gap-x-6 gap-y-1 text-xs text-slate-500 font-mono">
+                                <span>分子式：C₃₄H₂₆Cl₂N₁₀O₆</span>
+                                <span>分子量：741.54 g/mol</span>
+                                <span>CAS：78245-94-0</span>
+                                <span>C.I. 211095</span>
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 mt-4 text-xs">
+                            <div class="bg-white border border-slate-200 rounded-lg p-3">
+                                <div class="font-bold text-slate-900 mb-1">1. 雙苯并咪唑酮端基氫鍵鎖定</div>
+                                <p class="text-slate-600 m-0 leading-relaxed">分子量達 741.54 的對稱雙偶氮骨架兩端嵌有苯并咪唑酮環，形成強固氫鍵網絡，賦予優於多數偶氮橙之 300°C 耐熱與戶外 8 級耐光性。</p>
+                            </div>
+                            <div class="bg-white border border-slate-200 rounded-lg p-3">
+                                <div class="font-bold text-slate-900 mb-1">2. 明亮黃光橙高純度色相</div>
+                                <p class="text-slate-600 m-0 leading-relaxed">二氯聯苯雙共軛與乙醯乙醯胺耦合基產生鮮明高亮黃相橙色，並具極低聚合物溶解度與優異抗遷移性（但仍不適用於高還原性尼龍 PA）。</p>
+                            </div>
+                            <div class="bg-white border border-slate-200 rounded-lg p-3">
+                                <div class="font-bold text-slate-900 mb-1">3. 含氯雙偶氮法規屬性提醒</div>
+                                <p class="text-slate-600 m-0 leading-relaxed">中央聯苯橋帶有兩個氯原子（Cl₂），化學結構上屬於含氯有機顏料，不適用於嚴苛 IEC 無鹵素塑膠認證專案。</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
                 <!-- Comparison Section (Highlighting PO72) -->
                 <section class="bg-white rounded-xl shadow-sm border border-gray-100 p-6 md:p-8">
                     <h2 class="text-2xl font-bold text-gray-800 mb-6 flex items-center gap-2 border-b pb-4">
@@ -491,6 +540,10 @@
                                     <span class="text-xs text-gray-500">沖淡</span>
                                 </div>
                             </div>
+                            <a href="#identity" class="block bg-white rounded-xl border border-gray-200 p-3 text-center hover:border-sky-400 transition-colors mt-4">
+                                <div class="text-[11px] font-semibold text-gray-500 mb-1"><i class="fas fa-project-diagram mr-1"></i>分子結構圖 (C₃₄H₂₆Cl₂N₁₀O₆)</div>
+                                <svg id="po72-smiles-thumb" width="260" height="120" class="w-full h-24 mx-auto" role="img" aria-label="顏料橙 72 分子結構簡圖"></svg>
+                            </a>
                         </div>
                         <div class="p-6">
                             <ul class="text-sm space-y-3">
@@ -552,6 +605,45 @@
                 scrollToTopBtn.classList.add('hidden');
             }
         });
+    </script>
+
+    <script src="https://cdn.jsdelivr.net/npm/smiles-drawer@2.0.1/dist/smiles-drawer.min.js"></script>
+    <script>
+      (function () {
+        const SMILES = 'CC(=O)C(C(=O)NC1=CC2=C(C=C1)NC(=O)N2)N=NC3=CC=C(C=C3Cl)C4=CC=C(N=NC(C(=O)C)C(=O)NC5=CC6=C(C=C5)NC(=O)N6)C(Cl)=C4';
+        window.copyPo72Smiles = function () {
+          if (navigator.clipboard) {
+            navigator.clipboard.writeText(SMILES).then(function () {
+              const el = document.getElementById('copySmilesText');
+              if (el) {
+                el.textContent = '已複製 SMILES ✓';
+                setTimeout(function () { el.textContent = '複製 SMILES'; }, 2000);
+              }
+            });
+          }
+        };
+        function showFallback() {
+          const svg = document.getElementById('po72-smiles-svg');
+          const img = document.getElementById('po72-fallback-img');
+          if (svg) svg.classList.add('hidden');
+          if (img) img.classList.remove('hidden');
+        }
+        function render() {
+          try {
+            if (typeof SmilesDrawer === 'undefined') { showFallback(); return; }
+            const dMain = new SmilesDrawer.SvgDrawer({ width: 560, height: 280, bondThickness: 1.9, padding: 20 });
+            const dThumb = new SmilesDrawer.SvgDrawer({ width: 260, height: 120, bondThickness: 1.6, padding: 10 });
+            SmilesDrawer.parse(SMILES, function (tree) {
+              dMain.draw(tree, 'po72-smiles-svg', 'light', false);
+              if (document.getElementById('po72-smiles-thumb')) {
+                dThumb.draw(tree, 'po72-smiles-thumb', 'light', false);
+              }
+            }, showFallback);
+          } catch (e) { showFallback(); }
+        }
+        if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', render);
+        else render();
+      })();
     </script>
 </body>
 </html>

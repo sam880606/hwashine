@@ -225,6 +225,55 @@
                     </div>
                 </section>
 
+                <!-- Chemical Identity & Structure -->
+                <section id="identity" class="scroll-mt-24 bg-white rounded-xl shadow-sm border border-gray-100 p-6 md:p-8">
+                    <h2 class="text-2xl font-bold text-gray-800 mb-6 flex items-center gap-2 border-b pb-4">
+                        <i class="fas fa-project-diagram text-sky-600"></i> Chemical Identity &amp; Molecular Structure
+                    </h2>
+                    <div class="bg-slate-50/70 border border-slate-200 rounded-xl p-4 md:p-6">
+                        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-4 pb-3 border-b border-slate-200">
+                            <div class="min-w-0">
+                                <span class="inline-block text-xs font-bold uppercase tracking-wider text-sky-700 bg-sky-50 px-2.5 py-1 rounded border border-sky-200">
+                                    IUPAC Standard 2D Chemical Structure (Auto-Rendered via SMILES)
+                                </span>
+                                <h3 class="text-sm md:text-base font-bold text-slate-900 mt-1.5 break-words">
+                                    4,4'-[(3,3'-Dichlorobiphenyl-4,4'-diyl)bis(diazene-2,1-diyl)]bis(5-methyl-2-phenyl-2,4-dihydro-3H-pyrazol-3-one)
+                                </h3>
+                            </div>
+                            <button id="copySmilesBtn" type="button" onclick="copyPo13Smiles()" class="self-start sm:self-auto inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg text-xs font-bold bg-sky-600 text-white hover:bg-sky-700 transition-colors shadow-sm cursor-pointer">
+                                <i class="fas fa-copy"></i>
+                                <span id="copySmilesText">Copy SMILES</span>
+                            </button>
+                        </div>
+
+                        <div class="w-full bg-white rounded-lg border border-slate-200 p-4 md:p-6 flex flex-col items-center justify-center">
+                            <svg id="po13-smiles-svg" width="560" height="280" class="w-full max-w-lg h-auto select-none" role="img" aria-label="Pigment Orange 13 (C₃₂H₂₄Cl₂N₈O₂) standard chemical structure"></svg>
+                            <img id="po13-fallback-img" src="https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/3520-72-7/PNG?image_size=large" alt="Pigment Orange 13 (C₃₂H₂₄Cl₂N₈O₂) standard chemical structure" class="hidden max-w-md w-full h-auto" width="300" height="300" loading="lazy">
+                            <div class="mt-3 pt-3 border-t border-slate-100 w-full flex flex-wrap justify-center gap-x-6 gap-y-1 text-xs text-slate-500 font-mono">
+                                <span>Formula: C₃₂H₂₄Cl₂N₈O₂</span>
+                                <span>Mol. Weight: 623.49 g/mol</span>
+                                <span>CAS: 3520-72-7</span>
+                                <span>C.I. 21110</span>
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 mt-4 text-xs">
+                            <div class="bg-white border border-slate-200 rounded-lg p-3">
+                                <div class="font-bold text-slate-900 mb-1">1. 3,3'-Dichlorobenzidine Disazo Bridge</div>
+                                <p class="text-slate-600 m-0 leading-relaxed">The symmetric chlorinated biphenyl disazo core extends π-conjugation for exceptionally high tinting strength; note the two Cl substituents.</p>
+                            </div>
+                            <div class="bg-white border border-slate-200 rounded-lg p-3">
+                                <div class="font-bold text-slate-900 mb-1">2. Pyrazolone Coupling Chromophores</div>
+                                <p class="text-slate-600 m-0 leading-relaxed">Terminal 5-methyl-2-phenylpyrazol-3-one rings provide clean yellowish-red orange shade suited for printing inks, PVC, and ~200°C plastics.</p>
+                            </div>
+                            <div class="bg-white border border-slate-200 rounded-lg p-3">
+                                <div class="font-bold text-slate-900 mb-1">3. Thermal Processing Boundary</div>
+                                <p class="text-slate-600 m-0 leading-relaxed">Typical diarylide disazo linkages have a ~200–220°C heat ceiling; avoid prolonged high-temperature molding or reductive polymer melts.</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
                 <!-- Comparison Section (Crucial Update: Added PO64/PO72) -->
                 <section class="bg-white rounded-xl shadow-sm border border-gray-100 p-6 md:p-8">
                     <h2 class="text-2xl font-bold text-gray-800 mb-6 flex items-center gap-2 border-b pb-4">
@@ -469,6 +518,10 @@
                                     <span class="text-xs text-gray-500">Tint Shade</span>
                                 </div>
                             </div>
+                            <a href="#identity" class="block bg-white rounded-xl border border-gray-200 p-3 text-center hover:border-sky-400 transition-colors mt-4">
+                                <div class="text-[11px] font-semibold text-gray-500 mb-1"><i class="fas fa-project-diagram mr-1"></i>Molecular Structure (C₃₂H₂₄Cl₂N₈O₂)</div>
+                                <svg id="po13-smiles-thumb" width="260" height="120" class="w-full h-24 mx-auto" role="img" aria-label="Pigment Orange 13 molecular structure thumbnail"></svg>
+                            </a>
                         </div>
                         <div class="p-6">
                             <ul class="text-sm space-y-3">
@@ -516,5 +569,44 @@
         <i class="fas fa-arrow-up"></i>
     </button>
 
+
+    <script src="https://cdn.jsdelivr.net/npm/smiles-drawer@2.0.1/dist/smiles-drawer.min.js"></script>
+    <script>
+      (function () {
+        const SMILES = 'CC1=NN(c2ccccc2)C(=O)C1N=Nc3ccc(cc3Cl)c4ccc(N=NC5C(=O)N(c6ccccc6)N=C5C)c(Cl)c4';
+        window.copyPo13Smiles = function () {
+          if (navigator.clipboard) {
+            navigator.clipboard.writeText(SMILES).then(function () {
+              const el = document.getElementById('copySmilesText');
+              if (el) {
+                el.textContent = 'SMILES Copied ✓';
+                setTimeout(function () { el.textContent = 'Copy SMILES'; }, 2000);
+              }
+            });
+          }
+        };
+        function showFallback() {
+          const svg = document.getElementById('po13-smiles-svg');
+          const img = document.getElementById('po13-fallback-img');
+          if (svg) svg.classList.add('hidden');
+          if (img) img.classList.remove('hidden');
+        }
+        function render() {
+          try {
+            if (typeof SmilesDrawer === 'undefined') { showFallback(); return; }
+            const dMain = new SmilesDrawer.SvgDrawer({ width: 560, height: 280, bondThickness: 1.9, padding: 20 });
+            const dThumb = new SmilesDrawer.SvgDrawer({ width: 260, height: 120, bondThickness: 1.6, padding: 10 });
+            SmilesDrawer.parse(SMILES, function (tree) {
+              dMain.draw(tree, 'po13-smiles-svg', 'light', false);
+              if (document.getElementById('po13-smiles-thumb')) {
+                dThumb.draw(tree, 'po13-smiles-thumb', 'light', false);
+              }
+            }, showFallback);
+          } catch (e) { showFallback(); }
+        }
+        if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', render);
+        else render();
+      })();
+    </script>
 </body>
 </html>
