@@ -1,6 +1,6 @@
 # Hwa Shine Co., Ltd. (華翔興業有限公司)
 
-> Hwa Shine Co., Ltd. is a Taipei-based specialty chemical supplier with 30+ years of experience serving the plastics, masterbatch, industrial & automotive coatings, printing inks, and synthetic fiber industries. We supply 44 organic pigments, 36 polymer-soluble solvent dyes, 5 optical brighteners (FWAs), 7 titanium dioxide (TiO₂) grades, PA-MXD6 high-barrier semi-aromatic nylon, and polyurethane/polyamide intermediates, alongside lab evaluation samples, TDS, SDS, and RoHS / Halogen-Free / PFAS-Free / FDA food-contact evaluation support.
+> Hwa Shine Co., Ltd. is a Taipei-based specialty chemical supplier with 30+ years of experience serving the plastics, masterbatch, industrial & automotive coatings, printing inks, and synthetic fiber industries. We supply 44 organic pigments, 36 polymer-soluble solvent dyes, 5 optical brighteners (FWAs), 10 titanium dioxide (TiO₂) grades, PA-MXD6 high-barrier semi-aromatic nylon, and polyurethane/polyamide intermediates, alongside lab evaluation samples, TDS, SDS, and RoHS / Halogen-Free / PFAS-Free / FDA food-contact evaluation support.
 
 - Website (Traditional Chinese): https://hwashine.tw/
 - Website (English): https://hwashine.tw/en/
@@ -17,7 +17,7 @@
 - [Solvent Dyes Showcase (36 grades, ZH)](https://hwashine.tw/solvent-dyes-showcase): Polymer-soluble dyes for PS, ABS, SAN, PMMA, PC, PET, and PA6.
 - [Solvent Dyes Showcase (36 grades, EN)](https://hwashine.tw/en/solvent-dyes-showcase): English catalog of 36 polymer-soluble solvent dyes with CAS, C.I., heat stability, and lightfastness data.
 - [Optical Brighteners Hub (ZH / EN)](https://hwashine.tw/fluorescent/) | [EN](https://hwashine.tw/en/fluorescent/): Industrial OB, OB-1, KCB, KSN, and FP-127 specifications (MOQ 25 kg).
-- [Titanium Dioxide Showcase (7 grades, ZH)](https://hwashine.tw/titanium-dioxide-showcase): Rutile (R-666, R-668, R-K95, R-18, R-2021) and Anatase (HTA-301, HTA-201) TiO₂ grades.
+- [Titanium Dioxide Showcase (10 grades, ZH)](https://hwashine.tw/titanium-dioxide-showcase): Rutile (R-666, R-668, R-K95, R-18, R-2021; chloride-process CR-230, CR-210), High-Purity Rutile (CR-901), and Anatase (HTA-301, HTA-201) TiO₂ grades.
 - [PA-MXD6 High-Barrier Nylon Hub (ZH)](https://hwashine.tw/PA-MXD6/indexMXD6): Aibaoli™ M5800, M5800H, M6100, and M6400 barrier & engineering polymer grades.
 - [Plastics vs. Coatings Test Standards Guide (ZH / EN)](https://hwashine.tw/test-standards-guide) | [EN](https://hwashine.tw/en/test-standards-guide): DIN EN 12877 5-min plastics dwell vs. 20–30 min air-oven coatings baking and Blue Wool 1–8 vs. Grey Scale 1–5.
 - [Masterbatch Carrier & Formulation Guide (ZH)](https://hwashine.tw/masterbatch-guide): Carrier-specific colorant selection across Polyolefin, PET, PC/PMMA/PS/ABS, Polyamide, and PVC/Elastomers.
