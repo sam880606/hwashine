@@ -6,7 +6,7 @@
   <link rel="icon" href="/favicon.ico" type="image/x-icon">
   <title>鈦白粉產品專區 (TiO₂)｜金紅石型、銳鈦型與高純二氧化鈦目錄 - 華翔興業</title>
   <meta name="description" content="華翔興業專業供應工業級金紅石型、銳鈦型與高純二氧化鈦（鈦白粉 TiO2），匯集惠雲鈦業與中信鈦業氯化法規格，涵蓋塑膠色母、工業與汽車塗料、粉末塗料、印刷油墨、造紙及電子陶瓷／電池應用，支援品牌、晶型、應用與台灣現貨快速篩選。">
-  <meta name="keywords" content="鈦白粉, 二氧化鈦, TiO2, 惠雲鈦業, 中信鈦業, 氯化法鈦白粉, CR-230, CR-210, CR-901, 高純二氧化鈦, 台灣現貨鈦白粉, 金紅石型鈦白粉, 銳鈦型鈦白粉, 塗料級鈦白粉, 塑膠色母鈦白粉, 華翔興業">
+  <meta name="keywords" content="鈦白粉, 二氧化鈦, TiO2, 惠雲鈦業, 中信鈦業, 硫酸法鈦白粉, 氯化法鈦白粉, CR-230, CR-210, CR-200, CR-220, CR-210+, CR-211, CR-901, 高純二氧化鈦, 台灣現貨鈦白粉, 金紅石型鈦白粉, 銳鈦型鈦白粉, 塗料級鈦白粉, 塑膠色母鈦白粉, 華翔興業">
   <link rel="canonical" href="https://hwashine.tw/titanium-dioxide-showcase">
   <meta property="og:title" content="鈦白粉產品專區 (TiO₂)｜金紅石型、銳鈦型與高純二氧化鈦目錄 - 華翔興業">
   <meta property="og:description" content="華翔興業供應惠雲鈦業與中信鈦業氯化法金紅石型、銳鈦型及高純二氧化鈦規格，提供塑膠、塗料、油墨、造紙與電子陶瓷選型對照與台灣現貨篩選。">
@@ -236,7 +236,7 @@
     <div class="hs-hero-inner">
       <div class="hs-hero-badge">TITANIUM DIOXIDE PORTFOLIO · RUTILE, ANATASE &amp; HIGH-PURITY</div>
       <h1>鈦白粉產品專區 Titanium Dioxide (TiO₂)</h1>
-      <p>華翔興業供應工業級金紅石型（Rutile）、銳鈦型（Anatase）及氣相高純二氧化鈦原料，匯集惠雲鈦業與中信鈦業氯化法規格，涵蓋塑膠色母、工業與汽車塗料、粉末塗料、印刷油墨、造紙及電子陶瓷／電池等應用。透過下方篩選即可快速查詢品牌、晶型、應用領域與台灣現貨庫存。</p>
+      <p>華翔興業供應工業級金紅石型（Rutile）、銳鈦型（Anatase）及氣相高純二氧化鈦原料，匯集惠雲鈦業硫酸法與中信鈦業氯化法規格，涵蓋塑膠色母、工業與汽車塗料、粉末塗料、印刷油墨、造紙及電子陶瓷／電池等應用。透過下方篩選即可快速查詢品牌、生產工藝（硫酸法／氯化法）、晶型、應用領域與台灣現貨庫存。</p>
 
       <div class="tio2-hero-kpis">
         <span class="tio2-kpi-pill stock-pill"><i class="fas fa-warehouse"></i> 支援「僅看台灣現貨」篩選</span>
@@ -263,7 +263,7 @@
       <div class="flex flex-col md:flex-row gap-3 items-stretch md:items-center justify-between mb-4">
         <div class="relative flex-1 md:max-w-md">
           <svg class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg>
-          <input type="text" id="searchInput" placeholder="搜尋型號 (如 R-666, R-668, CR-230, CR-210, CR-901, HTA-301)、品牌、晶型或應用..." class="tio2-search-input">
+          <input type="text" id="searchInput" placeholder="搜尋型號 (如 R-666, CR-230, CR-210, CR-200, CR-220, CR-211, CR-901)、硫酸法/氯化法或應用..." class="tio2-search-input">
           <button type="button" id="clearSearchBtn" aria-label="清除搜尋" class="hidden absolute right-2.5 top-1/2 -translate-y-1/2 w-6 h-6 rounded-full bg-slate-200 hover:bg-slate-300 text-slate-600 text-xs font-bold flex items-center justify-center">✕</button>
         </div>
 
@@ -296,17 +296,24 @@
           <span class="text-xs font-bold text-slate-500 uppercase tracking-wider mr-1">供應品牌：</span>
         </div>
 
+        <div class="flex flex-wrap items-center gap-2 pt-2 border-t border-slate-100">
+          <span class="text-xs font-bold text-slate-500 uppercase tracking-wider mr-1">生產工藝：</span>
+          <button type="button" class="tio2-pill active" data-process="ALL" onclick="filterProcess('ALL')">全部工藝 (14)</button>
+          <button type="button" class="tio2-pill" data-process="sulfate" onclick="filterProcess('sulfate')">硫酸法 Sulfate (7)</button>
+          <button type="button" class="tio2-pill" data-process="chloride" onclick="filterProcess('chloride')">氯化法 Chloride (7)</button>
+        </div>
+
         <div class="flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-slate-100">
           <div class="flex flex-wrap items-center gap-2">
             <span class="text-xs font-bold text-slate-500 uppercase tracking-wider mr-1">庫存 / 晶型：</span>
             <button type="button" class="tio2-pill active" data-stock="ALL" onclick="filterStock('ALL', this)">全部供應狀態</button>
             <button type="button" class="tio2-pill" data-stock="in_stock" onclick="filterStock('in_stock', this)">★ 僅看台灣現貨 (4)</button>
-            <button type="button" class="tio2-pill" data-crystal="Rutile" onclick="toggleCrystal('Rutile', this)">金紅石型 Rutile (8)</button>
+            <button type="button" class="tio2-pill" data-crystal="Rutile" onclick="toggleCrystal('Rutile', this)">金紅石型 Rutile (12)</button>
             <button type="button" class="tio2-pill" data-crystal="Anatase" onclick="toggleCrystal('Anatase', this)">銳鈦型 Anatase (2)</button>
           </div>
 
           <div class="flex items-center gap-3 text-sm text-slate-500">
-            <span>顯示 <strong id="visibleCount" class="text-sky-700 font-mono text-base">10</strong> / <strong id="totalCount" class="font-mono">10</strong> 款</span>
+            <span>顯示 <strong id="visibleCount" class="text-sky-700 font-mono text-base">14</strong> / <strong id="totalCount" class="font-mono">14</strong> 款</span>
             <button type="button" id="resetBtn" onclick="resetAllFilters()" class="hidden text-xs font-semibold text-sky-700 hover:text-sky-900 underline underline-offset-2">重設篩選</button>
           </div>
         </div>
@@ -323,16 +330,20 @@
 
     <!-- Cards Container -->
     <div id="productsGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-      <article class="tio2-card is-instock"><div class="h-24 tio2-swatch-rutile border-b border-slate-200 p-4 flex items-start justify-between"><div><span class="text-[11px] font-bold uppercase tracking-wider text-sky-800 bg-sky-100/90 px-2 py-0.5 rounded">RUTILE</span><h3 class="text-xl font-black font-mono text-slate-900 mt-1.5 mb-0">R-666</h3></div><span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-bold bg-emerald-600 text-white shadow-sm"><i class="fas fa-check-circle"></i> 台灣現貨</span></div><div class="p-5 flex flex-col flex-grow"><div class="text-xs font-semibold text-slate-500 mb-2">惠雲鈦業 (Huiyun Titanium) ・ 金紅石型 Rutile（塑料專用級）</div><p class="text-xs sm:text-sm text-slate-600 leading-relaxed mb-4 flex-grow">專為工程塑料、PE、PS、ABS、軟質 PVC 與色母粒開發；具高亮度、高遮蓋力、藍色底相（SCX ≥ 3.5）、低 45μm 篩餘（≤ 10 mg/kg）與低揮發物（0.20%），與抗氧化劑反應性低。</p><div class="grid grid-cols-1 sm:grid-cols-3 gap-2 text-center bg-slate-50 border border-slate-100 rounded-lg p-2.5 mb-4 text-xs"><div><div class="text-[10px] text-slate-400 font-semibold">TiO₂ 含量</div><div class="font-mono font-bold text-slate-800 mt-0.5">≥ 97.0%</div></div><div><div class="text-[10px] text-slate-400 font-semibold">金紅石轉化</div><div class="font-mono font-bold text-slate-800 mt-0.5">≥ 98.0%</div></div><div><div class="text-[10px] text-slate-400 font-semibold">吸油量</div><div class="font-mono font-bold text-sky-700 mt-0.5">≤ 15 g/100g</div></div></div><div class="flex flex-wrap gap-1.5 mb-4"><span class="px-2 py-0.5 rounded bg-slate-100 text-slate-700 text-[11px] font-medium">工程塑料</span><span class="px-2 py-0.5 rounded bg-slate-100 text-slate-700 text-[11px] font-medium">苯乙烯類塑料</span><span class="px-2 py-0.5 rounded bg-slate-100 text-slate-700 text-[11px] font-medium">軟質聚氯乙烯</span><span class="px-2 py-0.5 rounded bg-slate-100 text-slate-700 text-[11px] font-medium">丙烯腈丁二烯苯乙烯共聚物</span></div><div class="flex items-center justify-between gap-2 pt-3 border-t border-slate-100"><button type="button" onclick="openModal('R-666')" class="text-xs sm:text-sm font-bold text-sky-700 hover:text-sky-900">檢視完整規格 →</button><a href="/contact?product=R-666" class="text-xs font-semibold px-3 py-1.5 rounded-lg bg-slate-900 text-white hover:bg-sky-700 transition">現貨報價</a></div></div></article>
-      <article class="tio2-card is-instock"><div class="h-24 tio2-swatch-rutile border-b border-slate-200 p-4 flex items-start justify-between"><div><span class="text-[11px] font-bold uppercase tracking-wider text-sky-800 bg-sky-100/90 px-2 py-0.5 rounded">RUTILE</span><h3 class="text-xl font-black font-mono text-slate-900 mt-1.5 mb-0">R-668</h3></div><span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-bold bg-emerald-600 text-white shadow-sm"><i class="fas fa-check-circle"></i> 台灣現貨</span></div><div class="p-5 flex flex-col flex-grow"><div class="text-xs font-semibold text-slate-500 mb-2">惠雲鈦業 (Huiyun Titanium) ・ 金紅石型 Rutile（塗料／油墨通用級）</div><p class="text-xs sm:text-sm text-slate-600 leading-relaxed mb-4 flex-grow">採鋯、鋁雙無機包膜與特殊有機處理，同時具備親水與親油功能，是高耐候性、高分散性、高遮蓋力與高消色力（TCS &gt; 2000）的多功能通用型金紅石鈦白粉。</p><div class="grid grid-cols-1 sm:grid-cols-3 gap-2 text-center bg-slate-50 border border-slate-100 rounded-lg p-2.5 mb-4 text-xs"><div><div class="text-[10px] text-slate-400 font-semibold">TiO₂ 含量</div><div class="font-mono font-bold text-slate-800 mt-0.5">≥ 93.5%</div></div><div><div class="text-[10px] text-slate-400 font-semibold">金紅石轉化</div><div class="font-mono font-bold text-slate-800 mt-0.5">≥ 98.5%</div></div><div><div class="text-[10px] text-slate-400 font-semibold">吸油量</div><div class="font-mono font-bold text-sky-700 mt-0.5">≤ 20 g/100g</div></div></div><div class="flex flex-wrap gap-1.5 mb-4"><span class="px-2 py-0.5 rounded bg-slate-100 text-slate-700 text-[11px] font-medium">工業塗料</span><span class="px-2 py-0.5 rounded bg-slate-100 text-slate-700 text-[11px] font-medium">印刷油墨</span><span class="px-2 py-0.5 rounded bg-slate-100 text-slate-700 text-[11px] font-medium">橡膠、塑料</span><span class="px-2 py-0.5 rounded bg-slate-100 text-slate-700 text-[11px] font-medium">造紙</span></div><div class="flex items-center justify-between gap-2 pt-3 border-t border-slate-100"><button type="button" onclick="openModal('R-668')" class="text-xs sm:text-sm font-bold text-sky-700 hover:text-sky-900">檢視完整規格 →</button><a href="/contact?product=R-668" class="text-xs font-semibold px-3 py-1.5 rounded-lg bg-slate-900 text-white hover:bg-sky-700 transition">現貨報價</a></div></div></article>
-      <article class="tio2-card is-instock"><div class="h-24 tio2-swatch-rutile border-b border-slate-200 p-4 flex items-start justify-between"><div><span class="text-[11px] font-bold uppercase tracking-wider text-sky-800 bg-sky-100/90 px-2 py-0.5 rounded">RUTILE · 氯化法</span><h3 class="text-xl font-black font-mono text-slate-900 mt-1.5 mb-0">CR-230</h3></div><span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-bold bg-emerald-600 text-white shadow-sm"><i class="fas fa-check-circle"></i> 台灣現貨</span></div><div class="p-5 flex flex-col flex-grow"><div class="text-xs font-semibold text-slate-500 mb-2">中信鈦業 (CITIC Titanium) ・ 金紅石型 Rutile（氯化法・塑膠專用級）</div><p class="text-xs sm:text-sm text-slate-600 leading-relaxed mb-4 flex-grow">採用先進氯化法工藝生產並經特殊表面處理之金紅石型塑膠專用鈦白粉；具高白度（L* 98.2）、偏藍底色（CBU 18.0）、優異耐高溫性、抗紫外線耐黃變、良好分散性與低揮發份（0.1%），專適發泡 EVA／橡膠鞋材、工程塑料、PVC 與色母粒。</p><div class="grid grid-cols-1 sm:grid-cols-3 gap-2 text-center bg-slate-50 border border-slate-100 rounded-lg p-2.5 mb-4 text-xs"><div><div class="text-[10px] text-slate-400 font-semibold">TiO₂ 含量</div><div class="font-mono font-bold text-slate-800 mt-0.5">94.5%</div></div><div><div class="text-[10px] text-slate-400 font-semibold">金紅石轉化</div><div class="font-mono font-bold text-slate-800 mt-0.5">99.9%</div></div><div><div class="text-[10px] text-slate-400 font-semibold">吸油量</div><div class="font-mono font-bold text-sky-700 mt-0.5">16.0 g/100g</div></div></div><div class="flex flex-wrap gap-1.5 mb-4"><span class="px-2 py-0.5 rounded bg-slate-100 text-slate-700 text-[11px] font-medium">發泡 EVA / 橡膠鞋材</span><span class="px-2 py-0.5 rounded bg-slate-100 text-slate-700 text-[11px] font-medium">ABS / POM 工程塑料</span><span class="px-2 py-0.5 rounded bg-slate-100 text-slate-700 text-[11px] font-medium">PVC 塑料應用</span><span class="px-2 py-0.5 rounded bg-slate-100 text-slate-700 text-[11px] font-medium">PE / PP 色母粒</span></div><div class="flex items-center justify-between gap-2 pt-3 border-t border-slate-100"><button type="button" onclick="openModal('CR-230')" class="text-xs sm:text-sm font-bold text-sky-700 hover:text-sky-900">檢視完整規格 →</button><a href="/contact?product=CR-230" class="text-xs font-semibold px-3 py-1.5 rounded-lg bg-slate-900 text-white hover:bg-sky-700 transition">現貨報價</a></div></div></article>
-      <article class="tio2-card is-instock"><div class="h-24 tio2-swatch-rutile border-b border-slate-200 p-4 flex items-start justify-between"><div><span class="text-[11px] font-bold uppercase tracking-wider text-sky-800 bg-sky-100/90 px-2 py-0.5 rounded">RUTILE · 氯化法</span><h3 class="text-xl font-black font-mono text-slate-900 mt-1.5 mb-0">CR-210</h3></div><span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-bold bg-emerald-600 text-white shadow-sm"><i class="fas fa-check-circle"></i> 台灣現貨</span></div><div class="p-5 flex flex-col flex-grow"><div class="text-xs font-semibold text-slate-500 mb-2">中信鈦業 (CITIC Titanium) ・ 金紅石型 Rutile（氯化法・聚烯烴色母粒專用）</div><p class="text-xs sm:text-sm text-slate-600 leading-relaxed mb-4 flex-grow">採用氯化法工藝生產並經特殊無機與有機處理之聚烯烴色母粒專用金紅石型鈦白粉；具高 TiO₂ 含量（96.5%）、偏藍底色（CBU 17.5）、低揮發份（0.1%）、高遮蓋力、卓越乾粉流動性與優異加工性能，在眾多聚合物中皆易分散。</p><div class="grid grid-cols-1 sm:grid-cols-3 gap-2 text-center bg-slate-50 border border-slate-100 rounded-lg p-2.5 mb-4 text-xs"><div><div class="text-[10px] text-slate-400 font-semibold">TiO₂ 含量</div><div class="font-mono font-bold text-slate-800 mt-0.5">96.5%</div></div><div><div class="text-[10px] text-slate-400 font-semibold">金紅石轉化</div><div class="font-mono font-bold text-slate-800 mt-0.5">99.9%</div></div><div><div class="text-[10px] text-slate-400 font-semibold">碳黑底色 CBU</div><div class="font-mono font-bold text-sky-700 mt-0.5">17.5</div></div></div><div class="flex flex-wrap gap-1.5 mb-4"><span class="px-2 py-0.5 rounded bg-slate-100 text-slate-700 text-[11px] font-medium">聚烯烴色母粒</span><span class="px-2 py-0.5 rounded bg-slate-100 text-slate-700 text-[11px] font-medium">PE / PP / ABS 工程塑料</span><span class="px-2 py-0.5 rounded bg-slate-100 text-slate-700 text-[11px] font-medium">PS 及其共聚物與塑膠領域</span></div><div class="flex items-center justify-between gap-2 pt-3 border-t border-slate-100"><button type="button" onclick="openModal('CR-210')" class="text-xs sm:text-sm font-bold text-sky-700 hover:text-sky-900">檢視完整規格 →</button><a href="/contact?product=CR-210" class="text-xs font-semibold px-3 py-1.5 rounded-lg bg-slate-900 text-white hover:bg-sky-700 transition">現貨報價</a></div></div></article>
-      <article class="tio2-card "><div class="h-24 tio2-swatch-rutile border-b border-slate-200 p-4 flex items-start justify-between"><div><span class="text-[11px] font-bold uppercase tracking-wider text-sky-800 bg-sky-100/90 px-2 py-0.5 rounded">RUTILE · 高純 99.95%</span><h3 class="text-xl font-black font-mono text-slate-900 mt-1.5 mb-0">CR-901</h3></div><span class="inline-flex items-center px-2.5 py-1 rounded-full text-xs font-semibold bg-slate-200 text-slate-700">專案訂購</span></div><div class="p-5 flex flex-col flex-grow"><div class="text-xs font-semibold text-slate-500 mb-2">中信鈦業 (CITIC Titanium) ・ 金紅石型 Rutile（氣相氧化・高純二氧化鈦）</div><p class="text-xs sm:text-sm text-slate-600 leading-relaxed mb-4 flex-grow">採用四氯化鈦氣相氧化工藝生產之高純二氧化鈦（TiO₂ 99.95%、Fe ≤ 0.0010%），具雜質含量極低、粒徑分佈窄、分散性好、介電常數較高與優良電學／半導體性能，並具無毒、抗紫外線與抗老化功效，廣泛用於電子陶瓷、電池、光學玻璃、化妝品及醫藥領域。</p><div class="grid grid-cols-1 sm:grid-cols-3 gap-2 text-center bg-slate-50 border border-slate-100 rounded-lg p-2.5 mb-4 text-xs"><div><div class="text-[10px] text-slate-400 font-semibold">TiO₂ 含量</div><div class="font-mono font-bold text-slate-800 mt-0.5">99.95%</div></div><div><div class="text-[10px] text-slate-400 font-semibold">金紅石轉化</div><div class="font-mono font-bold text-slate-800 mt-0.5">99%</div></div><div><div class="text-[10px] text-slate-400 font-semibold">比表面積</div><div class="font-mono font-bold text-sky-700 mt-0.5">&lt;6–10 m²/g</div></div></div><div class="flex flex-wrap gap-1.5 mb-4"><span class="px-2 py-0.5 rounded bg-slate-100 text-slate-700 text-[11px] font-medium">電子陶瓷</span><span class="px-2 py-0.5 rounded bg-slate-100 text-slate-700 text-[11px] font-medium">電池與固態電池材料</span><span class="px-2 py-0.5 rounded bg-slate-100 text-slate-700 text-[11px] font-medium">光學玻璃與高頻電子基材</span><span class="px-2 py-0.5 rounded bg-slate-100 text-slate-700 text-[11px] font-medium">化妝品、醫藥與特種冶金</span></div><div class="flex items-center justify-between gap-2 pt-3 border-t border-slate-100"><button type="button" onclick="openModal('CR-901')" class="text-xs sm:text-sm font-bold text-sky-700 hover:text-sky-900">檢視完整規格 →</button><a href="/contact?product=CR-901" class="text-xs font-semibold px-3 py-1.5 rounded-lg bg-slate-900 text-white hover:bg-sky-700 transition">專案洽詢</a></div></div></article>
-      <article class="tio2-card "><div class="h-24 tio2-swatch-rutile border-b border-slate-200 p-4 flex items-start justify-between"><div><span class="text-[11px] font-bold uppercase tracking-wider text-sky-800 bg-sky-100/90 px-2 py-0.5 rounded">RUTILE</span><h3 class="text-xl font-black font-mono text-slate-900 mt-1.5 mb-0">R-K95</h3></div><span class="inline-flex items-center px-2.5 py-1 rounded-full text-xs font-semibold bg-slate-200 text-slate-700">專案訂購</span></div><div class="p-5 flex flex-col flex-grow"><div class="text-xs font-semibold text-slate-500 mb-2">惠雲鈦業 (Huiyun Titanium) ・ 金紅石型 Rutile（高端塑料專用）</div><p class="text-xs sm:text-sm text-slate-600 leading-relaxed mb-4 flex-grow">小粒徑金紅石型高端塑料專用規格，吸油量極低（&lt; 14.5 g/100g）、25μm 超細篩餘 ≤ 10 mg/kg 且水萃取電阻率 &gt; 120 Ω&#183;m，適合高濃度色母粒、工程塑料與薄壁製品。</p><div class="grid grid-cols-1 sm:grid-cols-3 gap-2 text-center bg-slate-50 border border-slate-100 rounded-lg p-2.5 mb-4 text-xs"><div><div class="text-[10px] text-slate-400 font-semibold">TiO₂ 含量</div><div class="font-mono font-bold text-slate-800 mt-0.5">≥ 97.0%</div></div><div><div class="text-[10px] text-slate-400 font-semibold">金紅石轉化</div><div class="font-mono font-bold text-slate-800 mt-0.5">≥ 99.0%</div></div><div><div class="text-[10px] text-slate-400 font-semibold">吸油量</div><div class="font-mono font-bold text-sky-700 mt-0.5">&lt; 14.5 g/100g</div></div></div><div class="flex flex-wrap gap-1.5 mb-4"><span class="px-2 py-0.5 rounded bg-slate-100 text-slate-700 text-[11px] font-medium">高濃度色母粒</span><span class="px-2 py-0.5 rounded bg-slate-100 text-slate-700 text-[11px] font-medium">工程塑料</span><span class="px-2 py-0.5 rounded bg-slate-100 text-slate-700 text-[11px] font-medium">聚苯乙烯 PS / 軟質 PVC / 漿料 PVC</span><span class="px-2 py-0.5 rounded bg-slate-100 text-slate-700 text-[11px] font-medium">ABS / 聚乙烯</span></div><div class="flex items-center justify-between gap-2 pt-3 border-t border-slate-100"><button type="button" onclick="openModal('R-K95')" class="text-xs sm:text-sm font-bold text-sky-700 hover:text-sky-900">檢視完整規格 →</button><a href="/contact?product=R-K95" class="text-xs font-semibold px-3 py-1.5 rounded-lg bg-slate-900 text-white hover:bg-sky-700 transition">專案洽詢</a></div></div></article>
-      <article class="tio2-card "><div class="h-24 tio2-swatch-rutile border-b border-slate-200 p-4 flex items-start justify-between"><div><span class="text-[11px] font-bold uppercase tracking-wider text-sky-800 bg-sky-100/90 px-2 py-0.5 rounded">RUTILE</span><h3 class="text-xl font-black font-mono text-slate-900 mt-1.5 mb-0">R-18</h3></div><span class="inline-flex items-center px-2.5 py-1 rounded-full text-xs font-semibold bg-slate-200 text-slate-700">專案訂購</span></div><div class="p-5 flex flex-col flex-grow"><div class="text-xs font-semibold text-slate-500 mb-2">惠雲鈦業 (Huiyun Titanium) ・ 高端金紅石型 Prime Rutile（塗料級）</div><p class="text-xs sm:text-sm text-slate-600 leading-relaxed mb-4 flex-grow">高端塗料級金紅石型鈦白粉，金紅石轉化率 ≥ 99%、吸油量 &lt; 18 g/100g，具卓越遮蓋力、高耐候與色相穩定性，特別適用於汽車漆／修補漆、油性高光漆、金屬裝飾漆與卷鋼塗料。</p><div class="grid grid-cols-1 sm:grid-cols-3 gap-2 text-center bg-slate-50 border border-slate-100 rounded-lg p-2.5 mb-4 text-xs"><div><div class="text-[10px] text-slate-400 font-semibold">TiO₂ 含量</div><div class="font-mono font-bold text-slate-800 mt-0.5">≥ 93.5%</div></div><div><div class="text-[10px] text-slate-400 font-semibold">金紅石轉化</div><div class="font-mono font-bold text-slate-800 mt-0.5">≥ 99%</div></div><div><div class="text-[10px] text-slate-400 font-semibold">吸油量</div><div class="font-mono font-bold text-sky-700 mt-0.5">&lt; 18 g/100g</div></div></div><div class="flex flex-wrap gap-1.5 mb-4"><span class="px-2 py-0.5 rounded bg-slate-100 text-slate-700 text-[11px] font-medium">乳膠漆 / 醇酸平光漆</span><span class="px-2 py-0.5 rounded bg-slate-100 text-slate-700 text-[11px] font-medium">油性高光漆</span><span class="px-2 py-0.5 rounded bg-slate-100 text-slate-700 text-[11px] font-medium">汽車漆 / 汽車修補漆</span><span class="px-2 py-0.5 rounded bg-slate-100 text-slate-700 text-[11px] font-medium">金屬裝飾漆 / 卷鋼塗料</span></div><div class="flex items-center justify-between gap-2 pt-3 border-t border-slate-100"><button type="button" onclick="openModal('R-18')" class="text-xs sm:text-sm font-bold text-sky-700 hover:text-sky-900">檢視完整規格 →</button><a href="/contact?product=R-18" class="text-xs font-semibold px-3 py-1.5 rounded-lg bg-slate-900 text-white hover:bg-sky-700 transition">專案洽詢</a></div></div></article>
-      <article class="tio2-card "><div class="h-24 tio2-swatch-rutile border-b border-slate-200 p-4 flex items-start justify-between"><div><span class="text-[11px] font-bold uppercase tracking-wider text-sky-800 bg-sky-100/90 px-2 py-0.5 rounded">RUTILE</span><h3 class="text-xl font-black font-mono text-slate-900 mt-1.5 mb-0">R-2021</h3></div><span class="inline-flex items-center px-2.5 py-1 rounded-full text-xs font-semibold bg-slate-200 text-slate-700">專案訂購</span></div><div class="p-5 flex flex-col flex-grow"><div class="text-xs font-semibold text-slate-500 mb-2">惠雲鈦業 (Huiyun Titanium) ・ 金紅石型 Rutile（塗料通用級）</div><p class="text-xs sm:text-sm text-slate-600 leading-relaxed mb-4 flex-grow">採矽、鋁無機包膜與特殊有機處理，屬高耐候、高分散與高遮蓋的多用途金紅石型規格，可廣泛用於水性塗料、溶劑型塗料、粉末塗料、油墨、造紙與塑料。</p><div class="grid grid-cols-1 sm:grid-cols-3 gap-2 text-center bg-slate-50 border border-slate-100 rounded-lg p-2.5 mb-4 text-xs"><div><div class="text-[10px] text-slate-400 font-semibold">TiO₂ 含量</div><div class="font-mono font-bold text-slate-800 mt-0.5">≥ 93%</div></div><div><div class="text-[10px] text-slate-400 font-semibold">金紅石轉化</div><div class="font-mono font-bold text-slate-800 mt-0.5">≥ 98%</div></div><div><div class="text-[10px] text-slate-400 font-semibold">吸油量</div><div class="font-mono font-bold text-sky-700 mt-0.5">≤ 20 g/100g</div></div></div><div class="flex flex-wrap gap-1.5 mb-4"><span class="px-2 py-0.5 rounded bg-slate-100 text-slate-700 text-[11px] font-medium">水性塗料 / 溶劑型塗料</span><span class="px-2 py-0.5 rounded bg-slate-100 text-slate-700 text-[11px] font-medium">粉末塗料</span><span class="px-2 py-0.5 rounded bg-slate-100 text-slate-700 text-[11px] font-medium">印刷油墨</span><span class="px-2 py-0.5 rounded bg-slate-100 text-slate-700 text-[11px] font-medium">造紙與塑料</span></div><div class="flex items-center justify-between gap-2 pt-3 border-t border-slate-100"><button type="button" onclick="openModal('R-2021')" class="text-xs sm:text-sm font-bold text-sky-700 hover:text-sky-900">檢視完整規格 →</button><a href="/contact?product=R-2021" class="text-xs font-semibold px-3 py-1.5 rounded-lg bg-slate-900 text-white hover:bg-sky-700 transition">專案洽詢</a></div></div></article>
-      <article class="tio2-card "><div class="h-24 tio2-swatch-anatase border-b border-slate-200 p-4 flex items-start justify-between"><div><span class="text-[11px] font-bold uppercase tracking-wider text-sky-800 bg-sky-100/90 px-2 py-0.5 rounded">ANATASE</span><h3 class="text-xl font-black font-mono text-slate-900 mt-1.5 mb-0">HTA-301</h3></div><span class="inline-flex items-center px-2.5 py-1 rounded-full text-xs font-semibold bg-slate-200 text-slate-700">專案訂購</span></div><div class="p-5 flex flex-col flex-grow"><div class="text-xs font-semibold text-slate-500 mb-2">惠雲鈦業 (Huiyun Titanium) ・ 銳鈦型 Anatase（專用型高檔級）</div><p class="text-xs sm:text-sm text-slate-600 leading-relaxed mb-4 flex-grow">專用型高檔銳鈦型鈦白粉，平均粒徑約 0.25–0.35 μm，具優異白度、純正藍相、高消色力（≥ 107%）、低吸水量與高達 ≥ 80% 之水分散性，粒度分佈均勻、無放射性且重金屬含量低。</p><div class="grid grid-cols-1 sm:grid-cols-3 gap-2 text-center bg-slate-50 border border-slate-100 rounded-lg p-2.5 mb-4 text-xs"><div><div class="text-[10px] text-slate-400 font-semibold">TiO₂ 含量</div><div class="font-mono font-bold text-slate-800 mt-0.5">≥ 98.5%</div></div><div><div class="text-[10px] text-slate-400 font-semibold">相對白度</div><div class="font-mono font-bold text-slate-800 mt-0.5">L*試/L*標 ≥ 100%</div></div><div><div class="text-[10px] text-slate-400 font-semibold">吸油量</div><div class="font-mono font-bold text-sky-700 mt-0.5">≤ 24 g/100g</div></div></div><div class="flex flex-wrap gap-1.5 mb-4"><span class="px-2 py-0.5 rounded bg-slate-100 text-slate-700 text-[11px] font-medium">塗料</span><span class="px-2 py-0.5 rounded bg-slate-100 text-slate-700 text-[11px] font-medium">乳膠漆</span><span class="px-2 py-0.5 rounded bg-slate-100 text-slate-700 text-[11px] font-medium">粉末塗料</span><span class="px-2 py-0.5 rounded bg-slate-100 text-slate-700 text-[11px] font-medium">化纖</span></div><div class="flex items-center justify-between gap-2 pt-3 border-t border-slate-100"><button type="button" onclick="openModal('HTA-301')" class="text-xs sm:text-sm font-bold text-sky-700 hover:text-sky-900">檢視完整規格 →</button><a href="/contact?product=HTA-301" class="text-xs font-semibold px-3 py-1.5 rounded-lg bg-slate-900 text-white hover:bg-sky-700 transition">專案洽詢</a></div></div></article>
-      <article class="tio2-card "><div class="h-24 tio2-swatch-anatase border-b border-slate-200 p-4 flex items-start justify-between"><div><span class="text-[11px] font-bold uppercase tracking-wider text-sky-800 bg-sky-100/90 px-2 py-0.5 rounded">ANATASE</span><h3 class="text-xl font-black font-mono text-slate-900 mt-1.5 mb-0">HTA-201</h3></div><span class="inline-flex items-center px-2.5 py-1 rounded-full text-xs font-semibold bg-slate-200 text-slate-700">專案訂購</span></div><div class="p-5 flex flex-col flex-grow"><div class="text-xs font-semibold text-slate-500 mb-2">惠雲鈦業 (Huiyun Titanium) ・ 銳鈦型 Anatase（通用型高檔級）</div><p class="text-xs sm:text-sm text-slate-600 leading-relaxed mb-4 flex-grow">通用型高檔銳鈦型鈦白粉，兼具高白度、帶藍相、高消色力（≥ 100%）、粒度分佈均勻與優良油分散性，專適化纖消光、色母料、油漆與乳膠漆體系。</p><div class="grid grid-cols-1 sm:grid-cols-3 gap-2 text-center bg-slate-50 border border-slate-100 rounded-lg p-2.5 mb-4 text-xs"><div><div class="text-[10px] text-slate-400 font-semibold">TiO₂ 含量</div><div class="font-mono font-bold text-slate-800 mt-0.5">≥ 98%</div></div><div><div class="text-[10px] text-slate-400 font-semibold">相對白度</div><div class="font-mono font-bold text-slate-800 mt-0.5">L*試/L*標 ≥ 98%</div></div><div><div class="text-[10px] text-slate-400 font-semibold">吸油量</div><div class="font-mono font-bold text-sky-700 mt-0.5">≤ 26 g/100g</div></div></div><div class="flex flex-wrap gap-1.5 mb-4"><span class="px-2 py-0.5 rounded bg-slate-100 text-slate-700 text-[11px] font-medium">化纖</span><span class="px-2 py-0.5 rounded bg-slate-100 text-slate-700 text-[11px] font-medium">色母料</span><span class="px-2 py-0.5 rounded bg-slate-100 text-slate-700 text-[11px] font-medium">油漆類 / 塑料與乳膠漆</span></div><div class="flex items-center justify-between gap-2 pt-3 border-t border-slate-100"><button type="button" onclick="openModal('HTA-201')" class="text-xs sm:text-sm font-bold text-sky-700 hover:text-sky-900">檢視完整規格 →</button><a href="/contact?product=HTA-201" class="text-xs font-semibold px-3 py-1.5 rounded-lg bg-slate-900 text-white hover:bg-sky-700 transition">專案洽詢</a></div></div></article>
+      <article class="tio2-card is-instock"><div class="h-24 tio2-swatch-rutile border-b border-slate-200 p-4 flex items-start justify-between"><div><span class="text-[11px] font-bold uppercase tracking-wider text-sky-800 bg-sky-100/90 px-2 py-0.5 rounded">RUTILE · 硫酸法</span><h3 class="text-xl font-black font-mono text-slate-900 mt-1.5 mb-0">R-666</h3></div><span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-bold bg-emerald-600 text-white shadow-sm"><i class="fas fa-check-circle"></i> 台灣現貨</span></div><div class="p-5 flex flex-col flex-grow"><div class="text-xs font-semibold text-slate-500 mb-2">惠雲鈦業 (Huiyun Titanium) ・ 金紅石型 Rutile（塑料專用級）</div><p class="text-xs sm:text-sm text-slate-600 leading-relaxed mb-4 flex-grow">專為工程塑料、PE、PS、ABS、軟質 PVC 與色母粒開發；具高亮度、高遮蓋力、藍色底相（SCX ≥ 3.5）、低 45μm 篩餘（≤ 10 mg/kg）與低揮發物（0.20%），與抗氧化劑反應性低。</p><div class="grid grid-cols-1 sm:grid-cols-3 gap-2 text-center bg-slate-50 border border-slate-100 rounded-lg p-2.5 mb-4 text-xs"><div><div class="text-[10px] text-slate-400 font-semibold">TiO₂ 含量</div><div class="font-mono font-bold text-slate-800 mt-0.5">≥ 97.0%</div></div><div><div class="text-[10px] text-slate-400 font-semibold">金紅石轉化</div><div class="font-mono font-bold text-slate-800 mt-0.5">≥ 98.0%</div></div><div><div class="text-[10px] text-slate-400 font-semibold">吸油量</div><div class="font-mono font-bold text-sky-700 mt-0.5">≤ 15 g/100g</div></div></div><div class="flex flex-wrap gap-1.5 mb-4"><span class="px-2 py-0.5 rounded bg-slate-100 text-slate-700 text-[11px] font-medium">工程塑料</span><span class="px-2 py-0.5 rounded bg-slate-100 text-slate-700 text-[11px] font-medium">苯乙烯類塑料</span><span class="px-2 py-0.5 rounded bg-slate-100 text-slate-700 text-[11px] font-medium">軟質聚氯乙烯</span><span class="px-2 py-0.5 rounded bg-slate-100 text-slate-700 text-[11px] font-medium">丙烯腈丁二烯苯乙烯共聚物</span></div><div class="flex items-center justify-between gap-2 pt-3 border-t border-slate-100"><button type="button" onclick="openModal('R-666')" class="text-xs sm:text-sm font-bold text-sky-700 hover:text-sky-900">檢視完整規格 →</button><a href="/contact?product=R-666" class="text-xs font-semibold px-3 py-1.5 rounded-lg bg-slate-900 text-white hover:bg-sky-700 transition">現貨報價</a></div></div></article>
+      <article class="tio2-card is-instock"><div class="h-24 tio2-swatch-rutile border-b border-slate-200 p-4 flex items-start justify-between"><div><span class="text-[11px] font-bold uppercase tracking-wider text-sky-800 bg-sky-100/90 px-2 py-0.5 rounded">RUTILE · 硫酸法</span><h3 class="text-xl font-black font-mono text-slate-900 mt-1.5 mb-0">R-668</h3></div><span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-bold bg-emerald-600 text-white shadow-sm"><i class="fas fa-check-circle"></i> 台灣現貨</span></div><div class="p-5 flex flex-col flex-grow"><div class="text-xs font-semibold text-slate-500 mb-2">惠雲鈦業 (Huiyun Titanium) ・ 金紅石型 Rutile（塗料／油墨通用級）</div><p class="text-xs sm:text-sm text-slate-600 leading-relaxed mb-4 flex-grow">採鋯、鋁雙無機包膜與特殊有機處理，同時具備親水與親油功能，是高耐候性、高分散性、高遮蓋力與高消色力（TCS &gt; 2000）的多功能通用型金紅石鈦白粉。</p><div class="grid grid-cols-1 sm:grid-cols-3 gap-2 text-center bg-slate-50 border border-slate-100 rounded-lg p-2.5 mb-4 text-xs"><div><div class="text-[10px] text-slate-400 font-semibold">TiO₂ 含量</div><div class="font-mono font-bold text-slate-800 mt-0.5">≥ 93.5%</div></div><div><div class="text-[10px] text-slate-400 font-semibold">金紅石轉化</div><div class="font-mono font-bold text-slate-800 mt-0.5">≥ 98.5%</div></div><div><div class="text-[10px] text-slate-400 font-semibold">吸油量</div><div class="font-mono font-bold text-sky-700 mt-0.5">≤ 20 g/100g</div></div></div><div class="flex flex-wrap gap-1.5 mb-4"><span class="px-2 py-0.5 rounded bg-slate-100 text-slate-700 text-[11px] font-medium">工業塗料</span><span class="px-2 py-0.5 rounded bg-slate-100 text-slate-700 text-[11px] font-medium">印刷油墨</span><span class="px-2 py-0.5 rounded bg-slate-100 text-slate-700 text-[11px] font-medium">橡膠、塑料</span><span class="px-2 py-0.5 rounded bg-slate-100 text-slate-700 text-[11px] font-medium">造紙</span></div><div class="flex items-center justify-between gap-2 pt-3 border-t border-slate-100"><button type="button" onclick="openModal('R-668')" class="text-xs sm:text-sm font-bold text-sky-700 hover:text-sky-900">檢視完整規格 →</button><a href="/contact?product=R-668" class="text-xs font-semibold px-3 py-1.5 rounded-lg bg-slate-900 text-white hover:bg-sky-700 transition">現貨報價</a></div></div></article>
+      <article class="tio2-card is-instock"><div class="h-24 tio2-swatch-rutile border-b border-slate-200 p-4 flex items-start justify-between"><div><span class="text-[11px] font-bold uppercase tracking-wider text-indigo-800 bg-indigo-100/90 px-2 py-0.5 rounded">RUTILE · 氯化法</span><h3 class="text-xl font-black font-mono text-slate-900 mt-1.5 mb-0">CR-230</h3></div><span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-bold bg-emerald-600 text-white shadow-sm"><i class="fas fa-check-circle"></i> 台灣現貨</span></div><div class="p-5 flex flex-col flex-grow"><div class="text-xs font-semibold text-slate-500 mb-2">中信鈦業 (CITIC Titanium) ・ 金紅石型 Rutile（氯化法・塑膠專用級）</div><p class="text-xs sm:text-sm text-slate-600 leading-relaxed mb-4 flex-grow">採用先進氯化法工藝生產並經特殊表面處理之金紅石型塑膠專用鈦白粉；具高白度（L* 98.2）、偏藍底色（CBU 18.0）、優異耐高溫性、抗紫外線耐黃變、良好分散性與低揮發份（0.1%），專適發泡 EVA／橡膠鞋材、工程塑料、PVC 與色母粒。</p><div class="grid grid-cols-1 sm:grid-cols-3 gap-2 text-center bg-slate-50 border border-slate-100 rounded-lg p-2.5 mb-4 text-xs"><div><div class="text-[10px] text-slate-400 font-semibold">TiO₂ 含量</div><div class="font-mono font-bold text-slate-800 mt-0.5">94.5%</div></div><div><div class="text-[10px] text-slate-400 font-semibold">金紅石轉化</div><div class="font-mono font-bold text-slate-800 mt-0.5">99.9%</div></div><div><div class="text-[10px] text-slate-400 font-semibold">吸油量</div><div class="font-mono font-bold text-sky-700 mt-0.5">16.0 g/100g</div></div></div><div class="flex flex-wrap gap-1.5 mb-4"><span class="px-2 py-0.5 rounded bg-slate-100 text-slate-700 text-[11px] font-medium">發泡 EVA / 橡膠鞋材</span><span class="px-2 py-0.5 rounded bg-slate-100 text-slate-700 text-[11px] font-medium">ABS / POM 工程塑料</span><span class="px-2 py-0.5 rounded bg-slate-100 text-slate-700 text-[11px] font-medium">PVC 塑料應用</span><span class="px-2 py-0.5 rounded bg-slate-100 text-slate-700 text-[11px] font-medium">PE / PP 色母粒</span></div><div class="flex items-center justify-between gap-2 pt-3 border-t border-slate-100"><button type="button" onclick="openModal('CR-230')" class="text-xs sm:text-sm font-bold text-sky-700 hover:text-sky-900">檢視完整規格 →</button><a href="/contact?product=CR-230" class="text-xs font-semibold px-3 py-1.5 rounded-lg bg-slate-900 text-white hover:bg-sky-700 transition">現貨報價</a></div></div></article>
+      <article class="tio2-card is-instock"><div class="h-24 tio2-swatch-rutile border-b border-slate-200 p-4 flex items-start justify-between"><div><span class="text-[11px] font-bold uppercase tracking-wider text-indigo-800 bg-indigo-100/90 px-2 py-0.5 rounded">RUTILE · 氯化法</span><h3 class="text-xl font-black font-mono text-slate-900 mt-1.5 mb-0">CR-210</h3></div><span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-bold bg-emerald-600 text-white shadow-sm"><i class="fas fa-check-circle"></i> 台灣現貨</span></div><div class="p-5 flex flex-col flex-grow"><div class="text-xs font-semibold text-slate-500 mb-2">中信鈦業 (CITIC Titanium) ・ 金紅石型 Rutile（氯化法・聚烯烴色母粒專用）</div><p class="text-xs sm:text-sm text-slate-600 leading-relaxed mb-4 flex-grow">採用氯化法工藝生產並經特殊無機與有機處理之聚烯烴色母粒專用金紅石型鈦白粉；具高 TiO₂ 含量（96.5%）、偏藍底色（CBU 17.5）、低揮發份（0.1%）、高遮蓋力、卓越乾粉流動性與優異加工性能，在眾多聚合物中皆易分散。</p><div class="grid grid-cols-1 sm:grid-cols-3 gap-2 text-center bg-slate-50 border border-slate-100 rounded-lg p-2.5 mb-4 text-xs"><div><div class="text-[10px] text-slate-400 font-semibold">TiO₂ 含量</div><div class="font-mono font-bold text-slate-800 mt-0.5">96.5%</div></div><div><div class="text-[10px] text-slate-400 font-semibold">金紅石轉化</div><div class="font-mono font-bold text-slate-800 mt-0.5">99.9%</div></div><div><div class="text-[10px] text-slate-400 font-semibold">碳黑底色 CBU</div><div class="font-mono font-bold text-sky-700 mt-0.5">17.5</div></div></div><div class="flex flex-wrap gap-1.5 mb-4"><span class="px-2 py-0.5 rounded bg-slate-100 text-slate-700 text-[11px] font-medium">聚烯烴色母粒</span><span class="px-2 py-0.5 rounded bg-slate-100 text-slate-700 text-[11px] font-medium">PE / PP / ABS 工程塑料</span><span class="px-2 py-0.5 rounded bg-slate-100 text-slate-700 text-[11px] font-medium">PS 及其共聚物與塑膠領域</span></div><div class="flex items-center justify-between gap-2 pt-3 border-t border-slate-100"><button type="button" onclick="openModal('CR-210')" class="text-xs sm:text-sm font-bold text-sky-700 hover:text-sky-900">檢視完整規格 →</button><a href="/contact?product=CR-210" class="text-xs font-semibold px-3 py-1.5 rounded-lg bg-slate-900 text-white hover:bg-sky-700 transition">現貨報價</a></div></div></article>
+      <article class="tio2-card "><div class="h-24 tio2-swatch-rutile border-b border-slate-200 p-4 flex items-start justify-between"><div><span class="text-[11px] font-bold uppercase tracking-wider text-indigo-800 bg-indigo-100/90 px-2 py-0.5 rounded">RUTILE · 氯化法</span><h3 class="text-xl font-black font-mono text-slate-900 mt-1.5 mb-0">CR-200</h3></div><span class="inline-flex items-center px-2.5 py-1 rounded-full text-xs font-semibold bg-slate-200 text-slate-700">專案訂購</span></div><div class="p-5 flex flex-col flex-grow"><div class="text-xs font-semibold text-slate-500 mb-2">中信鈦業 (CITIC Titanium) ・ 金紅石型 Rutile（氯化法・戶外塑料耐候級）</div><p class="text-xs sm:text-sm text-slate-600 leading-relaxed mb-4 flex-grow">採用氯化法工藝與獨特耐候表面處理技術生產之戶外塑料專用金紅石型鈦白粉；具超強耐候性、高保光性與高抗粉化性（酸溶性 0.5）、優良乾粉輸送性與加工流變性，專適高耐候 uPVC 門窗異型材、戶外板材家具、PVC 壓延廣告布與耐候色母粒。</p><div class="grid grid-cols-1 sm:grid-cols-3 gap-2 text-center bg-slate-50 border border-slate-100 rounded-lg p-2.5 mb-4 text-xs"><div><div class="text-[10px] text-slate-400 font-semibold">TiO₂ 含量</div><div class="font-mono font-bold text-slate-800 mt-0.5">92.5%</div></div><div><div class="text-[10px] text-slate-400 font-semibold">金紅石轉化</div><div class="font-mono font-bold text-slate-800 mt-0.5">99.9%</div></div><div><div class="text-[10px] text-slate-400 font-semibold">碳黑底色 CBU</div><div class="font-mono font-bold text-sky-700 mt-0.5">13.0</div></div></div><div class="flex flex-wrap gap-1.5 mb-4"><span class="px-2 py-0.5 rounded bg-slate-100 text-slate-700 text-[11px] font-medium">高耐候 uPVC 擠出製品</span><span class="px-2 py-0.5 rounded bg-slate-100 text-slate-700 text-[11px] font-medium">PVC 壓延膜製品</span><span class="px-2 py-0.5 rounded bg-slate-100 text-slate-700 text-[11px] font-medium">耐候塑料色母粒</span></div><div class="flex items-center justify-between gap-2 pt-3 border-t border-slate-100"><button type="button" onclick="openModal('CR-200')" class="text-xs sm:text-sm font-bold text-sky-700 hover:text-sky-900">檢視完整規格 →</button><a href="/contact?product=CR-200" class="text-xs font-semibold px-3 py-1.5 rounded-lg bg-slate-900 text-white hover:bg-sky-700 transition">專案洽詢</a></div></div></article>
+      <article class="tio2-card "><div class="h-24 tio2-swatch-rutile border-b border-slate-200 p-4 flex items-start justify-between"><div><span class="text-[11px] font-bold uppercase tracking-wider text-indigo-800 bg-indigo-100/90 px-2 py-0.5 rounded">RUTILE · 氯化法</span><h3 class="text-xl font-black font-mono text-slate-900 mt-1.5 mb-0">CR-220</h3></div><span class="inline-flex items-center px-2.5 py-1 rounded-full text-xs font-semibold bg-slate-200 text-slate-700">專案訂購</span></div><div class="p-5 flex flex-col flex-grow"><div class="text-xs font-semibold text-slate-500 mb-2">中信鈦業 (CITIC Titanium) ・ 金紅石型 Rutile（氯化法・高溫加工塑料級）</div><p class="text-xs sm:text-sm text-slate-600 leading-relaxed mb-4 flex-grow">採用氯化法工藝並經特殊表面處理之高溫加工塑料專用金紅石型鈦白粉；具高 TiO₂ 含量（97.5%）、低揮發份（0.1%）、卓越分散性、高遮蓋力、優異熱穩定性與乾粉流動性，適合太陽能背板膜（EVA / PVDF+PMMA）、聚烯烴色母與 ABS／PA／PBT 工程塑料。</p><div class="grid grid-cols-1 sm:grid-cols-3 gap-2 text-center bg-slate-50 border border-slate-100 rounded-lg p-2.5 mb-4 text-xs"><div><div class="text-[10px] text-slate-400 font-semibold">TiO₂ 含量</div><div class="font-mono font-bold text-slate-800 mt-0.5">97.5%</div></div><div><div class="text-[10px] text-slate-400 font-semibold">金紅石轉化</div><div class="font-mono font-bold text-slate-800 mt-0.5">99.9%</div></div><div><div class="text-[10px] text-slate-400 font-semibold">碳黑底色 CBU</div><div class="font-mono font-bold text-sky-700 mt-0.5">17.0</div></div></div><div class="flex flex-wrap gap-1.5 mb-4"><span class="px-2 py-0.5 rounded bg-slate-100 text-slate-700 text-[11px] font-medium">太陽能背板膜</span><span class="px-2 py-0.5 rounded bg-slate-100 text-slate-700 text-[11px] font-medium">PE / PP 聚烯烴色母粒</span><span class="px-2 py-0.5 rounded bg-slate-100 text-slate-700 text-[11px] font-medium">ABS / PA / PBT 工程塑料</span><span class="px-2 py-0.5 rounded bg-slate-100 text-slate-700 text-[11px] font-medium">PS 及其共聚物與塑膠領域</span></div><div class="flex items-center justify-between gap-2 pt-3 border-t border-slate-100"><button type="button" onclick="openModal('CR-220')" class="text-xs sm:text-sm font-bold text-sky-700 hover:text-sky-900">檢視完整規格 →</button><a href="/contact?product=CR-220" class="text-xs font-semibold px-3 py-1.5 rounded-lg bg-slate-900 text-white hover:bg-sky-700 transition">專案洽詢</a></div></div></article>
+      <article class="tio2-card "><div class="h-24 tio2-swatch-rutile border-b border-slate-200 p-4 flex items-start justify-between"><div><span class="text-[11px] font-bold uppercase tracking-wider text-indigo-800 bg-indigo-100/90 px-2 py-0.5 rounded">RUTILE · 氯化法</span><h3 class="text-xl font-black font-mono text-slate-900 mt-1.5 mb-0">CR-210+</h3></div><span class="inline-flex items-center px-2.5 py-1 rounded-full text-xs font-semibold bg-slate-200 text-slate-700">專案訂購</span></div><div class="p-5 flex flex-col flex-grow"><div class="text-xs font-semibold text-slate-500 mb-2">中信鈦業 (CITIC Titanium) ・ 金紅石型 Rutile（氯化法・薄膜色母粒專用）</div><p class="text-xs sm:text-sm text-slate-600 leading-relaxed mb-4 flex-grow">採用氯化法工藝並經特殊表面處理之薄膜製品專用金紅石型鈦白粉；具高達 97.8% 之 TiO₂ 含量、低揮發份（0.1%）、偏藍色相、卓越加工性、優異熱穩定性、高分散性與高遮蓋力，專適 PET 等各類薄膜製品色母粒、聚烯烴色母與工程塑料。</p><div class="grid grid-cols-1 sm:grid-cols-3 gap-2 text-center bg-slate-50 border border-slate-100 rounded-lg p-2.5 mb-4 text-xs"><div><div class="text-[10px] text-slate-400 font-semibold">TiO₂ 含量</div><div class="font-mono font-bold text-slate-800 mt-0.5">97.8%</div></div><div><div class="text-[10px] text-slate-400 font-semibold">金紅石轉化</div><div class="font-mono font-bold text-slate-800 mt-0.5">99.9%</div></div><div><div class="text-[10px] text-slate-400 font-semibold">碳黑底色 CBU</div><div class="font-mono font-bold text-sky-700 mt-0.5">17.0</div></div></div><div class="flex flex-wrap gap-1.5 mb-4"><span class="px-2 py-0.5 rounded bg-slate-100 text-slate-700 text-[11px] font-medium">PET 等薄膜製品色母粒</span><span class="px-2 py-0.5 rounded bg-slate-100 text-slate-700 text-[11px] font-medium">PE / PP 聚烯烴色母粒</span><span class="px-2 py-0.5 rounded bg-slate-100 text-slate-700 text-[11px] font-medium">ABS 工程塑料</span><span class="px-2 py-0.5 rounded bg-slate-100 text-slate-700 text-[11px] font-medium">PS 及其共聚物與塑膠領域</span></div><div class="flex items-center justify-between gap-2 pt-3 border-t border-slate-100"><button type="button" onclick="openModal('CR-210+')" class="text-xs sm:text-sm font-bold text-sky-700 hover:text-sky-900">檢視完整規格 →</button><a href="/contact?product=CR-210%2B" class="text-xs font-semibold px-3 py-1.5 rounded-lg bg-slate-900 text-white hover:bg-sky-700 transition">專案洽詢</a></div></div></article>
+      <article class="tio2-card "><div class="h-24 tio2-swatch-rutile border-b border-slate-200 p-4 flex items-start justify-between"><div><span class="text-[11px] font-bold uppercase tracking-wider text-indigo-800 bg-indigo-100/90 px-2 py-0.5 rounded">RUTILE · 氯化法</span><h3 class="text-xl font-black font-mono text-slate-900 mt-1.5 mb-0">CR-211</h3></div><span class="inline-flex items-center px-2.5 py-1 rounded-full text-xs font-semibold bg-slate-200 text-slate-700">專案訂購</span></div><div class="p-5 flex flex-col flex-grow"><div class="text-xs font-semibold text-slate-500 mb-2">中信鈦業 (CITIC Titanium) ・ 金紅石型 Rutile（氯化法・聚碳酸酯／聚酯專用）</div><p class="text-xs sm:text-sm text-slate-600 leading-relaxed mb-4 flex-grow">採用先進氯化法工藝並經特殊表面處理之聚酯／聚碳酸酯（PC）專用金紅石型鈦白粉；具優異耐溫性能與抗降解能力、低吸油量（14.0 g/100g）、低揮發份（0.1%）、偏藍底色與良好分散性，特別適合 PC、PET、PA、ABS 工程塑料與色母粒。</p><div class="grid grid-cols-1 sm:grid-cols-3 gap-2 text-center bg-slate-50 border border-slate-100 rounded-lg p-2.5 mb-4 text-xs"><div><div class="text-[10px] text-slate-400 font-semibold">TiO₂ 含量</div><div class="font-mono font-bold text-slate-800 mt-0.5">94.5%</div></div><div><div class="text-[10px] text-slate-400 font-semibold">金紅石轉化</div><div class="font-mono font-bold text-slate-800 mt-0.5">99.9%</div></div><div><div class="text-[10px] text-slate-400 font-semibold">吸油量</div><div class="font-mono font-bold text-sky-700 mt-0.5">14.0 g/100g</div></div></div><div class="flex flex-wrap gap-1.5 mb-4"><span class="px-2 py-0.5 rounded bg-slate-100 text-slate-700 text-[11px] font-medium">聚碳酸酯領域</span><span class="px-2 py-0.5 rounded bg-slate-100 text-slate-700 text-[11px] font-medium">聚碳酸酯色母粒</span><span class="px-2 py-0.5 rounded bg-slate-100 text-slate-700 text-[11px] font-medium">PET / PA / ABS 工程塑料</span><span class="px-2 py-0.5 rounded bg-slate-100 text-slate-700 text-[11px] font-medium">聚烯烴色母粒及其共聚物</span></div><div class="flex items-center justify-between gap-2 pt-3 border-t border-slate-100"><button type="button" onclick="openModal('CR-211')" class="text-xs sm:text-sm font-bold text-sky-700 hover:text-sky-900">檢視完整規格 →</button><a href="/contact?product=CR-211" class="text-xs font-semibold px-3 py-1.5 rounded-lg bg-slate-900 text-white hover:bg-sky-700 transition">專案洽詢</a></div></div></article>
+      <article class="tio2-card "><div class="h-24 tio2-swatch-rutile border-b border-slate-200 p-4 flex items-start justify-between"><div><span class="text-[11px] font-bold uppercase tracking-wider text-indigo-800 bg-indigo-100/90 px-2 py-0.5 rounded">RUTILE · 氯化法高純 99.95%</span><h3 class="text-xl font-black font-mono text-slate-900 mt-1.5 mb-0">CR-901</h3></div><span class="inline-flex items-center px-2.5 py-1 rounded-full text-xs font-semibold bg-slate-200 text-slate-700">專案訂購</span></div><div class="p-5 flex flex-col flex-grow"><div class="text-xs font-semibold text-slate-500 mb-2">中信鈦業 (CITIC Titanium) ・ 金紅石型 Rutile（氣相氧化・高純二氧化鈦）</div><p class="text-xs sm:text-sm text-slate-600 leading-relaxed mb-4 flex-grow">採用四氯化鈦氣相氧化工藝生產之高純二氧化鈦（TiO₂ 99.95%、Fe ≤ 0.0010%），具雜質含量極低、粒徑分佈窄、分散性好、介電常數較高與優良電學／半導體性能，並具無毒、抗紫外線與抗老化功效，廣泛用於電子陶瓷、電池、光學玻璃、化妝品及醫藥領域。</p><div class="grid grid-cols-1 sm:grid-cols-3 gap-2 text-center bg-slate-50 border border-slate-100 rounded-lg p-2.5 mb-4 text-xs"><div><div class="text-[10px] text-slate-400 font-semibold">TiO₂ 含量</div><div class="font-mono font-bold text-slate-800 mt-0.5">99.95%</div></div><div><div class="text-[10px] text-slate-400 font-semibold">金紅石轉化</div><div class="font-mono font-bold text-slate-800 mt-0.5">99%</div></div><div><div class="text-[10px] text-slate-400 font-semibold">比表面積</div><div class="font-mono font-bold text-sky-700 mt-0.5">&lt;6–10 m²/g</div></div></div><div class="flex flex-wrap gap-1.5 mb-4"><span class="px-2 py-0.5 rounded bg-slate-100 text-slate-700 text-[11px] font-medium">電子陶瓷</span><span class="px-2 py-0.5 rounded bg-slate-100 text-slate-700 text-[11px] font-medium">電池與固態電池材料</span><span class="px-2 py-0.5 rounded bg-slate-100 text-slate-700 text-[11px] font-medium">光學玻璃與高頻電子基材</span><span class="px-2 py-0.5 rounded bg-slate-100 text-slate-700 text-[11px] font-medium">化妝品、醫藥與特種冶金</span></div><div class="flex items-center justify-between gap-2 pt-3 border-t border-slate-100"><button type="button" onclick="openModal('CR-901')" class="text-xs sm:text-sm font-bold text-sky-700 hover:text-sky-900">檢視完整規格 →</button><a href="/contact?product=CR-901" class="text-xs font-semibold px-3 py-1.5 rounded-lg bg-slate-900 text-white hover:bg-sky-700 transition">專案洽詢</a></div></div></article>
+      <article class="tio2-card "><div class="h-24 tio2-swatch-rutile border-b border-slate-200 p-4 flex items-start justify-between"><div><span class="text-[11px] font-bold uppercase tracking-wider text-sky-800 bg-sky-100/90 px-2 py-0.5 rounded">RUTILE · 硫酸法</span><h3 class="text-xl font-black font-mono text-slate-900 mt-1.5 mb-0">R-K95</h3></div><span class="inline-flex items-center px-2.5 py-1 rounded-full text-xs font-semibold bg-slate-200 text-slate-700">專案訂購</span></div><div class="p-5 flex flex-col flex-grow"><div class="text-xs font-semibold text-slate-500 mb-2">惠雲鈦業 (Huiyun Titanium) ・ 金紅石型 Rutile（高端塑料專用）</div><p class="text-xs sm:text-sm text-slate-600 leading-relaxed mb-4 flex-grow">小粒徑金紅石型高端塑料專用規格，吸油量極低（&lt; 14.5 g/100g）、25μm 超細篩餘 ≤ 10 mg/kg 且水萃取電阻率 &gt; 120 Ω&#183;m，適合高濃度色母粒、工程塑料與薄壁製品。</p><div class="grid grid-cols-1 sm:grid-cols-3 gap-2 text-center bg-slate-50 border border-slate-100 rounded-lg p-2.5 mb-4 text-xs"><div><div class="text-[10px] text-slate-400 font-semibold">TiO₂ 含量</div><div class="font-mono font-bold text-slate-800 mt-0.5">≥ 97.0%</div></div><div><div class="text-[10px] text-slate-400 font-semibold">金紅石轉化</div><div class="font-mono font-bold text-slate-800 mt-0.5">≥ 99.0%</div></div><div><div class="text-[10px] text-slate-400 font-semibold">吸油量</div><div class="font-mono font-bold text-sky-700 mt-0.5">&lt; 14.5 g/100g</div></div></div><div class="flex flex-wrap gap-1.5 mb-4"><span class="px-2 py-0.5 rounded bg-slate-100 text-slate-700 text-[11px] font-medium">高濃度色母粒</span><span class="px-2 py-0.5 rounded bg-slate-100 text-slate-700 text-[11px] font-medium">工程塑料</span><span class="px-2 py-0.5 rounded bg-slate-100 text-slate-700 text-[11px] font-medium">聚苯乙烯 PS / 軟質 PVC / 漿料 PVC</span><span class="px-2 py-0.5 rounded bg-slate-100 text-slate-700 text-[11px] font-medium">ABS / 聚乙烯</span></div><div class="flex items-center justify-between gap-2 pt-3 border-t border-slate-100"><button type="button" onclick="openModal('R-K95')" class="text-xs sm:text-sm font-bold text-sky-700 hover:text-sky-900">檢視完整規格 →</button><a href="/contact?product=R-K95" class="text-xs font-semibold px-3 py-1.5 rounded-lg bg-slate-900 text-white hover:bg-sky-700 transition">專案洽詢</a></div></div></article>
+      <article class="tio2-card "><div class="h-24 tio2-swatch-rutile border-b border-slate-200 p-4 flex items-start justify-between"><div><span class="text-[11px] font-bold uppercase tracking-wider text-sky-800 bg-sky-100/90 px-2 py-0.5 rounded">RUTILE · 硫酸法</span><h3 class="text-xl font-black font-mono text-slate-900 mt-1.5 mb-0">R-18</h3></div><span class="inline-flex items-center px-2.5 py-1 rounded-full text-xs font-semibold bg-slate-200 text-slate-700">專案訂購</span></div><div class="p-5 flex flex-col flex-grow"><div class="text-xs font-semibold text-slate-500 mb-2">惠雲鈦業 (Huiyun Titanium) ・ 高端金紅石型 Prime Rutile（塗料級）</div><p class="text-xs sm:text-sm text-slate-600 leading-relaxed mb-4 flex-grow">高端塗料級金紅石型鈦白粉，金紅石轉化率 ≥ 99%、吸油量 &lt; 18 g/100g，具卓越遮蓋力、高耐候與色相穩定性，特別適用於汽車漆／修補漆、油性高光漆、金屬裝飾漆與卷鋼塗料。</p><div class="grid grid-cols-1 sm:grid-cols-3 gap-2 text-center bg-slate-50 border border-slate-100 rounded-lg p-2.5 mb-4 text-xs"><div><div class="text-[10px] text-slate-400 font-semibold">TiO₂ 含量</div><div class="font-mono font-bold text-slate-800 mt-0.5">≥ 93.5%</div></div><div><div class="text-[10px] text-slate-400 font-semibold">金紅石轉化</div><div class="font-mono font-bold text-slate-800 mt-0.5">≥ 99%</div></div><div><div class="text-[10px] text-slate-400 font-semibold">吸油量</div><div class="font-mono font-bold text-sky-700 mt-0.5">&lt; 18 g/100g</div></div></div><div class="flex flex-wrap gap-1.5 mb-4"><span class="px-2 py-0.5 rounded bg-slate-100 text-slate-700 text-[11px] font-medium">乳膠漆 / 醇酸平光漆</span><span class="px-2 py-0.5 rounded bg-slate-100 text-slate-700 text-[11px] font-medium">油性高光漆</span><span class="px-2 py-0.5 rounded bg-slate-100 text-slate-700 text-[11px] font-medium">汽車漆 / 汽車修補漆</span><span class="px-2 py-0.5 rounded bg-slate-100 text-slate-700 text-[11px] font-medium">金屬裝飾漆 / 卷鋼塗料</span></div><div class="flex items-center justify-between gap-2 pt-3 border-t border-slate-100"><button type="button" onclick="openModal('R-18')" class="text-xs sm:text-sm font-bold text-sky-700 hover:text-sky-900">檢視完整規格 →</button><a href="/contact?product=R-18" class="text-xs font-semibold px-3 py-1.5 rounded-lg bg-slate-900 text-white hover:bg-sky-700 transition">專案洽詢</a></div></div></article>
+      <article class="tio2-card "><div class="h-24 tio2-swatch-rutile border-b border-slate-200 p-4 flex items-start justify-between"><div><span class="text-[11px] font-bold uppercase tracking-wider text-sky-800 bg-sky-100/90 px-2 py-0.5 rounded">RUTILE · 硫酸法</span><h3 class="text-xl font-black font-mono text-slate-900 mt-1.5 mb-0">R-2021</h3></div><span class="inline-flex items-center px-2.5 py-1 rounded-full text-xs font-semibold bg-slate-200 text-slate-700">專案訂購</span></div><div class="p-5 flex flex-col flex-grow"><div class="text-xs font-semibold text-slate-500 mb-2">惠雲鈦業 (Huiyun Titanium) ・ 金紅石型 Rutile（塗料通用級）</div><p class="text-xs sm:text-sm text-slate-600 leading-relaxed mb-4 flex-grow">採矽、鋁無機包膜與特殊有機處理，屬高耐候、高分散與高遮蓋的多用途金紅石型規格，可廣泛用於水性塗料、溶劑型塗料、粉末塗料、油墨、造紙與塑料。</p><div class="grid grid-cols-1 sm:grid-cols-3 gap-2 text-center bg-slate-50 border border-slate-100 rounded-lg p-2.5 mb-4 text-xs"><div><div class="text-[10px] text-slate-400 font-semibold">TiO₂ 含量</div><div class="font-mono font-bold text-slate-800 mt-0.5">≥ 93%</div></div><div><div class="text-[10px] text-slate-400 font-semibold">金紅石轉化</div><div class="font-mono font-bold text-slate-800 mt-0.5">≥ 98%</div></div><div><div class="text-[10px] text-slate-400 font-semibold">吸油量</div><div class="font-mono font-bold text-sky-700 mt-0.5">≤ 20 g/100g</div></div></div><div class="flex flex-wrap gap-1.5 mb-4"><span class="px-2 py-0.5 rounded bg-slate-100 text-slate-700 text-[11px] font-medium">水性塗料 / 溶劑型塗料</span><span class="px-2 py-0.5 rounded bg-slate-100 text-slate-700 text-[11px] font-medium">粉末塗料</span><span class="px-2 py-0.5 rounded bg-slate-100 text-slate-700 text-[11px] font-medium">印刷油墨</span><span class="px-2 py-0.5 rounded bg-slate-100 text-slate-700 text-[11px] font-medium">造紙與塑料</span></div><div class="flex items-center justify-between gap-2 pt-3 border-t border-slate-100"><button type="button" onclick="openModal('R-2021')" class="text-xs sm:text-sm font-bold text-sky-700 hover:text-sky-900">檢視完整規格 →</button><a href="/contact?product=R-2021" class="text-xs font-semibold px-3 py-1.5 rounded-lg bg-slate-900 text-white hover:bg-sky-700 transition">專案洽詢</a></div></div></article>
+      <article class="tio2-card "><div class="h-24 tio2-swatch-anatase border-b border-slate-200 p-4 flex items-start justify-between"><div><span class="text-[11px] font-bold uppercase tracking-wider text-sky-800 bg-sky-100/90 px-2 py-0.5 rounded">ANATASE · 硫酸法</span><h3 class="text-xl font-black font-mono text-slate-900 mt-1.5 mb-0">HTA-301</h3></div><span class="inline-flex items-center px-2.5 py-1 rounded-full text-xs font-semibold bg-slate-200 text-slate-700">專案訂購</span></div><div class="p-5 flex flex-col flex-grow"><div class="text-xs font-semibold text-slate-500 mb-2">惠雲鈦業 (Huiyun Titanium) ・ 銳鈦型 Anatase（專用型高檔級）</div><p class="text-xs sm:text-sm text-slate-600 leading-relaxed mb-4 flex-grow">專用型高檔銳鈦型鈦白粉，平均粒徑約 0.25–0.35 μm，具優異白度、純正藍相、高消色力（≥ 107%）、低吸水量與高達 ≥ 80% 之水分散性，粒度分佈均勻、無放射性且重金屬含量低。</p><div class="grid grid-cols-1 sm:grid-cols-3 gap-2 text-center bg-slate-50 border border-slate-100 rounded-lg p-2.5 mb-4 text-xs"><div><div class="text-[10px] text-slate-400 font-semibold">TiO₂ 含量</div><div class="font-mono font-bold text-slate-800 mt-0.5">≥ 98.5%</div></div><div><div class="text-[10px] text-slate-400 font-semibold">相對白度</div><div class="font-mono font-bold text-slate-800 mt-0.5">L*試/L*標 ≥ 100%</div></div><div><div class="text-[10px] text-slate-400 font-semibold">吸油量</div><div class="font-mono font-bold text-sky-700 mt-0.5">≤ 24 g/100g</div></div></div><div class="flex flex-wrap gap-1.5 mb-4"><span class="px-2 py-0.5 rounded bg-slate-100 text-slate-700 text-[11px] font-medium">塗料</span><span class="px-2 py-0.5 rounded bg-slate-100 text-slate-700 text-[11px] font-medium">乳膠漆</span><span class="px-2 py-0.5 rounded bg-slate-100 text-slate-700 text-[11px] font-medium">粉末塗料</span><span class="px-2 py-0.5 rounded bg-slate-100 text-slate-700 text-[11px] font-medium">化纖</span></div><div class="flex items-center justify-between gap-2 pt-3 border-t border-slate-100"><button type="button" onclick="openModal('HTA-301')" class="text-xs sm:text-sm font-bold text-sky-700 hover:text-sky-900">檢視完整規格 →</button><a href="/contact?product=HTA-301" class="text-xs font-semibold px-3 py-1.5 rounded-lg bg-slate-900 text-white hover:bg-sky-700 transition">專案洽詢</a></div></div></article>
+      <article class="tio2-card "><div class="h-24 tio2-swatch-anatase border-b border-slate-200 p-4 flex items-start justify-between"><div><span class="text-[11px] font-bold uppercase tracking-wider text-sky-800 bg-sky-100/90 px-2 py-0.5 rounded">ANATASE · 硫酸法</span><h3 class="text-xl font-black font-mono text-slate-900 mt-1.5 mb-0">HTA-201</h3></div><span class="inline-flex items-center px-2.5 py-1 rounded-full text-xs font-semibold bg-slate-200 text-slate-700">專案訂購</span></div><div class="p-5 flex flex-col flex-grow"><div class="text-xs font-semibold text-slate-500 mb-2">惠雲鈦業 (Huiyun Titanium) ・ 銳鈦型 Anatase（通用型高檔級）</div><p class="text-xs sm:text-sm text-slate-600 leading-relaxed mb-4 flex-grow">通用型高檔銳鈦型鈦白粉，兼具高白度、帶藍相、高消色力（≥ 100%）、粒度分佈均勻與優良油分散性，專適化纖消光、色母料、油漆與乳膠漆體系。</p><div class="grid grid-cols-1 sm:grid-cols-3 gap-2 text-center bg-slate-50 border border-slate-100 rounded-lg p-2.5 mb-4 text-xs"><div><div class="text-[10px] text-slate-400 font-semibold">TiO₂ 含量</div><div class="font-mono font-bold text-slate-800 mt-0.5">≥ 98%</div></div><div><div class="text-[10px] text-slate-400 font-semibold">相對白度</div><div class="font-mono font-bold text-slate-800 mt-0.5">L*試/L*標 ≥ 98%</div></div><div><div class="text-[10px] text-slate-400 font-semibold">吸油量</div><div class="font-mono font-bold text-sky-700 mt-0.5">≤ 26 g/100g</div></div></div><div class="flex flex-wrap gap-1.5 mb-4"><span class="px-2 py-0.5 rounded bg-slate-100 text-slate-700 text-[11px] font-medium">化纖</span><span class="px-2 py-0.5 rounded bg-slate-100 text-slate-700 text-[11px] font-medium">色母料</span><span class="px-2 py-0.5 rounded bg-slate-100 text-slate-700 text-[11px] font-medium">油漆類 / 塑料與乳膠漆</span></div><div class="flex items-center justify-between gap-2 pt-3 border-t border-slate-100"><button type="button" onclick="openModal('HTA-201')" class="text-xs sm:text-sm font-bold text-sky-700 hover:text-sky-900">檢視完整規格 →</button><a href="/contact?product=HTA-201" class="text-xs font-semibold px-3 py-1.5 rounded-lg bg-slate-900 text-white hover:bg-sky-700 transition">專案洽詢</a></div></div></article>
     </div>
 
     <!-- Comparison Table Container -->
@@ -343,6 +354,7 @@
             <tr>
               <th>型號</th>
               <th>品牌</th>
+              <th>製程</th>
               <th>供應狀態</th>
               <th>晶型與定位</th>
               <th>TiO₂ 含量</th>
@@ -361,7 +373,7 @@
     <div id="noResults" class="hidden text-center py-14 bg-white rounded-xl border border-dashed border-slate-300 mt-4">
       <h3 class="text-lg font-bold text-slate-700">沒有找到符合條件的鈦白粉規格</h3>
       <p class="text-sm text-slate-500 mt-1 mb-4">請嘗試其他型號、應用關鍵字或重設篩選條件。</p>
-      <button type="button" onclick="resetAllFilters()" class="hs-btn hs-btn-primary text-sm">顯示全部 10 款鈦白粉</button>
+      <button type="button" onclick="resetAllFilters()" class="hs-btn hs-btn-primary text-sm">顯示全部 14 款鈦白粉</button>
     </div>
 
     <!-- Selection & Legal Disclaimer -->
@@ -373,7 +385,7 @@
         </h2>
         <ul class="space-y-2.5 text-sm text-slate-600 leading-relaxed">
           <li><strong>金紅石型（Rutile）：</strong>晶體緻密、遮蓋力與抗紫外線耐候性佳；塑料級著重低含水量、低篩餘與抗抗氧化劑黃變，塗料級著重鋁鋯矽無機包膜與耐粉化穩定性。</li>
-          <li><strong>氯化法與高純二氧化鈦（CR-230 / CR-210 / CR-901）：</strong>氯化法塑膠級（CR-230、CR-210）具高白度（L* 98.2）、偏藍底色與極低揮發份（0.1%），適合 EVA 鞋材、工程塑料與高濃度色母；氣相氧化高純規格（CR-901，TiO₂ 99.95%）具極低金屬雜質，專適 MLCC／PTC／VDR 電子陶瓷、電池正極／固態電解質與光學領域。</li>
+          <li><strong>氯化法與高純二氧化鈦（CR-230 / CR-210 / CR-200 / CR-220 / CR-210+ / CR-211 / CR-901）：</strong>氯化法塑膠級覆蓋戶外 uPVC 耐候（CR-200）、高溫加工與太陽能背板膜（CR-220）、PET 薄膜色母（CR-210+）、PC 聚碳酸酯抗降解（CR-211），以及台灣現貨常備之耐高溫耐黃變級（CR-230）與聚烯烴色母級（CR-210）；氣相氧化高純規格（CR-901，TiO₂ 99.95%）具極低金屬雜質，專適 MLCC／PTC／VDR 電子陶瓷、電池正極／固態電解質與光學領域。</li>
           <li><strong>銳鈦型（Anatase）：</strong>呈現純淨藍相白、磨耗率低且水／油分散表現佳，適合化纖消光、造紙、乳膠漆及對藍白度有特殊要求的配方。</li>
           <li><strong>法規與驗證：</strong>惠雲鈦業型錄產品通過 SGS 測試（REACH、鄰苯二甲酸酯、鹵素、RoHS、EN 71-3、多環芳香烴 PAHs）；中信鈦業氯化法與高純系列可配合提供原廠 COA 與技術文件，正式出口前均建議索取對應批號 COA 與最新報告確認。</li>
         </ul>
@@ -420,6 +432,10 @@
                 <div>
                   <span class="block text-[11px] font-bold text-slate-400 uppercase">供應品牌</span>
                   <span id="modalBrand" class="text-slate-800 font-semibold"></span>
+                </div>
+                <div>
+                  <span class="block text-[11px] font-bold text-slate-400 uppercase">生產工藝</span>
+                  <span id="modalProcess" class="text-slate-800 font-semibold"></span>
                 </div>
                 <div>
                   <span class="block text-[11px] font-bold text-slate-400 uppercase">表面處理 / 製程工藝</span>
@@ -489,9 +505,12 @@
         code: 'R-666',
         brandId: 'huiyun',
         brandName: '惠雲鈦業 (Huiyun Titanium)',
+        process: 'sulfate',
+        processLabel: '硫酸法',
         stockStatus: 'in_stock',
         stockLabel: '台灣現貨供應',
         crystal: 'Rutile',
+        badgeLabel: 'RUTILE · 硫酸法',
         crystalLabel: '金紅石型 Rutile（塑料專用級）',
         tio2Content: '≥ 97.0%',
         rutileContent: '≥ 98.0%',
@@ -525,9 +544,12 @@
         code: 'R-668',
         brandId: 'huiyun',
         brandName: '惠雲鈦業 (Huiyun Titanium)',
+        process: 'sulfate',
+        processLabel: '硫酸法',
         stockStatus: 'in_stock',
         stockLabel: '台灣現貨供應',
         crystal: 'Rutile',
+        badgeLabel: 'RUTILE · 硫酸法',
         crystalLabel: '金紅石型 Rutile（塗料／油墨通用級）',
         tio2Content: '≥ 93.5%',
         rutileContent: '≥ 98.5%',
@@ -560,6 +582,8 @@
         code: 'CR-230',
         brandId: 'citic',
         brandName: '中信鈦業 (CITIC Titanium)',
+        process: 'chloride',
+        processLabel: '氯化法',
         stockStatus: 'in_stock',
         stockLabel: '台灣現貨供應',
         crystal: 'Rutile',
@@ -574,6 +598,7 @@
         sgsTests: '隨批提供原廠檢驗報告（COA）及 TDS／SDS；相關法規文件歡迎洽詢確認',
         appCategories: ['plastics', 'paper_fiber'],
         params: [
+          ['生產工藝 (Process)', '氯化法 (Chloride Process)'],
           ['分級標準 (Classification)', 'ISO 591: R2 / ASTM D-476-84: II (IV)'],
           ['表面處理 (Surface Treatment)', '鋁化合物、有機物'],
           ['二氧化鈦含量 (TiO₂ Content)', '94.5 %'],
@@ -596,6 +621,8 @@
         code: 'CR-210',
         brandId: 'citic',
         brandName: '中信鈦業 (CITIC Titanium)',
+        process: 'chloride',
+        processLabel: '氯化法',
         stockStatus: 'in_stock',
         stockLabel: '台灣現貨供應',
         crystal: 'Rutile',
@@ -612,6 +639,7 @@
         sgsTests: '隨批提供原廠檢驗報告（COA）及 TDS／SDS；相關法規文件歡迎洽詢確認',
         appCategories: ['plastics'],
         params: [
+          ['生產工藝 (Process)', '氯化法 (Chloride Process)'],
           ['分級標準 (Classification)', 'ISO 591: R2 / ASTM D-476-84: II (IV)'],
           ['表面處理 (Surface Treatment)', '鋁化合物、有機物'],
           ['二氧化鈦含量 (TiO₂ Content)', '96.5 %'],
@@ -629,13 +657,174 @@
         ]
       },
       {
-        code: 'CR-901',
+        code: 'CR-200',
         brandId: 'citic',
         brandName: '中信鈦業 (CITIC Titanium)',
+        process: 'chloride',
+        processLabel: '氯化法',
         stockStatus: 'order',
         stockLabel: '專案訂購',
         crystal: 'Rutile',
-        badgeLabel: 'RUTILE · 高純 99.95%',
+        badgeLabel: 'RUTILE · 氯化法',
+        crystalLabel: '金紅石型 Rutile（氯化法・戶外塑料耐候級）',
+        tio2Content: '92.5%',
+        rutileContent: '99.9%',
+        oilAbsorption: 'CBU 13.0 / 酸溶 0.5',
+        thirdMetricLabel: '碳黑底色 CBU',
+        thirdMetricValue: '13.0',
+        coating: '無機複合包膜（鋁化合物）、有機物（高耐候表面處理）',
+        summary: '採用氯化法工藝與獨特耐候表面處理技術生產之戶外塑料專用金紅石型鈦白粉；具超強耐候性、高保光性與高抗粉化性（酸溶性 0.5）、優良乾粉輸送性與加工流變性，專適高耐候 uPVC 門窗異型材、戶外板材家具、PVC 壓延廣告布與耐候色母粒。',
+        packaging: '原廠標準包裝（詳細包裝規格請洽詢確認）',
+        sgsTests: '隨批提供原廠檢驗報告（COA）及 TDS／SDS；相關法規文件歡迎洽詢確認',
+        appCategories: ['plastics'],
+        params: [
+          ['生產工藝 (Process)', '氯化法 (Chloride Process)'],
+          ['分級標準 (Classification)', 'ISO 591: R2 / ASTM D-476-84: II (IV)'],
+          ['表面處理 (Surface Treatment)', '無機複合包膜（鋁化合物）、有機物'],
+          ['二氧化鈦含量 (TiO₂ Content)', '92.5 %'],
+          ['金紅石型含量 (Rutile Content)', '99.9 %'],
+          ['碳黑底色 (CBU)', '13.0'],
+          ['亮度 L*', '98.2'],
+          ['色相 b*', '1.65'],
+          ['比重 (Specific Gravity)', '4.0'],
+          ['酸溶性 (Acid Solubility)', '0.5'],
+          ['揮發份 (Volatiles)', '0.3 %']
+        ],
+        applications: [
+          ['高耐候 uPVC 擠出製品 (Outdoor uPVC Profiles)', '門窗異型材、板材與戶外家具，高耐候、高保光、高抗粉化'],
+          ['PVC 壓延膜製品 (Calendered PVC Film)', '廣告塑料布等戶外膜材，相融性與分散性優異'],
+          ['耐候塑料色母粒 (Weatherable Masterbatch)', '優良乾粉輸送性能與加工流變性，適合戶外耐候配方']
+        ]
+      },
+      {
+        code: 'CR-220',
+        brandId: 'citic',
+        brandName: '中信鈦業 (CITIC Titanium)',
+        process: 'chloride',
+        processLabel: '氯化法',
+        stockStatus: 'order',
+        stockLabel: '專案訂購',
+        crystal: 'Rutile',
+        badgeLabel: 'RUTILE · 氯化法',
+        crystalLabel: '金紅石型 Rutile（氯化法・高溫加工塑料級）',
+        tio2Content: '97.5%',
+        rutileContent: '99.9%',
+        oilAbsorption: 'CBU 17.0 / 揮發 0.1%',
+        thirdMetricLabel: '碳黑底色 CBU',
+        thirdMetricValue: '17.0',
+        coating: '鋁化合物、有機物（氯化法高溫穩定表面處理）',
+        summary: '採用氯化法工藝並經特殊表面處理之高溫加工塑料專用金紅石型鈦白粉；具高 TiO₂ 含量（97.5%）、低揮發份（0.1%）、卓越分散性、高遮蓋力、優異熱穩定性與乾粉流動性，適合太陽能背板膜（EVA / PVDF+PMMA）、聚烯烴色母與 ABS／PA／PBT 工程塑料。',
+        packaging: '原廠標準包裝（詳細包裝規格請洽詢確認）',
+        sgsTests: '隨批提供原廠檢驗報告（COA）及 TDS／SDS；相關法規文件歡迎洽詢確認',
+        appCategories: ['plastics'],
+        params: [
+          ['生產工藝 (Process)', '氯化法 (Chloride Process)'],
+          ['分級標準 (Classification)', 'ISO 591: R2 / ASTM D-476-84: II (IV)'],
+          ['表面處理 (Surface Treatment)', '鋁化合物、有機物'],
+          ['二氧化鈦含量 (TiO₂ Content)', '97.5 %'],
+          ['金紅石型含量 (Rutile Content)', '99.9 %'],
+          ['碳黑底色 (CBU)', '17.0'],
+          ['亮度 L*', '98.2'],
+          ['色相 b*', '1.70'],
+          ['比重 (Specific Gravity)', '4.1'],
+          ['揮發份 (Volatiles)', '0.1 %']
+        ],
+        applications: [
+          ['太陽能背板膜 (EVA / PVDF+PMMA Backsheet)', '優異熱穩定性、高遮蓋力與低揮發份（0.1%）'],
+          ['PE / PP 聚烯烴色母粒 (Polyolefin Masterbatch)', '卓越分散性、高著色力與優良乾粉流動性'],
+          ['ABS / PA / PBT 工程塑料 (Engineering Plastics)', '高溫加工熱穩定性佳，優異加工性能'],
+          ['PS 及其共聚物與塑膠領域 (PS & Copolymers)', '高白度（L* 98.2）、高分散性與穩定發色']
+        ]
+      },
+      {
+        code: 'CR-210+',
+        brandId: 'citic',
+        brandName: '中信鈦業 (CITIC Titanium)',
+        process: 'chloride',
+        processLabel: '氯化法',
+        stockStatus: 'order',
+        stockLabel: '專案訂購',
+        crystal: 'Rutile',
+        badgeLabel: 'RUTILE · 氯化法',
+        crystalLabel: '金紅石型 Rutile（氯化法・薄膜色母粒專用）',
+        tio2Content: '97.8%',
+        rutileContent: '99.9%',
+        oilAbsorption: 'CBU 17.0 / 揮發 0.1%',
+        thirdMetricLabel: '碳黑底色 CBU',
+        thirdMetricValue: '17.0',
+        coating: '鋁化合物、有機物（氯化法薄膜級表面處理）',
+        summary: '採用氯化法工藝並經特殊表面處理之薄膜製品專用金紅石型鈦白粉；具高達 97.8% 之 TiO₂ 含量、低揮發份（0.1%）、偏藍色相、卓越加工性、優異熱穩定性、高分散性與高遮蓋力，專適 PET 等各類薄膜製品色母粒、聚烯烴色母與工程塑料。',
+        packaging: '原廠標準包裝（詳細包裝規格請洽詢確認）',
+        sgsTests: '隨批提供原廠檢驗報告（COA）及 TDS／SDS；相關法規文件歡迎洽詢確認',
+        appCategories: ['plastics'],
+        params: [
+          ['生產工藝 (Process)', '氯化法 (Chloride Process)'],
+          ['分級標準 (Classification)', 'ISO 591: R2 / ASTM D-476-84: II (IV)'],
+          ['表面處理 (Surface Treatment)', '鋁化合物、有機物'],
+          ['二氧化鈦含量 (TiO₂ Content)', '97.8 %'],
+          ['金紅石型含量 (Rutile Content)', '99.9 %'],
+          ['碳黑底色 (CBU)', '17.0'],
+          ['亮度 L*', '98.2'],
+          ['色相 b*', '1.78'],
+          ['比重 (Specific Gravity)', '4.1'],
+          ['揮發份 (Volatiles)', '0.1 %']
+        ],
+        applications: [
+          ['PET 等薄膜製品色母粒 (PET & Film Masterbatch)', '偏藍色相、卓越分散性、高遮蓋力與優異熱穩定性'],
+          ['PE / PP 聚烯烴色母粒 (Polyolefin Masterbatch)', 'TiO₂ 含量 97.8%、低揮發份（0.1%）與卓越加工性'],
+          ['ABS 工程塑料 (ABS Engineering Plastics)', '高著色力、易分散與良好熱穩定性'],
+          ['PS 及其共聚物與塑膠領域 (PS & Copolymers)', '高白度（L* 98.2）、穩定分散與薄膜加工表現']
+        ]
+      },
+      {
+        code: 'CR-211',
+        brandId: 'citic',
+        brandName: '中信鈦業 (CITIC Titanium)',
+        process: 'chloride',
+        processLabel: '氯化法',
+        stockStatus: 'order',
+        stockLabel: '專案訂購',
+        crystal: 'Rutile',
+        badgeLabel: 'RUTILE · 氯化法',
+        crystalLabel: '金紅石型 Rutile（氯化法・聚碳酸酯／聚酯專用）',
+        tio2Content: '94.5%',
+        rutileContent: '99.9%',
+        oilAbsorption: '14.0 g/100g',
+        coating: '鋁化合物、有機物（氯化法抗降解表面處理）',
+        summary: '採用先進氯化法工藝並經特殊表面處理之聚酯／聚碳酸酯（PC）專用金紅石型鈦白粉；具優異耐溫性能與抗降解能力、低吸油量（14.0 g/100g）、低揮發份（0.1%）、偏藍底色與良好分散性，特別適合 PC、PET、PA、ABS 工程塑料與色母粒。',
+        packaging: '原廠標準包裝（詳細包裝規格請洽詢確認）',
+        sgsTests: '隨批提供原廠檢驗報告（COA）及 TDS／SDS；相關法規文件歡迎洽詢確認',
+        appCategories: ['plastics'],
+        params: [
+          ['生產工藝 (Process)', '氯化法 (Chloride Process)'],
+          ['分級標準 (Classification)', 'ISO 591: R2 / ASTM D-476-84: II (IV)'],
+          ['表面處理 (Surface Treatment)', '鋁化合物、有機物'],
+          ['二氧化鈦含量 (TiO₂ Content)', '94.5 %'],
+          ['金紅石型含量 (Rutile Content)', '99.9 %'],
+          ['碳黑底色 (CBU)', '16.0'],
+          ['亮度 L*', '98.2'],
+          ['色相 b*', '1.70'],
+          ['比重 (Specific Gravity)', '4.1'],
+          ['吸油量 (Oil Absorption)', '14.0 g/100g'],
+          ['揮發份 (Volatiles)', '0.1 %']
+        ],
+        applications: [
+          ['聚碳酸酯領域 (Polycarbonate / PC)', '抗降解能力強、優異耐溫性能與偏藍底色'],
+          ['聚碳酸酯色母粒 (PC Masterbatch)', '低吸油量（14.0 g/100g）、低揮發份（0.1%）與良好分散'],
+          ['PET / PA / ABS 工程塑料 (Engineering Plastics)', '高遮蓋力、高著色力與優異加工性能'],
+          ['聚烯烴色母粒及其共聚物 (Polyolefin Masterbatch)', '偏藍底相、分散均勻且加工穩定']
+        ]
+      },
+      {
+        code: 'CR-901',
+        brandId: 'citic',
+        brandName: '中信鈦業 (CITIC Titanium)',
+        process: 'chloride',
+        processLabel: '氯化法',
+        stockStatus: 'order',
+        stockLabel: '專案訂購',
+        crystal: 'Rutile',
+        badgeLabel: 'RUTILE · 氯化法高純 99.95%',
         crystalLabel: '金紅石型 Rutile（氣相氧化・高純二氧化鈦）',
         tio2Content: '99.95%',
         rutileContent: '99%',
@@ -670,9 +859,12 @@
         code: 'R-K95',
         brandId: 'huiyun',
         brandName: '惠雲鈦業 (Huiyun Titanium)',
+        process: 'sulfate',
+        processLabel: '硫酸法',
         stockStatus: 'order',
         stockLabel: '專案訂購',
         crystal: 'Rutile',
+        badgeLabel: 'RUTILE · 硫酸法',
         crystalLabel: '金紅石型 Rutile（高端塑料專用）',
         tio2Content: '≥ 97.0%',
         rutileContent: '≥ 99.0%',
@@ -705,9 +897,12 @@
         code: 'R-18',
         brandId: 'huiyun',
         brandName: '惠雲鈦業 (Huiyun Titanium)',
+        process: 'sulfate',
+        processLabel: '硫酸法',
         stockStatus: 'order',
         stockLabel: '專案訂購',
         crystal: 'Rutile',
+        badgeLabel: 'RUTILE · 硫酸法',
         crystalLabel: '高端金紅石型 Prime Rutile（塗料級）',
         tio2Content: '≥ 93.5%',
         rutileContent: '≥ 99%',
@@ -740,9 +935,12 @@
         code: 'R-2021',
         brandId: 'huiyun',
         brandName: '惠雲鈦業 (Huiyun Titanium)',
+        process: 'sulfate',
+        processLabel: '硫酸法',
         stockStatus: 'order',
         stockLabel: '專案訂購',
         crystal: 'Rutile',
+        badgeLabel: 'RUTILE · 硫酸法',
         crystalLabel: '金紅石型 Rutile（塗料通用級）',
         tio2Content: '≥ 93%',
         rutileContent: '≥ 98%',
@@ -774,9 +972,12 @@
         code: 'HTA-301',
         brandId: 'huiyun',
         brandName: '惠雲鈦業 (Huiyun Titanium)',
+        process: 'sulfate',
+        processLabel: '硫酸法',
         stockStatus: 'order',
         stockLabel: '專案訂購',
         crystal: 'Anatase',
+        badgeLabel: 'ANATASE · 硫酸法',
         crystalLabel: '銳鈦型 Anatase（專用型高檔級）',
         tio2Content: '≥ 98.5%',
         rutileContent: '銳鈦型（L*試/L*標 ≥ 100%）',
@@ -813,9 +1014,12 @@
         code: 'HTA-201',
         brandId: 'huiyun',
         brandName: '惠雲鈦業 (Huiyun Titanium)',
+        process: 'sulfate',
+        processLabel: '硫酸法',
         stockStatus: 'order',
         stockLabel: '專案訂購',
         crystal: 'Anatase',
+        badgeLabel: 'ANATASE · 硫酸法',
         crystalLabel: '銳鈦型 Anatase（通用型高檔級）',
         tio2Content: '≥ 98%',
         rutileContent: '銳鈦型（L*試/L*標 ≥ 98%）',
@@ -849,6 +1053,7 @@
     const state = {
       term: '',
       brand: 'ALL',
+      process: 'ALL',
       stock: 'ALL',
       crystal: 'ALL',
       app: 'ALL',
@@ -884,12 +1089,13 @@
     function getFilteredProducts() {
       return TIO2_PRODUCTS.filter(p => {
         if (state.brand !== 'ALL' && p.brandId !== state.brand) return false;
+        if (state.process !== 'ALL' && p.process !== state.process) return false;
         if (state.stock !== 'ALL' && p.stockStatus !== state.stock) return false;
         if (state.crystal !== 'ALL' && p.crystal !== state.crystal) return false;
         if (state.app !== 'ALL' && !p.appCategories.includes(state.app)) return false;
         if (state.term) {
           const hay = [
-            p.code, p.code.replace(/-/g, ''), p.brandName, p.crystalLabel, p.coating, p.summary,
+            p.code, p.code.replace(/-/g, ''), p.brandName, p.process, p.processLabel, p.crystalLabel, p.coating, p.summary,
             p.params.map(x => x.join(' ')).join(' '),
             p.applications.map(x => x.join(' ')).join(' ')
           ].join(' ').toLowerCase();
@@ -905,7 +1111,7 @@
       document.getElementById('visibleCount').textContent = filtered.length;
       document.getElementById('totalCount').textContent = TIO2_PRODUCTS.length;
 
-      const isDirty = state.term || state.brand !== 'ALL' || state.stock !== 'ALL' || state.crystal !== 'ALL' || state.app !== 'ALL';
+      const isDirty = state.term || state.brand !== 'ALL' || state.process !== 'ALL' || state.stock !== 'ALL' || state.crystal !== 'ALL' || state.app !== 'ALL';
       document.getElementById('resetBtn').classList.toggle('hidden', !isDirty);
 
       const grid = document.getElementById('productsGrid');
@@ -928,6 +1134,7 @@
       grid.innerHTML = filtered.map(p => {
         const isStock = p.stockStatus === 'in_stock';
         const swatchCls = p.crystal === 'Rutile' ? 'tio2-swatch-rutile' : 'tio2-swatch-anatase';
+        const badgeCls = p.process === 'chloride' ? 'text-indigo-800 bg-indigo-100/90' : 'text-sky-800 bg-sky-100/90';
         const stockBadge = isStock
           ? '<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-bold bg-emerald-600 text-white shadow-sm"><i class="fas fa-check-circle"></i> 台灣現貨</span>'
           : '<span class="inline-flex items-center px-2.5 py-1 rounded-full text-xs font-semibold bg-slate-200 text-slate-700">專案訂購</span>';
@@ -939,7 +1146,7 @@
           <article class="tio2-card ${isStock ? 'is-instock' : ''}">
             <div class="h-24 ${swatchCls} border-b border-slate-200 p-4 flex items-start justify-between">
               <div>
-                <span class="text-[11px] font-bold uppercase tracking-wider text-sky-800 bg-sky-100/90 px-2 py-0.5 rounded">${escapeHtml(p.badgeLabel || p.crystal.toUpperCase())}</span>
+                <span class="text-[11px] font-bold uppercase tracking-wider ${badgeCls} px-2 py-0.5 rounded">${escapeHtml(p.badgeLabel || p.crystal.toUpperCase())}</span>
                 <h3 class="text-xl font-black font-mono text-slate-900 mt-1.5 mb-0">${escapeHtml(p.code)}</h3>
               </div>
               ${stockBadge}
@@ -977,6 +1184,9 @@
 
       document.getElementById('productsTableBody').innerHTML = filtered.map(p => {
         const isStock = p.stockStatus === 'in_stock';
+        const processCell = p.process === 'chloride'
+          ? '<span class="inline-flex items-center px-2 py-0.5 rounded-full text-xs font-semibold bg-indigo-100 text-indigo-800">氯化法</span>'
+          : '<span class="inline-flex items-center px-2 py-0.5 rounded-full text-xs font-semibold bg-sky-100 text-sky-800">硫酸法</span>';
         const stockCell = isStock
           ? '<span class="inline-flex items-center px-2 py-0.5 rounded-full text-xs font-bold bg-emerald-100 text-emerald-800">★ 台灣現貨</span>'
           : '<span class="inline-flex items-center px-2 py-0.5 rounded-full text-xs font-medium bg-slate-100 text-slate-600">專案訂購</span>';
@@ -984,6 +1194,7 @@
           <tr class="${isStock ? 'bg-emerald-50/40' : ''}">
             <td class="font-mono font-bold text-slate-900 whitespace-nowrap">${p.code}</td>
             <td class="text-xs text-slate-600 whitespace-nowrap">${p.brandName.split(' (')[0]}</td>
+            <td class="whitespace-nowrap">${processCell}</td>
             <td class="whitespace-nowrap">${stockCell}</td>
             <td class="text-xs">${p.crystalLabel}</td>
             <td class="font-mono">${escapeHtml(p.tio2Content)}</td>
@@ -1005,6 +1216,12 @@
       render();
     }
 
+    function filterProcess(proc) {
+      state.process = (proc === 'ALL') ? 'ALL' : (state.process === proc ? 'ALL' : proc);
+      syncFilterButtons();
+      render();
+    }
+
     function filterStock(status, btn) {
       if (status === 'ALL') {
         state.stock = 'ALL';
@@ -1023,6 +1240,9 @@
     }
 
     function syncFilterButtons() {
+      document.querySelectorAll('[data-process]').forEach(el => {
+        el.classList.toggle('active', el.getAttribute('data-process') === state.process);
+      });
       document.querySelectorAll('[data-stock]').forEach(el => {
         const s = el.getAttribute('data-stock');
         if (s === 'ALL') el.classList.toggle('active', state.stock === 'ALL' && state.crystal === 'ALL');
@@ -1043,6 +1263,7 @@
     function resetAllFilters() {
       state.term = '';
       state.brand = 'ALL';
+      state.process = 'ALL';
       state.stock = 'ALL';
       state.crystal = 'ALL';
       state.app = 'ALL';
@@ -1063,6 +1284,7 @@
       document.getElementById('modalTitle').textContent = p.code;
       document.getElementById('modalSubtitle').textContent = `${p.crystalLabel}（${p.stockLabel}）`;
       document.getElementById('modalBrand').textContent = p.brandName;
+      document.getElementById('modalProcess').textContent = p.process === 'chloride' ? '氯化法 (Chloride Process)' : '硫酸法 (Sulfate Process)';
       document.getElementById('modalCoating').textContent = p.coating;
       document.getElementById('modalPackaging').textContent = p.packaging;
       document.getElementById('modalSgs').textContent = p.sgsTests;
@@ -1113,12 +1335,20 @@
         if (e.key === 'Escape') closeModal();
       });
 
+      const sulfateCount = TIO2_PRODUCTS.filter(p => p.process === 'sulfate').length;
+      const chlorideCount = TIO2_PRODUCTS.filter(p => p.process === 'chloride').length;
       const inStockCount = TIO2_PRODUCTS.filter(p => p.stockStatus === 'in_stock').length;
       const rutileCount = TIO2_PRODUCTS.filter(p => p.crystal === 'Rutile').length;
       const anataseCount = TIO2_PRODUCTS.filter(p => p.crystal === 'Anatase').length;
+      const procAllBtn = document.querySelector('[data-process="ALL"]');
+      const procSulfateBtn = document.querySelector('[data-process="sulfate"]');
+      const procChlorideBtn = document.querySelector('[data-process="chloride"]');
       const stockBtn = document.querySelector('[data-stock="in_stock"]');
       const rutileBtn = document.querySelector('[data-crystal="Rutile"]');
       const anataseBtn = document.querySelector('[data-crystal="Anatase"]');
+      if (procAllBtn) procAllBtn.textContent = `全部工藝 (${TIO2_PRODUCTS.length})`;
+      if (procSulfateBtn) procSulfateBtn.textContent = `硫酸法 Sulfate (${sulfateCount})`;
+      if (procChlorideBtn) procChlorideBtn.textContent = `氯化法 Chloride (${chlorideCount})`;
       if (stockBtn) stockBtn.textContent = `★ 僅看台灣現貨 (${inStockCount})`;
       if (rutileBtn) rutileBtn.textContent = `金紅石型 Rutile (${rutileCount})`;
       if (anataseBtn) anataseBtn.textContent = `銳鈦型 Anatase (${anataseCount})`;
