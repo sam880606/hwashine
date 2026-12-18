@@ -14,7 +14,7 @@
     <!-- 引入 html2pdf.js 支援匯出 PDF -->
     <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
     <!-- 引入 Lucide Icons -->
-    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="https://unpkg.com/lucide@0.460.0"></script>
     <style>
         body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f3f4f6; }
         .spinner { border: 4px solid rgba(0, 0, 0, 0.1); width: 36px; height: 36px; border-radius: 50%; border-left-color: #3b82f6; animation: spin 1s linear infinite; }
@@ -400,7 +400,11 @@
                 // 3. 檔案名稱
                 const textSpan = document.createElement('span');
                 textSpan.className = 'truncate max-w-[120px] md:max-w-none cursor-default';
-                textSpan.innerHTML = `年度 ${fileData.year} <span class="hidden md:inline text-xs text-gray-500 font-normal">(${fileName})</span>`;
+                textSpan.appendChild(document.createTextNode(`年度 ${fileData.year} `));
+                const fileNameSpan = document.createElement('span');
+                fileNameSpan.className = 'hidden md:inline text-xs text-gray-500 font-normal';
+                fileNameSpan.textContent = `(${fileName})`;
+                textSpan.appendChild(fileNameSpan);
 
                 // 4. 刪除按鈕
                 const delBtn = document.createElement('button');
@@ -479,17 +483,40 @@
                     marginStr = margin.toFixed(1) + '%';
                 }
 
-                tr.innerHTML = `
-                    <td class="p-4 text-center">
-                        <input type="checkbox" class="product-toggle w-4 h-4 text-blue-600 rounded border-gray-300 focus:ring-blue-500 cursor-pointer" value="${item.name}" checked>
-                    </td>
-                    <td class="p-4 text-gray-800 font-medium">${item.name}</td>
-                    <td class="p-4 text-right text-gray-600">${item.count} 筆</td>
-                    <td class="p-4 text-right text-purple-600 font-medium">${item.totalQuantity.toLocaleString('en-US')}</td>
-                    <td class="p-4 text-right text-blue-600 font-bold">$${item.totalSales.toLocaleString('en-US', { minimumFractionDigits: 0, maximumFractionDigits: 2 })}</td>
-                    <td class="p-4 text-right text-green-600 font-medium">$${item.totalProfit.toLocaleString('en-US', { minimumFractionDigits: 0, maximumFractionDigits: 2 })}</td>
-                    <td class="p-4 text-right text-gray-500">${marginStr}</td>
-                `;
+                const checkTd = document.createElement('td');
+                checkTd.className = 'p-4 text-center';
+                const productCb = document.createElement('input');
+                productCb.type = 'checkbox';
+                productCb.className = 'product-toggle w-4 h-4 text-blue-600 rounded border-gray-300 focus:ring-blue-500 cursor-pointer';
+                productCb.value = item.name;
+                productCb.checked = true;
+                checkTd.appendChild(productCb);
+
+                const nameTd = document.createElement('td');
+                nameTd.className = 'p-4 text-gray-800 font-medium';
+                nameTd.textContent = item.name;
+
+                const countTd = document.createElement('td');
+                countTd.className = 'p-4 text-right text-gray-600';
+                countTd.textContent = `${item.count} 筆`;
+
+                const qtyTd = document.createElement('td');
+                qtyTd.className = 'p-4 text-right text-purple-600 font-medium';
+                qtyTd.textContent = item.totalQuantity.toLocaleString('en-US');
+
+                const salesTd = document.createElement('td');
+                salesTd.className = 'p-4 text-right text-blue-600 font-bold';
+                salesTd.textContent = `$${item.totalSales.toLocaleString('en-US', { minimumFractionDigits: 0, maximumFractionDigits: 2 })}`;
+
+                const profitTd = document.createElement('td');
+                profitTd.className = 'p-4 text-right text-green-600 font-medium';
+                profitTd.textContent = `$${item.totalProfit.toLocaleString('en-US', { minimumFractionDigits: 0, maximumFractionDigits: 2 })}`;
+
+                const marginTd = document.createElement('td');
+                marginTd.className = 'p-4 text-right text-gray-500';
+                marginTd.textContent = marginStr;
+
+                tr.append(checkTd, nameTd, countTd, qtyTd, salesTd, profitTd, marginTd);
                 tbody.appendChild(tr);
             });
 

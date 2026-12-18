@@ -94,7 +94,7 @@
     <!-- 引入 Chart.js -->
     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
     <!-- 引入 SheetJS (用於讀取 Excel 檔案) -->
-    <script src="https://cdn.jsdelivr.net/npm/xlsx/dist/xlsx.full.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
     <style>
         body {
             background-color: #f3f4f6;
@@ -537,17 +537,27 @@
             datasetsStore.forEach((ds) => {
                 const label = document.createElement('label');
                 label.className = 'inline-flex items-center cursor-pointer bg-blue-50 px-3 py-1.5 rounded-full border border-blue-100 hover:bg-blue-100 transition-colors';
-                label.innerHTML = `
-                    <input type="checkbox" class="w-4 h-4 text-blue-600 bg-white border-gray-300 rounded focus:ring-blue-500" ${ds.checked ? 'checked' : ''}>
-                    <span class="ml-2 text-sm font-medium text-blue-800">${ds.name} <span class="text-xs text-blue-500">(${ds.data.length})</span></span>
-                `;
-                
-                const checkbox = label.querySelector('input');
+
+                const checkbox = document.createElement('input');
+                checkbox.type = 'checkbox';
+                checkbox.className = 'w-4 h-4 text-blue-600 bg-white border-gray-300 rounded focus:ring-blue-500';
+                checkbox.checked = Boolean(ds.checked);
                 checkbox.addEventListener('change', (e) => {
                     ds.checked = e.target.checked;
                     refreshCombinedData();
                 });
-                
+
+                const textSpan = document.createElement('span');
+                textSpan.className = 'ml-2 text-sm font-medium text-blue-800';
+                textSpan.appendChild(document.createTextNode(`${ds.name} `));
+
+                const countSpan = document.createElement('span');
+                countSpan.className = 'text-xs text-blue-500';
+                countSpan.textContent = `(${ds.data.length})`;
+                textSpan.appendChild(countSpan);
+
+                label.appendChild(checkbox);
+                label.appendChild(textSpan);
                 container.appendChild(label);
             });
         }
@@ -587,11 +597,18 @@
 
             const uniqueMaterials = [...new Set(rawMaterials.map(m => m.toString().trim()))].sort();
 
-            let optionsHTML = `<option value="ALL">全部材質 (All - 共 ${parsedData.length} 筆)</option>`;
+            filterSelect.textContent = '';
+            const allOption = document.createElement('option');
+            allOption.value = 'ALL';
+            allOption.textContent = `全部材質 (All - 共 ${parsedData.length} 筆)`;
+            filterSelect.appendChild(allOption);
+
             uniqueMaterials.forEach(material => {
-                optionsHTML += `<option value="${material}">${material}</option>`;
+                const opt = document.createElement('option');
+                opt.value = material;
+                opt.textContent = material;
+                filterSelect.appendChild(opt);
             });
-            filterSelect.innerHTML = optionsHTML;
 
             // 修正預設行為：若只有部分資料是 PE，強制預設選 PE 會讓其他材質的顏料看起來像「抓不到」，因此預設改為 ALL，或當全部都有 PE 時才選
             if (isFirstLoad) {

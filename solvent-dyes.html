@@ -478,13 +478,7 @@
     <!-- 頁面特定邏輯 (GA分析與滾動效果) -->
     <script>
     document.addEventListener('DOMContentLoaded', () => {
-        // GA 模擬追蹤
-        if(typeof gtag !== 'undefined') {
-            gtag('event', 'page_view', {
-                'page_title': '溶劑染料介紹',
-                'page_path': '/solvent-dyes'
-            });
-        }
+
         
         // 區塊滾動淡入效果
         const sections = document.querySelectorAll('section');
