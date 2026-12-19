@@ -6,14 +6,14 @@
     <link rel="icon" href="/favicon.ico" type="image/x-icon">
 
     <title>PR 53:1 合規退場與 PR 166 雙規格替代評估與選型指南 | 華翔興業</title>
-    <meta name="description" content="深度解析 2027 年歐盟 CLP Carc. 2 與德國 21st BedGgstV 對 PR 53:1（金光紅 C）之合規限制，客觀比較 PR 166「經濟遮蓋型」與「高透明型」雙規格光學表現、物化牢度、工程邊界及單位使用成本（CIU）毛利敏感度試算工具。">
+    <meta name="description" content="深度解析 2027 年歐盟 CLP Carc. 2 與德國 21st BedGgstV 對 PR 53:1（金光紅 C）之合規限制，客觀比較 PR 166「經濟遮蓋型」與「高透明型」雙規格光學表現、物化牢度、工程邊界及終端應用條件快速判定工具。">
     <meta name="keywords" content="PR166, 顏料紅166, PR53:1, 金光紅C, Pigment Red 166, 21st BedGgstV, EU CLP Carc. 2, 無鋇紅顏料, PFAS-Free, 縮合偶氮紅, 替代評估, 華翔興業">
     <meta name="author" content="華翔興業有限公司 Hwa Shine Co., Ltd.">
 
     <link rel="canonical" href="https://hwashine.tw/pr166-replace-pr53-1-guide">
     <meta property="og:type" content="article">
     <meta property="og:title" content="PR 53:1 合規退場與 PR 166 雙規格替代評估與選型指南 | 華翔興業">
-    <meta property="og:description" content="因應 2027 年初歐盟 CLP Carc. 2 與德國食品接觸油墨條例強制實施，完整比較 PR 166 經濟遮蓋型與高透明型之光學遮蓋、法規合規、技術邊界與單位毛利敏感度試算。">
+    <meta property="og:description" content="因應 2027 年初歐盟 CLP Carc. 2 與德國食品接觸油墨條例強制實施，完整比較 PR 166 經濟遮蓋型與高透明型之光學遮蓋、法規合規、技術邊界與終端應用條件快速判定。">
     <meta property="og:url" content="https://hwashine.tw/pr166-replace-pr53-1-guide">
     <meta property="og:image" content="https://hwashine.tw/images/pr166-sample.jpg">
     <meta property="og:site_name" content="華翔興業 Hwa Shine">
@@ -25,7 +25,7 @@
         {
           "@type": "TechArticle",
           "headline": "PR 53:1 合規退場與 PR 166 雙規格替代評估與選型指南",
-          "description": "依據 2025–2030 年歐盟 CLP Carc. 2、德國 21st BedGgstV、美國 FDA 與中國 GB 9685 規範，結合光學遮蓋對比、物化牢度測試與單位使用成本（CIU）模型，客觀評估 PR 166 經濟遮蓋型與高透明型取代 PR 53:1 之技術經濟邊界。",
+          "description": "依據 2025–2030 年歐盟 CLP Carc. 2、德國 21st BedGgstV、美國 FDA 與中國 GB 9685 規範，結合光學遮蓋對比、物化牢度測試與應用條件快速判定，客觀評估 PR 166 經濟遮蓋型與高透明型取代 PR 53:1 之技術經濟邊界。",
           "datePublished": "2026-12-19",
           "dateModified": "2026-12-19",
           "inLanguage": "zh-Hant",
@@ -191,7 +191,7 @@
             color: #e0f2fe !important;
         }
 
-        /* 維持試算機與 Modal 輸入框的圓角視覺 */
+        /* 維持 Modal 輸入框的圓角視覺 */
         body.hs-dark input.hs-guide-input,
         body.hs-dark textarea.hs-guide-input {
             border-radius: 0.75rem;
@@ -230,7 +230,7 @@
                     <a href="#specs-compare" class="subnav-link transition-colors">雙規格對比</a>
                     <a href="#pros-cons" class="subnav-link transition-colors">物性與限制</a>
                     <a href="#decision-guide" class="subnav-link transition-colors">適用邊界</a>
-                    <a href="#calculator" class="subnav-link transition-colors">成本試算</a>
+                    <a href="#assessment" class="subnav-link transition-colors">條件判定</a>
                 </nav>
                 <div class="flex items-center gap-2 shrink-0">
                     <button type="button" onclick="openSampleModal()" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-slate-900 hover:bg-slate-800 text-white text-xs font-semibold transition-all shadow-sm active:scale-95">
@@ -274,8 +274,8 @@
                                 檢視雙規格光學對比
                                 <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
                             </a>
-                            <a href="#calculator" class="btn-solid-outline inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-white hover:bg-slate-100 font-semibold text-sm sm:text-base border border-slate-300 transition-all">
-                                單位成本與毛利試算
+                            <a href="#assessment" class="btn-solid-outline inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-white hover:bg-slate-100 font-semibold text-sm sm:text-base border border-slate-300 transition-all">
+                                應用條件快速判定
                             </a>
                         </div>
                     </div>
@@ -876,33 +876,21 @@
             </div>
         </section>
 
-        <!-- 第五節：互動選型評估工具（條件判定 + 單位毛利試算） -->
-        <section id="calculator" class="scroll-mt-32 py-14 sm:py-20 bg-slate-100 border-y border-slate-200">
+        <!-- 第五節：應用條件快速判定工具 -->
+        <section id="assessment" class="scroll-mt-32 py-14 sm:py-20 bg-slate-100 border-y border-slate-200">
             <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
                 <div class="text-center max-w-2xl mx-auto">
-                    <span class="text-xs font-bold tracking-wider uppercase text-scarlet-600">05 / 選型評估與成本試算工具</span>
+                    <span class="text-xs font-bold tracking-wider uppercase text-scarlet-600">05 / 應用條件快速判定</span>
                     <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-2">
-                        應用條件判定與單位毛利敏感度試算
+                        終端應用條件快速判定工具
                     </h2>
                     <p class="text-slate-600 mt-2 text-sm sm:text-base">
-                        依據「單件毛利侵蝕 ≤ 3%」之產業財務篩選基準，量化評估不同規格導入之可行性。
+                        點選對應之終端應用場景，快速檢視 PR 166 規格建議、適用條件與導入前驗證要點。
                     </p>
                 </div>
 
-                <!-- 工具切換頁籤 -->
-                <div class="flex justify-center mt-8">
-                    <div class="inline-flex p-1.5 rounded-2xl bg-white border border-slate-200 shadow-sm">
-                        <button type="button" id="tool-tab-quiz" onclick="switchToolTab('quiz')" class="px-5 py-2.5 rounded-xl text-sm font-bold bg-slate-900 text-white transition">
-                            應用條件快速判定
-                        </button>
-                        <button type="button" id="tool-tab-calc" onclick="switchToolTab('calc')" class="px-5 py-2.5 rounded-xl text-sm font-bold text-slate-600 hover:text-slate-900 transition">
-                            單位毛利敏感度試算
-                        </button>
-                    </div>
-                </div>
-
-                <!-- 面板 A：應用條件快速判定 -->
-                <div id="panel-quiz" class="tab-panel mt-6 bg-white rounded-3xl border border-slate-200 shadow-sm p-6 sm:p-8">
+                <!-- 應用條件快速判定 -->
+                <div id="panel-quiz" class="tab-panel mt-8 bg-white rounded-3xl border border-slate-200 shadow-sm p-6 sm:p-8">
                     <p class="text-sm font-bold text-slate-700 mb-3">選擇對應之終端應用條件：</p>
                     <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-3" id="scenario-buttons">
                         <button type="button" onclick="showScenario('food_ink', this)" class="sc-btn text-left p-4 rounded-2xl border-2 border-scarlet-500 bg-scarlet-50/50 transition">
@@ -934,95 +922,6 @@
                     <!-- 診斷結果輸出區 -->
                     <div id="scenario-result" class="mt-6 rounded-2xl p-5 sm:p-6 border bg-slate-50 transition-all">
                         <!-- JS 動態填充 -->
-                    </div>
-                </div>
-
-                <!-- 面板 B：單位毛利敏感度試算 -->
-                <div id="panel-calc" class="tab-panel hidden mt-6 bg-white rounded-3xl border border-slate-200 shadow-sm p-6 sm:p-8">
-                    <div class="grid md:grid-cols-12 gap-8">
-                        <!-- 左側輸入參數 -->
-                        <div class="md:col-span-7 space-y-4">
-                            <div class="flex flex-wrap items-center justify-between gap-2 pb-2 border-b border-slate-100">
-                                <span class="text-sm font-bold text-slate-800">輸入成品參數（或載入基準情境）</span>
-                                <div class="flex flex-wrap gap-1.5">
-                                    <button type="button" onclick="loadPreset('container')" class="px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-slate-200 text-xs font-semibold text-slate-700 transition">80g 食品容器</button>
-                                    <button type="button" onclick="loadPreset('toy')" class="px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-slate-200 text-xs font-semibold text-slate-700 transition">50g 兒童玩具</button>
-                                    <button type="button" onclick="loadPreset('lid')" class="px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-slate-200 text-xs font-semibold text-slate-700 transition">10g 一次性杯蓋</button>
-                                </div>
-                            </div>
-
-                            <!-- 選擇 PR 166 規格 -->
-                            <div>
-                                <span class="block text-xs font-bold text-slate-600 mb-1.5">評估規格等級</span>
-                                <div class="grid grid-cols-2 gap-3">
-                                    <label class="cursor-pointer">
-                                        <input type="radio" name="grade" value="31" checked onchange="calculateCIU()" class="peer sr-only">
-                                        <div class="p-3 rounded-xl border-2 border-slate-200 peer-checked:border-amber-500 peer-checked:bg-amber-50/40 transition">
-                                            <div class="text-sm font-bold text-slate-900">經濟遮蓋型 PR 166</div>
-                                            <div class="text-xs text-slate-500 mt-0.5">參考基準 ~$31 / kg</div>
-                                        </div>
-                                    </label>
-                                    <label class="cursor-pointer">
-                                        <input type="radio" name="grade" value="62" onchange="calculateCIU()" class="peer sr-only">
-                                        <div class="p-3 rounded-xl border-2 border-slate-200 peer-checked:border-sky-500 peer-checked:bg-sky-50/40 transition">
-                                            <div class="text-sm font-bold text-slate-900">高透明認證型 PR 166</div>
-                                            <div class="text-xs text-slate-500 mt-0.5">參考基準 ~$62 / kg</div>
-                                        </div>
-                                    </label>
-                                </div>
-                            </div>
-
-                            <div class="grid grid-cols-2 gap-4">
-                                <div>
-                                    <label for="calc-weight" class="block text-xs font-bold text-slate-600 mb-1">單件成品重量 (g)</label>
-                                    <input id="calc-weight" type="number" min="1" step="1" value="80" oninput="calculateCIU()" class="hs-guide-input w-full px-3.5 py-2.5 border border-slate-300 outline-none text-sm font-semibold">
-                                </div>
-                                <div>
-                                    <label for="calc-dosage" class="block text-xs font-bold text-slate-600 mb-1">原 PR 53:1 添加量 (%)</label>
-                                    <input id="calc-dosage" type="number" min="0.01" max="40" step="0.01" value="0.165" oninput="calculateCIU()" class="hs-guide-input w-full px-3.5 py-2.5 border border-slate-300 outline-none text-sm font-semibold">
-                                    <span class="text-[11px] text-slate-400">已計入 +21.2% 等色深著色力補償</span>
-                                </div>
-                                <div>
-                                    <label for="calc-price" class="block text-xs font-bold text-slate-600 mb-1">成品出廠單價 (USD)</label>
-                                    <input id="calc-price" type="number" min="0.005" step="0.01" value="1.50" oninput="calculateCIU()" class="hs-guide-input w-full px-3.5 py-2.5 border border-slate-300 outline-none text-sm font-semibold">
-                                </div>
-                                <div>
-                                    <label for="calc-margin" class="block text-xs font-bold text-slate-600 mb-1">原有毛利率 (%)</label>
-                                    <input id="calc-margin" type="number" min="1" max="90" step="1" value="30" oninput="calculateCIU()" class="hs-guide-input w-full px-3.5 py-2.5 border border-slate-300 outline-none text-sm font-semibold">
-                                </div>
-                            </div>
-                            <p class="text-[11px] text-slate-400 leading-relaxed">
-                                * 模型假設：基準 PR 53:1 亞洲主流工業價 $5.25/kg，依 DIN 53235 於 HDPE 達 SD 1/3 標準深度之用量比為 2.00 / 1.65 (1.212x)。實際成本依合約採購價與配方添加比為準。
-                            </p>
-                        </div>
-
-                        <!-- 右側即時試算結果 -->
-                        <div class="md:col-span-5 flex flex-col justify-between rounded-2xl bg-slate-900 text-white p-6">
-                            <div>
-                                <div class="text-xs font-bold uppercase tracking-wider text-slate-400">試算輸出結果</div>
-                                <div class="mt-4 space-y-3.5">
-                                    <div class="flex justify-between items-baseline border-b border-slate-800 pb-2.5">
-                                        <span class="text-xs text-slate-300">單件顏料增量成本</span>
-                                        <span id="out-delta-cost" class="text-lg font-extrabold text-white">$0.0042</span>
-                                    </div>
-                                    <div class="flex justify-between items-baseline border-b border-slate-800 pb-2.5">
-                                        <span class="text-xs text-slate-300">占成品出廠價比例</span>
-                                        <span id="out-price-pct" class="text-lg font-extrabold text-slate-100">0.28%</span>
-                                    </div>
-                                    <div class="flex justify-between items-baseline">
-                                        <span class="text-xs text-slate-300">占原有毛利侵蝕率</span>
-                                        <span id="out-margin-pct" class="text-2xl font-extrabold text-emerald-400">0.94%</span>
-                                    </div>
-                                </div>
-                            </div>
-
-                            <div id="calc-verdict-box" class="mt-6 p-4 rounded-xl bg-emerald-500/15 border border-emerald-500/40">
-                                <div id="calc-verdict-title" class="text-sm font-bold text-emerald-300">判定：具導入經濟性</div>
-                                <p id="calc-verdict-desc" class="text-xs text-slate-200 mt-1 leading-relaxed">
-                                    毛利影響低於 3% 篩選門檻，具備直接切換之財務可行性。
-                                </p>
-                            </div>
-                        </div>
                     </div>
                 </div>
             </div>
@@ -1143,7 +1042,7 @@
 
                 <!-- 法律與技術免責聲明 -->
                 <aside class="hs-disclaimer-box !mt-10 !mb-0" aria-label="法律與技術免責聲明">
-                    <strong>法律與技術免責聲明：</strong>本頁所載之法規時程與標準解析（含歐盟 CLP (EU) 2025/1222、德國 21st BedGgstV、歐盟玩具法 (EU) 2025/2509、美國 FDA 21 CFR § 178.3297、中國 GB 9685 及台灣 CNS 4797-2 等）、顏料物化牢度數據與單位使用成本（CIU）試算模型，均屬公開法規文件、業界測試基準與估算參考值，僅供配方研發與前期選型評估之用，不構成法律意見、規格保證或自動合規認證。實際著色力、翹曲行為、總 PCB 殘留量與法規適格性會因特定供應商牌號、批次純度、樹脂配方及加工條件而異；正式量產前請務必索取對應批次之檢驗報告（COA）、安全資料表（SDS）、合規聲明（DoC）並完成終端基材實測與第三方遷移驗證。
+                    <strong>法律與技術免責聲明：</strong>本頁所載之法規時程與標準解析（含歐盟 CLP (EU) 2025/1222、德國 21st BedGgstV、歐盟玩具法 (EU) 2025/2509、美國 FDA 21 CFR § 178.3297、中國 GB 9685 及台灣 CNS 4797-2 等）、顏料物化牢度數據與技術經濟邊界評估，均屬公開法規文件、業界測試基準與估算參考值，僅供配方研發與前期選型評估之用，不構成法律意見、規格保證或自動合規認證。實際著色力、翹曲行為、總 PCB 殘留量與法規適格性會因特定供應商牌號、批次純度、樹脂配方及加工條件而異；正式量產前請務必索取對應批次之檢驗報告（COA）、安全資料表（SDS）、合規聲明（DoC）並完成終端基材實測與第三方遷移驗證。
                 </aside>
             </div>
         </section>
@@ -1374,28 +1273,8 @@
         }
 
         /**
-         * 3. 互動評估工具（頁籤切換 + 情境快速診斷）
+         * 3. 應用條件快速判定
          */
-        function switchToolTab(tab) {
-            const pQuiz = document.getElementById('panel-quiz');
-            const pCalc = document.getElementById('panel-calc');
-            const tQuiz = document.getElementById('tool-tab-quiz');
-            const tCalc = document.getElementById('tool-tab-calc');
-
-            if (tab === 'quiz') {
-                pQuiz.classList.remove('hidden');
-                pCalc.classList.add('hidden');
-                tQuiz.className = 'px-5 py-2.5 rounded-xl text-sm font-bold bg-slate-900 text-white transition';
-                tCalc.className = 'px-5 py-2.5 rounded-xl text-sm font-bold text-slate-600 hover:text-slate-900 transition';
-            } else {
-                pCalc.classList.remove('hidden');
-                pQuiz.classList.add('hidden');
-                tCalc.className = 'px-5 py-2.5 rounded-xl text-sm font-bold bg-slate-900 text-white transition';
-                tQuiz.className = 'px-5 py-2.5 rounded-xl text-sm font-bold text-slate-600 hover:text-slate-900 transition';
-                calculateCIU();
-            }
-        }
-
         const scenarioVerdicts = {
             food_ink: {
                 status: '建議規格：高透明型 PR 166',
@@ -1462,87 +1341,7 @@
         }
 
         /**
-         * 4. 單件毛利衝擊計算機
-         */
-        function loadPreset(type) {
-            const w = document.getElementById('calc-weight');
-            const d = document.getElementById('calc-dosage');
-            const p = document.getElementById('calc-price');
-            const m = document.getElementById('calc-margin');
-
-            if (type === 'container') {
-                w.value = 80; d.value = 0.165; p.value = 1.50; m.value = 30;
-            } else if (type === 'toy') {
-                w.value = 50; d.value = 0.05; p.value = 3.00; m.value = 35;
-            } else if (type === 'lid') {
-                w.value = 10; d.value = 1.00; p.value = 0.025; m.value = 12;
-            }
-            calculateCIU();
-        }
-
-        function calculateCIU() {
-            try {
-                const weightG = parseFloat(document.getElementById('calc-weight').value) || 0;
-                const dosagePct = parseFloat(document.getElementById('calc-dosage').value) || 0;
-                const exPrice = parseFloat(document.getElementById('calc-price').value) || 0;
-                const marginPct = parseFloat(document.getElementById('calc-margin').value) || 0;
-                const gradeEl = document.querySelector('input[name="grade"]:checked');
-                const pr166PricePerKg = gradeEl ? parseFloat(gradeEl.value) : 31;
-
-                // 原 PR 53:1 亞洲主流中位價 $5.25/kg，著色力補償 1.212x (2.00 / 1.65)
-                const pr531PricePerKg = 5.25;
-                const dosagePenalty = 2.00 / 1.65;
-
-                // 單件原 PR 53:1 用量 (kg)
-                const weightKg = weightG / 1000;
-                const pr531MassKg = weightKg * (dosagePct / 100);
-                const pr166MassKg = pr531MassKg * dosagePenalty;
-
-                const oldPigmentCost = pr531MassKg * pr531PricePerKg;
-                const newPigmentCost = pr166MassKg * pr166PricePerKg;
-                const deltaCost = Math.max(0, newPigmentCost - oldPigmentCost);
-
-                const pricePct = exPrice > 0 ? (deltaCost / exPrice) * 100 : 0;
-                const unitMargin = exPrice * (marginPct / 100);
-                const marginErosionPct = unitMargin > 0 ? (deltaCost / unitMargin) * 100 : 0;
-
-                // 格式化輸出
-                document.getElementById('out-delta-cost').textContent = '$' + (deltaCost < 0.01 ? deltaCost.toFixed(5) : deltaCost.toFixed(4));
-                document.getElementById('out-price-pct').textContent = pricePct.toFixed(2) + '%';
-
-                const marginOutEl = document.getElementById('out-margin-pct');
-                marginOutEl.textContent = marginErosionPct.toFixed(2) + '%';
-
-                const verdictBox = document.getElementById('calc-verdict-box');
-                const verdictTitle = document.getElementById('calc-verdict-title');
-                const verdictDesc = document.getElementById('calc-verdict-desc');
-
-                if (marginErosionPct <= 3) {
-                    marginOutEl.className = 'text-2xl font-extrabold text-emerald-400';
-                    verdictBox.className = 'mt-6 p-4 rounded-xl bg-emerald-500/15 border border-emerald-500/40';
-                    verdictTitle.className = 'text-sm font-bold text-emerald-300';
-                    verdictTitle.textContent = '判定：具導入經濟性（毛利影響 ≤ 3%）';
-                    verdictDesc.textContent = '顏料價差占原有毛利低於 3% 財務篩選線，具備直接切換 PR 166 以滿足法規與牢度要求之可行性。';
-                } else if (marginErosionPct <= 10) {
-                    marginOutEl.className = 'text-2xl font-extrabold text-amber-400';
-                    verdictBox.className = 'mt-6 p-4 rounded-xl bg-amber-500/15 border border-amber-500/40';
-                    verdictTitle.className = 'text-sm font-bold text-amber-300';
-                    verdictTitle.textContent = '判定：邊際區間（毛利影響 3%–10%）';
-                    verdictDesc.textContent = '建議優先確認是否可由高透明規格降階至「經濟遮蓋型 PR 166」，或評估終端報價之合規成本轉嫁空間。';
-                } else {
-                    marginOutEl.className = 'text-2xl font-extrabold text-rose-400';
-                    verdictBox.className = 'mt-6 p-4 rounded-xl bg-rose-500/15 border border-rose-500/40';
-                    verdictTitle.className = 'text-sm font-bold text-rose-300';
-                    verdictTitle.textContent = '判定：成本過高（毛利影響 > 10%）';
-                    verdictDesc.textContent = '直接替換對毛利衝擊顯著。除非終端客戶全額吸收法規價差，否則建議改行評估 PR 254 調色或無鋇色澱（PR 48:2+PY 191 / PR 48:3）替代方案。';
-                }
-            } catch (err) {
-                console.error('Calculation error:', err);
-            }
-        }
-
-        /**
-         * 5. Modal（Formspree 真實送出）、複製摘要與 Toast 提示
+         * 4. Modal（Formspree 真實送出）、複製摘要與 Toast 提示
          */
         function openSampleModal() {
             const modal = document.getElementById('sample-modal');
@@ -1650,7 +1449,6 @@
         document.addEventListener('DOMContentLoaded', function () {
             selectSpecimen('eco166');
             showScenario('food_ink', document.querySelector('#scenario-buttons .sc-btn'));
-            calculateCIU();
 
             const sampleForm = document.getElementById('sample-form');
             if (sampleForm) {
