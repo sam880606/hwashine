@@ -1,0 +1,1675 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="/favicon.ico" type="image/x-icon">
+
+    <title>PR 53:1 合規退場與 PR 166 雙規格替代評估與選型指南 | 華翔興業</title>
+    <meta name="description" content="深度解析 2027 年歐盟 CLP Carc. 2 與德國 21st BedGgstV 對 PR 53:1（金光紅 C）之合規限制，客觀比較 PR 166「經濟遮蓋型」與「高透明型」雙規格光學表現、物化牢度、工程邊界及單位使用成本（CIU）毛利敏感度試算工具。">
+    <meta name="keywords" content="PR166, 顏料紅166, PR53:1, 金光紅C, Pigment Red 166, 21st BedGgstV, EU CLP Carc. 2, 無鋇紅顏料, PFAS-Free, 縮合偶氮紅, 替代評估, 華翔興業">
+    <meta name="author" content="華翔興業有限公司 Hwa Shine Co., Ltd.">
+
+    <link rel="canonical" href="https://hwashine.tw/pr166-replace-pr53-1-guide">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="PR 53:1 合規退場與 PR 166 雙規格替代評估與選型指南 | 華翔興業">
+    <meta property="og:description" content="因應 2027 年初歐盟 CLP Carc. 2 與德國食品接觸油墨條例強制實施，完整比較 PR 166 經濟遮蓋型與高透明型之光學遮蓋、法規合規、技術邊界與單位毛利敏感度試算。">
+    <meta property="og:url" content="https://hwashine.tw/pr166-replace-pr53-1-guide">
+    <meta property="og:image" content="https://hwashine.tw/images/pr166-sample.jpg">
+    <meta property="og:site_name" content="華翔興業 Hwa Shine">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "TechArticle",
+          "headline": "PR 53:1 合規退場與 PR 166 雙規格替代評估與選型指南",
+          "description": "依據 2025–2030 年歐盟 CLP Carc. 2、德國 21st BedGgstV、美國 FDA 與中國 GB 9685 規範，結合光學遮蓋對比、物化牢度測試與單位使用成本（CIU）模型，客觀評估 PR 166 經濟遮蓋型與高透明型取代 PR 53:1 之技術經濟邊界。",
+          "datePublished": "2026-12-19",
+          "dateModified": "2026-12-19",
+          "inLanguage": "zh-Hant",
+          "image": "https://hwashine.tw/images/pr166-sample.jpg",
+          "url": "https://hwashine.tw/pr166-replace-pr53-1-guide",
+          "author": {
+            "@type": "Organization",
+            "name": "華翔興業有限公司",
+            "url": "https://hwashine.tw/"
+          },
+          "publisher": {
+            "@type": "Organization",
+            "name": "華翔興業有限公司",
+            "url": "https://hwashine.tw/"
+          },
+          "keywords": "PR166, 顏料紅166, PR53:1, 金光紅C, 21st BedGgstV, EU CLP Carc. 2, 無鋇紅顏料, PFAS-Free, 單位使用成本, CIU"
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "首頁",
+              "item": "https://hwashine.tw/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "紅色有機顏料選型指南",
+              "item": "https://hwashine.tw/red-pigment-guide"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "PR 166 取代 PR 53:1 技術評估與選型指南",
+              "item": "https://hwashine.tw/pr166-replace-pr53-1-guide"
+            }
+          ]
+        }
+      ]
+    }
+    </script>
+
+    <!-- 全站統一設計系統與雙語元件（自動載入 GA4 Consent Mode v2、Header、Footer 與 Cookie 橫幅） -->
+    <link rel="stylesheet" href="/assets/css/theme.css">
+    <script src="/components.js" defer></script>
+
+    <!-- Tailwind CSS & FontAwesome -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- 引入 Inter 與 Noto Sans TC 字體，確保中英文與數據高度清晰 -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+TC:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'Noto Sans TC', 'system-ui', 'sans-serif'],
+                    },
+                    colors: {
+                        scarlet: {
+                            50: '#fff2f0',
+                            100: '#ffe1dc',
+                            200: '#ffc8bf',
+                            500: '#ef3e23',
+                            600: '#d92d16',
+                            700: '#b6210e',
+                            800: '#961e10',
+                            900: '#7d1e14',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* 自訂展板黑白遮蓋力測試格背景 (還原實體展會刮樣/壓片測試卡效果) */
+        .checkerboard-bg {
+            background-color: #ffffff;
+            background-image:
+                linear-gradient(45deg, #1f2937 25%, transparent 25%),
+                linear-gradient(-45deg, #1f2937 25%, transparent 25%),
+                linear-gradient(45deg, transparent 75%, #1f2937 75%),
+                linear-gradient(-45deg, transparent 75%, #1f2937 75%);
+            background-size: 24px 24px;
+            background-position: 0 0, 0 12px, 12px -12px, -12px 0px;
+        }
+        /* 模擬油墨/塑膠樣片的高光質感與圓頂刮樣形狀 */
+        .drawdown-film {
+            position: relative;
+            overflow: hidden;
+            box-shadow: inset 0 1px 4px rgba(255,255,255,0.45), 0 8px 20px rgba(0,0,0,0.45);
+        }
+        .drawdown-gloss {
+            background: linear-gradient(125deg, rgba(255,255,255,0.34) 0%, rgba(255,255,255,0.06) 38%, rgba(255,255,255,0) 60%, rgba(0,0,0,0.12) 100%);
+        }
+        /* 隱藏捲軸但保留滾動功能 */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        /* 平滑過渡動畫 */
+        .tab-panel {
+            animation: fadeIn 0.25s ease-out;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(6px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* 保護深色區塊內的標題與文字不受 theme.css 亮色主題覆寫 */
+        #specs-compare h2,
+        #specs-compare h3,
+        #specs-compare h4,
+        #specimen-detail-box h4,
+        .bg-slate-900 h3 {
+            color: #ffffff;
+        }
+
+        /* 確保按鈕連結不受預設連結底線或顏色干擾 */
+        .btn-solid-dark {
+            color: #ffffff !important;
+            text-decoration: none !important;
+        }
+        .btn-solid-outline {
+            color: #1e293b !important;
+            text-decoration: none !important;
+        }
+        .btn-solid-scarlet {
+            color: #ffffff !important;
+            text-decoration: none !important;
+        }
+        .subnav-link {
+            color: #475569 !important;
+            text-decoration: none !important;
+        }
+        .subnav-link:hover {
+            color: #d92d16 !important;
+        }
+        .inline-product-link {
+            color: #0284c7 !important;
+            font-weight: 700;
+            text-decoration: underline;
+            text-underline-offset: 2px;
+        }
+        .inline-product-link:hover {
+            color: #0369a1 !important;
+        }
+        .dark-inline-link {
+            color: #7dd3fc !important;
+            font-weight: 600;
+            text-decoration: underline;
+            text-underline-offset: 2px;
+        }
+        .dark-inline-link:hover {
+            color: #e0f2fe !important;
+        }
+
+        /* 維持試算機與 Modal 輸入框的圓角視覺 */
+        body.hs-dark input.hs-guide-input,
+        body.hs-dark textarea.hs-guide-input {
+            border-radius: 0.75rem;
+        }
+        body.hs-dark input.hs-guide-input:focus,
+        body.hs-dark textarea.hs-guide-input:focus {
+            border-color: #ef3e23;
+            box-shadow: 0 0 0 3px rgba(239, 62, 35, 0.16);
+        }
+        body.hs-dark input[type="checkbox"].hs-guide-check {
+            width: 1rem;
+            height: 1rem;
+            padding: 0;
+            border-radius: 0.25rem;
+            flex-shrink: 0;
+        }
+    </style>
+</head>
+<body class="hs-dark bg-slate-50 text-slate-900 antialiased selection:bg-scarlet-100 selection:text-scarlet-900">
+
+    <!-- 全站統一頁首與導航列 -->
+    <custom-header compact="true"></custom-header>
+
+    <!-- 本頁章節快速導覽列（位於全站導航列 68px 下方） -->
+    <div class="sticky top-[68px] z-30 bg-white/95 backdrop-blur-md border-b border-slate-200/80 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-12 gap-3">
+                <div class="flex items-center gap-2 min-w-0">
+                    <span class="w-6 h-6 rounded-md bg-slate-900 flex items-center justify-center text-white font-bold text-[10px] tracking-wider shrink-0">
+                        166
+                    </span>
+                    <span class="font-bold text-slate-800 text-xs sm:text-sm truncate">PR 166 取代 PR 53:1 技術評估指南</span>
+                </div>
+                <nav aria-label="本頁章節導覽" class="hidden md:flex items-center gap-5 text-xs lg:text-sm font-semibold">
+                    <a href="#regulations" class="subnav-link transition-colors">法規限制</a>
+                    <a href="#specs-compare" class="subnav-link transition-colors">雙規格對比</a>
+                    <a href="#pros-cons" class="subnav-link transition-colors">物性與限制</a>
+                    <a href="#decision-guide" class="subnav-link transition-colors">適用邊界</a>
+                    <a href="#calculator" class="subnav-link transition-colors">成本試算</a>
+                </nav>
+                <div class="flex items-center gap-2 shrink-0">
+                    <button type="button" onclick="openSampleModal()" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-slate-900 hover:bg-slate-800 text-white text-xs font-semibold transition-all shadow-sm active:scale-95">
+                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"/></svg>
+                        <span>申請樣品與 TDS</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <main>
+        <!-- 主視覺區 (Hero) -->
+        <section class="relative overflow-hidden bg-gradient-to-b from-white via-slate-50 to-slate-100/80 pt-6 pb-14 sm:pt-10 sm:pb-20 border-b border-slate-200">
+            <!-- 裝飾光暈 -->
+            <div class="absolute -top-24 right-0 w-96 h-96 bg-scarlet-500/5 rounded-full blur-3xl pointer-events-none"></div>
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+                <!-- 麵包屑導覽 -->
+                <nav aria-label="麵包屑導覽" class="text-xs sm:text-sm text-slate-500 flex flex-wrap items-center gap-2 mb-6">
+                    <a href="/" class="hover:text-sky-600 transition-colors" style="color:#64748b;text-decoration:none;"><i class="fas fa-home mr-1"></i>首頁</a>
+                    <span>/</span>
+                    <a href="/red-pigment-guide" class="hover:text-sky-600 transition-colors" style="color:#64748b;text-decoration:none;">紅色有機顏料選型指南</a>
+                    <span>/</span>
+                    <span class="text-slate-800 font-semibold">PR 166 取代 PR 53:1 技術評估與選型指南</span>
+                </nav>
+
+                <div class="grid lg:grid-cols-12 gap-10 items-center">
+                    <div class="lg:col-span-7 space-y-6">
+                        <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-slate-100 border border-slate-200 text-slate-700 text-xs font-semibold tracking-wide">
+                            技術選型簡報 · 2025–2030 法規合規與替代評估
+                        </div>
+                        <h1 class="text-3xl sm:text-4xl lg:text-[42px] font-extrabold text-slate-900 tracking-tight leading-[1.22]">
+                            顏料紅 <span class="text-slate-500">PR 53:1</span> 合規限制解析與<br class="hidden sm:inline" />
+                            <span class="text-scarlet-600">PR 166</span> 雙規格替代評估
+                        </h1>
+                        <p class="text-base sm:text-[17px] text-slate-600 leading-relaxed max-w-2xl">
+                            因應歐盟 CLP 致癌物分類與德國食品接觸油墨條例將於 2027 年初強制實施，含鋇偶氮色澱 PR 53:1 於食品包裝、玩具及出口歐盟體系已面臨實質退場。本文件依據現行法規標準、物化牢度測試與單位使用成本（CIU）模型，客觀說明 <strong><a href="/PR166" class="inline-product-link">PR 166</a>「經濟遮蓋型」與「高透明型」</strong>之規格差異、適用條件與技術經濟邊界。
+                        </p>
+                        <div class="flex flex-wrap gap-3 pt-1">
+                            <a href="#specs-compare" class="btn-solid-dark inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-slate-900 hover:bg-slate-800 font-semibold text-sm sm:text-base shadow-sm transition-all">
+                                檢視雙規格光學對比
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+                            </a>
+                            <a href="#calculator" class="btn-solid-outline inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-white hover:bg-slate-100 font-semibold text-sm sm:text-base border border-slate-300 transition-all">
+                                單位成本與毛利試算
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- 右側核心數據摘要卡 -->
+                    <div class="lg:col-span-5">
+                        <div class="bg-white rounded-2xl border border-slate-200/90 shadow-lg shadow-slate-200/40 p-5 sm:p-6 space-y-4">
+                            <div class="flex items-center justify-between border-b border-slate-100 pb-3">
+                                <span class="text-xs font-bold uppercase tracking-wider text-slate-500">核心評估指標摘要</span>
+                                <span class="text-xs font-medium text-slate-600 bg-slate-100 px-2.5 py-1 rounded-full border border-slate-200">法規與成本基準</span>
+                            </div>
+                            <div class="grid grid-cols-2 gap-3">
+                                <div class="p-3.5 rounded-xl bg-red-50/60 border border-red-100">
+                                    <div class="text-xs font-semibold text-red-700">2027/01–02 強制節點</div>
+                                    <div class="text-lg sm:text-xl font-extrabold text-slate-900 mt-1">Carc. 2 / 德規</div>
+                                    <p class="text-xs text-slate-600 mt-1 leading-snug">歐盟將 PR 53:1 歸類懷疑致癌；德國油墨條例廢止過渡清單</p>
+                                </div>
+                                <div class="p-3.5 rounded-xl bg-emerald-50/60 border border-emerald-100">
+                                    <div class="text-xs font-semibold text-emerald-800">PR 166 合規架構</div>
+                                    <div class="text-lg sm:text-xl font-extrabold text-slate-900 mt-1">無鋇·非CMR·無PFAS</div>
+                                    <p class="text-xs text-slate-600 mt-1 leading-snug">列名德國表1第487號、瑞士條例及中國 GB 9685</p>
+                                </div>
+                                <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200/80">
+                                    <div class="text-xs font-semibold text-slate-600">關鍵牢度指標</div>
+                                    <div class="text-lg sm:text-xl font-extrabold text-slate-900 mt-1">300°C / 7–8 級</div>
+                                    <p class="text-xs text-slate-600 mt-1 leading-snug">HDPE 耐熱 300°C、沖淡耐光 7–8 級、軟 PVC 遷移 5 級</p>
+                                </div>
+                                <div class="p-3.5 rounded-xl bg-amber-50/70 border border-amber-200/80">
+                                    <div class="text-xs font-semibold text-amber-800">單位使用成本 (CIU)</div>
+                                    <div class="text-lg sm:text-xl font-extrabold text-slate-900 mt-1">約 7.2–14.3x</div>
+                                    <p class="text-xs text-slate-600 mt-1 leading-snug">受合成單價與著色力影響，薄利大宗體系不具直接替代經濟性</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 第一節：PR 53:1 為什麼受限制？ -->
+        <section id="regulations" class="scroll-mt-32 py-14 sm:py-20 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="max-w-3xl">
+                    <span class="text-xs font-bold tracking-wider uppercase text-scarlet-600">01 / 法規合規背景</span>
+                    <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-2">
+                        PR 53:1 目前面臨之主要法規限制範圍
+                    </h2>
+                    <p class="text-slate-600 mt-3 leading-relaxed">
+                        PR 53:1（金光紅 C）長期因色相鮮明與單價低廉而廣泛用於油墨與一般塑膠著色。但於 2025 至 2030 年間，歐美及多國監管已由單一元素溶出控管，轉為<strong>「鋇遷移限量 + CMR 致癌物統一分類 + 原料高純度與 NIAS 舉證」</strong>之複合式限制。
+                    </p>
+                </div>
+
+                <!-- 三大法規受限核心卡片 -->
+                <div class="grid md:grid-cols-3 gap-6 mt-10">
+                    <!-- 卡片 1 -->
+                    <div class="rounded-2xl border border-slate-200 p-6 bg-slate-50/60 flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between mb-4">
+                                <span class="px-2.5 py-1 rounded-lg bg-red-100 text-red-700 text-xs font-bold">2027/02/01 強制</span>
+                                <!-- GHS08 警告標誌示意 SVG -->
+                                <svg class="w-8 h-8 text-red-600" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+                                    <rect x="18" y="2" width="22.6" height="22.6" transform="rotate(45 18 2)" stroke="currentColor" stroke-width="2.5" fill="#fff"/>
+                                    <circle cx="18" cy="12" r="2.2" fill="#0f172a"/>
+                                    <path d="M13 24C13.5 19 15 17 18 17C21 17 22.5 19 23 24" stroke="#0f172a" stroke-width="2" stroke-linecap="round"/>
+                                    <path d="M18 16.5L19 19L21.5 18.5L19.5 20.5L20.5 23L18 21.5L15.5 23L16.5 20.5L14.5 18.5L17 19L18 16.5Z" fill="#dc2626"/>
+                                </svg>
+                            </div>
+                            <h3 class="text-lg font-bold text-slate-900">歐盟 CLP 歸類 Carc. 2 (懷疑致癌)</h3>
+                            <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+                                歐盟 CLP 第 23 次修訂 <strong>(EU) 2025/1222</strong> 將 PR 53:1 列入附件 VI 統一危害分類 <strong>Carc. 2 (H351)</strong>，須標示 GHS08 警語。分類生效後除更新混合物 SDS 與標籤外，亦直接觸發下游食品油墨與玩具法規對 CMR 物質之連動禁令。
+                            </p>
+                        </div>
+                        <div class="mt-4 pt-3 border-t border-slate-200/80 text-xs text-slate-500">
+                            註：美國加州 Prop 65 亦已將其列管為致癌物質 (NSRL 100 µg/天)
+                        </div>
+                    </div>
+
+                    <!-- 卡片 2 -->
+                    <div class="rounded-2xl border border-slate-200 p-6 bg-slate-50/60 flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between mb-4">
+                                <span class="px-2.5 py-1 rounded-lg bg-amber-100 text-amber-800 text-xs font-bold">2027/01/01 強制</span>
+                                <span class="text-xs font-mono font-bold text-slate-500">總鋇含量 15.45%</span>
+                            </div>
+                            <h3 class="text-lg font-bold text-slate-900">食品接觸油墨與塑膠之鋇遷移限制</h3>
+                            <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+                                PR 53:1 為離子鍵結鋇色澱，理論總鋇達 <strong>154,485 ppm</strong>。在德國 BfR IX 與中國 GB 9685（可酸溶鋇 ≤ 100 ppm）標準下，僅須 <strong>0.065% 溶出即超標</strong>。德國 <strong>21st BedGgstV</strong> 廢止表 2 過渡清單並排除未列名 CMR 豁免，使該色號無法繼續用於食品包裝油墨。
+                            </p>
+                        </div>
+                        <div class="mt-4 pt-3 border-t border-slate-200/80 text-xs text-slate-500">
+                            歐盟 (EU) 10/2011 與德規之鋇特定遷移限量 SML ≤ 1 mg/kg 食品
+                        </div>
+                    </div>
+
+                    <!-- 卡片 3 -->
+                    <div class="rounded-2xl border border-slate-200 p-6 bg-slate-50/60 flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between mb-4">
+                                <span class="px-2.5 py-1 rounded-lg bg-indigo-100 text-indigo-800 text-xs font-bold">美台現行 / EU 2030</span>
+                                <span class="text-xs font-mono font-bold text-slate-500">ASTM / CNS / EN71</span>
+                            </div>
+                            <h3 class="text-lg font-bold text-slate-900">玩具與可刮除塗層之酸溶鋇與 PFAS 規範</h3>
+                            <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+                                美規 <strong>ASTM F963</strong>、<strong>ISO 8124-3</strong> 與台灣 <strong>CNS 4797-2</strong> 規定可刮除塗層酸溶鋇上限為 <strong>1,000 mg/kg</strong>（油墨乾膜僅約 1.85%–4.32% 溶於模擬胃酸即超標）。歐盟新玩具安全法規 <strong>(EU) 2025/2509</strong> 並將於 2030/08 同步禁用 CMR 2 類與 PFAS。
+                            </p>
+                        </div>
+                        <div class="mt-4 pt-3 border-t border-slate-200/80 text-xs text-slate-500">
+                            該條款同步排除含 -CF3 基團之 <a href="/PR242" class="inline-product-link">PR 242</a>，使無氟結構之 <a href="/PR166" class="inline-product-link">PR 166</a> 具長期合規性
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 區域法規快查表 -->
+                <div class="mt-10 rounded-2xl border border-slate-200 bg-white overflow-hidden shadow-sm">
+                    <div class="px-6 py-4 bg-slate-900 text-white flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                        <div>
+                            <h3 class="font-bold text-base">全球主要市場法規狀態對照表</h3>
+                            <p class="text-xs text-slate-300 mt-0.5">可依目標出口轄區篩選檢視（包含美國 FDA 21 CFR § 178.3297 列名現況說明）</p>
+                        </div>
+                        <div class="flex flex-wrap gap-1.5" id="reg-filters">
+                            <button type="button" onclick="filterReg('all', this)" class="reg-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-scarlet-600 text-white transition">全部轄區</button>
+                            <button type="button" onclick="filterReg('eu', this)" class="reg-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-800 text-slate-300 hover:bg-slate-700 transition">歐盟 / 德瑞</button>
+                            <button type="button" onclick="filterReg('us', this)" class="reg-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-800 text-slate-300 hover:bg-slate-700 transition">美國</button>
+                            <button type="button" onclick="filterReg('asia', this)" class="reg-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-800 text-slate-300 hover:bg-slate-700 transition">台灣 / 中國</button>
+                        </div>
+                    </div>
+                    <div class="overflow-x-auto">
+                        <table class="w-full text-left border-collapse text-sm">
+                            <thead>
+                                <tr class="bg-slate-50 border-b border-slate-200 text-slate-600 text-xs uppercase">
+                                    <th class="py-3.5 px-5 font-bold">法規轄區與標準</th>
+                                    <th class="py-3.5 px-4 font-bold">生效時程 / 關鍵指標</th>
+                                    <th class="py-3.5 px-4 font-bold">PR 53:1 合規狀態</th>
+                                    <th class="py-3.5 px-5 font-bold">PR 166 合規狀態</th>
+                                </tr>
+                            </thead>
+                            <tbody class="divide-y divide-slate-100" id="reg-table-body">
+                                <tr data-region="eu" class="hover:bg-slate-50/80">
+                                    <td class="py-3.5 px-5 font-semibold text-slate-900">德國食品接觸油墨<br><span class="text-xs font-normal text-slate-500">21st BedGgstV (Anlage 14)</span></td>
+                                    <td class="py-3.5 px-4 text-xs text-slate-600">2027/01/01 強制<br>鋇 SML ≤ 1 mg/kg；排除未列名 CMR</td>
+                                    <td class="py-3.5 px-4"><span class="inline-flex px-2 py-0.5 rounded bg-red-100 text-red-700 text-xs font-bold">不合規</span><div class="text-xs text-slate-500 mt-1">未列名表1/2，不適用非直接接觸豁免</div></td>
+                                    <td class="py-3.5 px-5"><span class="inline-flex px-2 py-0.5 rounded bg-emerald-100 text-emerald-800 text-xs font-bold">明確列名</span><div class="text-xs text-slate-600 mt-1">附件14表1第487號 (SML: NN)</div></td>
+                                </tr>
+                                <tr data-region="eu" class="hover:bg-slate-50/80">
+                                    <td class="py-3.5 px-5 font-semibold text-slate-900">歐盟 CLP &amp; 食品塑膠<br><span class="text-xs font-normal text-slate-500">(EU) 2025/1222 + 10/2011 + BfR IX</span></td>
+                                    <td class="py-3.5 px-4 text-xs text-slate-600">2027/02/01 Carc. 2<br>高純度/NIAS 評估 (2026/09 滿期)</td>
+                                    <td class="py-3.5 px-4"><span class="inline-flex px-2 py-0.5 rounded bg-red-100 text-red-700 text-xs font-bold">Carc. 2 (H351)</span><div class="text-xs text-slate-500 mt-1">實務極難符合 100 ppm 酸溶鋇上限</div></td>
+                                    <td class="py-3.5 px-5"><span class="inline-flex px-2 py-0.5 rounded bg-emerald-100 text-emerald-800 text-xs font-bold">適用合規</span><div class="text-xs text-slate-600 mt-1">無鋇、非 CMR；高純度級可通過遷移與 NIAS 評估</div></td>
+                                </tr>
+                                <tr data-region="eu" class="hover:bg-slate-50/80">
+                                    <td class="py-3.5 px-5 font-semibold text-slate-900">瑞士油墨條例 &amp; 歐盟玩具法<br><span class="text-xs font-normal text-slate-500">SR 817.023.21 / (EU) 2025/2509</span></td>
+                                    <td class="py-3.5 px-4 text-xs text-slate-600">玩具 2030/08/01 強制<br>禁用 CMR 2 類與有意添加 PFAS</td>
+                                    <td class="py-3.5 px-4"><span class="inline-flex px-2 py-0.5 rounded bg-red-100 text-red-700 text-xs font-bold">2030 全面禁用</span><div class="text-xs text-slate-500 mt-1">瑞士列為未完成完整評估 B 類</div></td>
+                                    <td class="py-3.5 px-5"><span class="inline-flex px-2 py-0.5 rounded bg-emerald-100 text-emerald-800 text-xs font-bold">符合規範</span><div class="text-xs text-slate-600 mt-1">列入瑞士正面清單；無鋇、非 CMR、非 PFAS</div></td>
+                                </tr>
+                                <tr data-region="us" class="hover:bg-slate-50/80">
+                                    <td class="py-3.5 px-5 font-semibold text-slate-900">美國 FDA 食品接觸塑膠<br><span class="text-xs font-normal text-slate-500">21 CFR § 178.3297(e) &amp; Prop 65</span></td>
+                                    <td class="py-3.5 px-4 text-xs text-slate-600">現行法規<br>須符合法典表列或原廠專屬 FCN</td>
+                                    <td class="py-3.5 px-4"><span class="inline-flex px-2 py-0.5 rounded bg-red-100 text-red-700 text-xs font-bold">未列名 / Prop 65</span><div class="text-xs text-slate-500 mt-1">已列入加州 Prop 65 致癌清單</div></td>
+                                    <td class="py-3.5 px-5"><span class="inline-flex px-2 py-0.5 rounded bg-amber-100 text-amber-800 text-xs font-bold">未直接表列</span><div class="text-xs text-slate-600 mt-1">非 Prop 65 物質；惟未列名 §178.3297(e)，銷美須確認專屬 FCN 或無遷移舉證</div></td>
+                                </tr>
+                                <tr data-region="us asia" class="hover:bg-slate-50/80">
+                                    <td class="py-3.5 px-5 font-semibold text-slate-900">美 / 國際 / 台灣玩具標準<br><span class="text-xs font-normal text-slate-500">ASTM F963 / ISO 8124-3 / CNS 4797-2</span></td>
+                                    <td class="py-3.5 px-4 text-xs text-slate-600">現行法規<br>可刮除塗層酸溶鋇 ≤ 1,000 mg/kg</td>
+                                    <td class="py-3.5 px-4"><span class="inline-flex px-2 py-0.5 rounded bg-red-100 text-red-700 text-xs font-bold">高超標風險</span><div class="text-xs text-slate-500 mt-1">乾膜 1.85%–4.32% 溶出即超標</div></td>
+                                    <td class="py-3.5 px-5"><span class="inline-flex px-2 py-0.5 rounded bg-emerald-100 text-emerald-800 text-xs font-bold">符合規範</span><div class="text-xs text-slate-600 mt-1">分子不含鋇元素，消除酸溶鋇超標風險</div></td>
+                                </tr>
+                                <tr data-region="asia" class="hover:bg-slate-50/80">
+                                    <td class="py-3.5 px-5 font-semibold text-slate-900">中國 GB 9685 &amp; 台灣食容標準<br><span class="text-xs font-normal text-slate-500">GB 9685-2016 / 台灣衛生標準</span></td>
+                                    <td class="py-3.5 px-4 text-xs text-slate-600">酸溶鋇 ≤ 0.01%<br>台灣要求「無溶出浸出之虞」</td>
+                                    <td class="py-3.5 px-4"><span class="inline-flex px-2 py-0.5 rounded bg-red-100 text-red-700 text-xs font-bold">不符 GB / 有溶出風險</span><div class="text-xs text-slate-500 mt-1">4% 醋酸條件具色澱解離風險</div></td>
+                                    <td class="py-3.5 px-5"><span class="inline-flex px-2 py-0.5 rounded bg-emerald-100 text-emerald-800 text-xs font-bold">核准列名 / 易舉證</span><div class="text-xs text-slate-600 mt-1">GB 核准 PE/PP/PVC 等；耐酸鹼與醇類達 4.5–5 級</div></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 第二節：產品規格與光學表現對比 — 經濟遮蓋型 PR 166 vs 高透明型 PR 166 -->
+        <section id="specs-compare" class="scroll-mt-32 py-14 sm:py-20 bg-zinc-950 text-white relative overflow-hidden">
+            <div class="absolute top-0 left-1/2 -translate-x-1/2 w-[700px] h-64 bg-scarlet-600/10 blur-3xl rounded-full pointer-events-none"></div>
+
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+                <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
+                    <div class="max-w-2xl">
+                        <span class="text-xs font-bold tracking-wider uppercase text-scarlet-500">02 / 產品規格與光學表現對比</span>
+                        <h2 class="text-2xl sm:text-3xl font-extrabold text-white mt-2">
+                            PR 166 雙規格定位：經濟遮蓋型與高透明型
+                        </h2>
+                        <p class="text-zinc-300 mt-3 leading-relaxed text-sm sm:text-base">
+                            針對不同應用對遮蓋力、透光性與單位成本的技術需求，<a href="/PR166" class="dark-inline-link">PR 166</a> 分為<strong>「經濟遮蓋型」</strong>與<strong>「高透明型」</strong>兩種規格。以下依黑白格遮蓋測試樣片之光學表現進行對照，並納入 PR 53:1（受限基準）與 <a href="/PR254" class="dark-inline-link">PR 254</a>（正紅參考）作為選型依據。
+                        </p>
+                    </div>
+
+                    <!-- 互動底色切換按鈕 -->
+                    <div class="inline-flex p-1 rounded-xl bg-zinc-900 border border-zinc-800 self-start lg:self-end">
+                        <button type="button" id="view-checker-btn" onclick="setSwatchView('checker')" class="px-3.5 py-2 rounded-lg text-xs font-semibold bg-scarlet-600 text-white transition">
+                            黑白格遮蓋測試
+                        </button>
+                        <button type="button" id="view-white-btn" onclick="setSwatchView('white')" class="px-3.5 py-2 rounded-lg text-xs font-semibold text-zinc-400 hover:text-white transition">
+                            白底色相比較
+                        </button>
+                    </div>
+                </div>
+
+                <!-- 展會黑底測試牆視覺模擬區 (還原附圖四張對比樣片) -->
+                <div class="mt-8 rounded-3xl bg-zinc-900/90 border border-zinc-800 p-6 sm:p-8 shadow-2xl">
+                    <div class="flex flex-wrap items-center justify-between gap-3 mb-7 pb-4 border-b border-zinc-800">
+                        <div class="flex flex-wrap items-center gap-3">
+                            <span class="px-2.5 py-1 rounded bg-red-500/15 border border-red-500/35 text-red-300 text-xs font-semibold">受限對象：金光紅 PR 53:1</span>
+                            <span class="text-xs text-zinc-400">點選各色卡檢視對應之光學特性、成本級距與適用範圍</span>
+                        </div>
+                        <span class="text-xs text-zinc-500">註：色塊為展會實測樣片之光學遮蓋示意，量產比色請依實體基材打樣數據為準</span>
+                    </div>
+
+                    <!-- 四張樣片網格 -->
+                    <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
+                        <!-- 樣片 1：經濟型 PR 166 -->
+                        <button type="button" onclick="selectSpecimen('eco166')" id="card-eco166" class="specimen-card group text-left rounded-2xl p-4 bg-zinc-800/70 border-2 border-scarlet-500 ring-4 ring-scarlet-500/20 transition-all hover:bg-zinc-800 focus:outline-none">
+                            <div class="flex justify-center mb-4">
+                                <div class="w-28 h-36 sm:w-32 sm:h-44 rounded-lg bg-zinc-100 p-1.5 shadow-lg relative">
+                                    <div class="swatch-base checkerboard-bg w-full h-full rounded overflow-hidden relative">
+                                        <!-- 經濟型 PR166：較高遮蓋力、黃光猩紅 -->
+                                        <div class="drawdown-film absolute inset-x-1 top-1.5 bottom-1 rounded-t-3xl rounded-b-sm transition-all"
+                                             style="background: linear-gradient(180deg, rgba(235, 62, 24, 0.88) 0%, rgba(226, 52, 20, 0.84) 100%);">
+                                            <div class="drawdown-gloss absolute inset-0"></div>
+                                        </div>
+                                    </div>
+                                    <span class="absolute -top-2 -right-2 px-2 py-0.5 rounded bg-amber-500 text-zinc-950 text-[10px] font-bold shadow">高遮蓋 · 經濟級</span>
+                                </div>
+                            </div>
+                            <div class="text-center">
+                                <div class="text-base sm:text-lg font-bold text-white group-hover:text-scarlet-400 transition">經濟型 PR 166</div>
+                                <div class="text-xs text-amber-300 font-medium mt-0.5">較高遮蓋力 / 成本優化</div>
+                                <div class="mt-2.5 inline-flex items-center gap-1 text-[11px] text-zinc-300 bg-zinc-900/90 px-2.5 py-1 rounded border border-zinc-700/60">
+                                    <span>成本級距：</span><span class="text-amber-300 font-semibold">經濟合規級</span>
+                                </div>
+                            </div>
+                        </button>
+
+                        <!-- 樣片 2：傳統 PR 53:1 (對照組) -->
+                        <button type="button" onclick="selectSpecimen('pr531')" id="card-pr531" class="specimen-card group text-left rounded-2xl p-4 bg-zinc-800/40 border-2 border-zinc-700/80 transition-all hover:bg-zinc-800 focus:outline-none">
+                            <div class="flex justify-center mb-4">
+                                <div class="w-28 h-36 sm:w-32 sm:h-44 rounded-lg bg-zinc-100 p-1.5 shadow-lg relative">
+                                    <div class="swatch-base checkerboard-bg w-full h-full rounded overflow-hidden relative">
+                                        <!-- PR53:1：半透明暖猩紅 -->
+                                        <div class="drawdown-film absolute inset-x-1 top-1.5 bottom-1 rounded-t-3xl rounded-b-sm transition-all"
+                                             style="background: linear-gradient(180deg, rgba(232, 42, 28, 0.66) 0%, rgba(219, 34, 24, 0.62) 100%);">
+                                            <div class="drawdown-gloss absolute inset-0"></div>
+                                        </div>
+                                    </div>
+                                    <span class="absolute -top-2 -right-2 px-2 py-0.5 rounded bg-red-700 text-white text-[10px] font-bold shadow">受限對照組</span>
+                                </div>
+                            </div>
+                            <div class="text-center">
+                                <div class="text-base sm:text-lg font-bold text-zinc-200">PR 53:1</div>
+                                <div class="text-xs text-red-400 font-medium mt-0.5">含鋇色澱 / Carc. 2 受限</div>
+                                <div class="mt-2.5 inline-flex items-center gap-1 text-[11px] text-zinc-400 bg-zinc-900/90 px-2.5 py-1 rounded border border-zinc-700/60">
+                                    <span>成本級距：</span><span class="text-zinc-200 font-semibold">1x 基準價</span>
+                                </div>
+                            </div>
+                        </button>
+
+                        <!-- 樣片 3：高透明 PR 166 -->
+                        <button type="button" onclick="selectSpecimen('trans166')" id="card-trans166" class="specimen-card group text-left rounded-2xl p-4 bg-zinc-800/40 border-2 border-zinc-700/80 transition-all hover:bg-zinc-800 focus:outline-none">
+                            <div class="flex justify-center mb-4">
+                                <div class="w-28 h-36 sm:w-32 sm:h-44 rounded-lg bg-zinc-100 p-1.5 shadow-lg relative">
+                                    <div class="swatch-base checkerboard-bg w-full h-full rounded overflow-hidden relative">
+                                        <!-- 透明 PR166：高透明度、色澤清透 -->
+                                        <div class="drawdown-film absolute inset-x-1 top-1.5 bottom-1 rounded-t-3xl rounded-b-sm transition-all"
+                                             style="background: linear-gradient(180deg, rgba(236, 56, 26, 0.60) 0%, rgba(224, 46, 22, 0.56) 100%);">
+                                            <div class="drawdown-gloss absolute inset-0"></div>
+                                        </div>
+                                    </div>
+                                    <span class="absolute -top-2 -right-2 px-2 py-0.5 rounded bg-sky-500 text-zinc-950 text-[10px] font-bold shadow">高透明 · 高單價</span>
+                                </div>
+                            </div>
+                            <div class="text-center">
+                                <div class="text-base sm:text-lg font-bold text-white group-hover:text-sky-400 transition">高透明 PR 166</div>
+                                <div class="text-xs text-sky-300 font-medium mt-0.5">高透光 / 高光澤專色</div>
+                                <div class="mt-2.5 inline-flex items-center gap-1 text-[11px] text-zinc-300 bg-zinc-900/90 px-2.5 py-1 rounded border border-zinc-700/60">
+                                    <span>成本級距：</span><span class="text-sky-300 font-semibold">高單價特規</span>
+                                </div>
+                            </div>
+                        </button>
+
+                        <!-- 樣片 4：PR 254 (延伸參考) -->
+                        <button type="button" onclick="selectSpecimen('pr254')" id="card-pr254" class="specimen-card group text-left rounded-2xl p-4 bg-zinc-800/40 border-2 border-zinc-700/80 transition-all hover:bg-zinc-800 focus:outline-none">
+                            <div class="flex justify-center mb-4">
+                                <div class="w-28 h-36 sm:w-32 sm:h-44 rounded-lg bg-zinc-100 p-1.5 shadow-lg relative">
+                                    <div class="swatch-base checkerboard-bg w-full h-full rounded overflow-hidden relative">
+                                        <!-- PR254：DPP 標準正紅 -->
+                                        <div class="drawdown-film absolute inset-x-1 top-1.5 bottom-1 rounded-t-3xl rounded-b-sm transition-all"
+                                             style="background: linear-gradient(180deg, rgba(208, 22, 42, 0.72) 0%, rgba(190, 18, 38, 0.68) 100%);">
+                                            <div class="drawdown-gloss absolute inset-0"></div>
+                                        </div>
+                                    </div>
+                                    <span class="absolute -top-2 -right-2 px-2 py-0.5 rounded bg-zinc-600 text-white text-[10px] font-bold shadow">DPP 正紅參考</span>
+                                </div>
+                            </div>
+                            <div class="text-center">
+                                <div class="text-base sm:text-lg font-bold text-zinc-200">PR 254 (參考)</div>
+                                <div class="text-xs text-zinc-400 font-medium mt-0.5">標準正紅 / 略偏藍相</div>
+                                <div class="mt-2.5 inline-flex items-center gap-1 text-[11px] text-zinc-400 bg-zinc-900/90 px-2.5 py-1 rounded border border-zinc-700/60">
+                                    <span>成本級距：</span><span class="text-emerald-300 font-semibold">中階高性能</span>
+                                </div>
+                            </div>
+                        </button>
+                    </div>
+
+                    <!-- 互動詳情說明面板 -->
+                    <div id="specimen-detail-box" class="mt-6 rounded-2xl bg-zinc-950/90 border border-zinc-800 p-5 sm:p-6 transition-all">
+                        <!-- 由 JS 動態渲染內容 -->
+                    </div>
+                </div>
+
+                <!-- 經濟遮蓋型 vs 高透明型 直接選型對照雙卡 -->
+                <div class="grid md:grid-cols-2 gap-6 mt-8">
+                    <!-- 經濟型 PR 166 -->
+                    <div class="rounded-2xl bg-gradient-to-br from-zinc-900 to-zinc-900/60 border border-amber-500/35 p-6 relative overflow-hidden">
+                        <div class="flex items-center justify-between gap-2 mb-3">
+                            <span class="px-3 py-1 rounded bg-amber-400/15 text-amber-300 text-xs font-semibold border border-amber-400/30">規格 A · 實色與遮蓋應用</span>
+                            <span class="text-xs text-zinc-400">遮蓋力：中高</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-white">經濟遮蓋型 PR 166</h3>
+                        <p class="text-sm text-zinc-300 mt-2 leading-relaxed">
+                            透過粒徑與結晶形態控制，呈現<strong>較高之遮蓋力</strong>與相對較低之採購單價。於無須透底光澤之實色塑膠射出件、不透明白底印刷或遮蓋型塗料體系中，可避免為非必要之透明度支付額外溢價。
+                        </p>
+                        <ul class="mt-4 space-y-2.5 text-sm text-zinc-200">
+                            <li class="flex items-start gap-2.5"><span class="text-amber-400 font-mono text-xs mt-1 shrink-0">[優勢]</span><span><strong>單位成本較具優勢：</strong>採購單價較高透明歐韓認證級低約 40%–50%，有助控制配方 CIU 增幅。</span></li>
+                            <li class="flex items-start gap-2.5"><span class="text-amber-400 font-mono text-xs mt-1 shrink-0">[適用]</span><span>中高單價食品級塑膠容器、歐美台玩具實色部件、軟質 PVC 製品、不透明遮蓋油墨及部分工程塑膠。</span></li>
+                            <li class="flex items-start gap-2.5"><span class="text-zinc-400 font-mono text-xs mt-1 shrink-0">[限制]</span><span>不適用於要求高透光光澤之鋁箔印刷或透明瓶體；食品與玩具應用進料時須檢核 ISO 787-28 低 PCB (&lt; 10 ppm) 報告。</span></li>
+                        </ul>
+                    </div>
+
+                    <!-- 高透明型 PR 166 -->
+                    <div class="rounded-2xl bg-gradient-to-br from-zinc-900 to-zinc-900/60 border border-sky-500/35 p-6 relative overflow-hidden">
+                        <div class="flex items-center justify-between gap-2 mb-3">
+                            <span class="px-3 py-1 rounded bg-sky-400/15 text-sky-300 text-xs font-semibold border border-sky-400/30">規格 B · 透明與高階油墨應用</span>
+                            <span class="text-xs text-zinc-400">透明度：高</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-white">高透明型 PR 166</h3>
+                        <p class="text-sm text-zinc-300 mt-2 leading-relaxed">
+                            粒徑分布極細且分散均勻，<strong>透明度與高光澤度最貼近傳統 PR 53:1</strong>，能還原清澈之黃光猩紅色相；受限於純化與粒徑控制工藝，<strong>單價顯著高於經濟遮蓋型</strong>。
+                        </p>
+                        <ul class="mt-4 space-y-2.5 text-sm text-zinc-200">
+                            <li class="flex items-start gap-2.5"><span class="text-sky-400 font-mono text-xs mt-1 shrink-0">[優勢]</span><span><strong>光學表現對標 PR 53:1：</strong>黑白格測試下透底清晰，適合鋁箔複合膜、金屬印鐵烘烤及高階多色疊印。</span></li>
+                            <li class="flex items-start gap-2.5"><span class="text-sky-400 font-mono text-xs mt-1 shrink-0">[適用]</span><span>出口歐德之食品接觸耐蒸煮軟包裝（Retort）、高光澤柔凹印與 UV 油墨、對色相清透度有嚴格規範之品牌專色。</span></li>
+                            <li class="flex items-start gap-2.5"><span class="text-zinc-400 font-mono text-xs mt-1 shrink-0">[限制]</span><span>單價處於高檔區間，僅建議配置於具備明確透明度規範或可承擔歐德食品合規溢價之高附加價值品項。</span></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 第三節：PR 166 的技術物性優勢與工程限制 -->
+        <section id="pros-cons" class="scroll-mt-32 py-14 sm:py-20 bg-slate-50 border-b border-slate-200">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="max-w-3xl">
+                    <span class="text-xs font-bold tracking-wider uppercase text-scarlet-600">03 / 技術特性與工程限制</span>
+                    <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-2">
+                        PR 166 物化優勢與導入前技術檢核項目
+                    </h2>
+                    <p class="text-slate-600 mt-3 leading-relaxed">
+                        <a href="/PR166" class="inline-product-link">PR 166</a> 屬於對稱型高分子量雙偶氮縮合顏料（分子量 794.47 g/mol），物化牢度較低分子量離子色澱 PR 53:1 顯著提升；但受分子結構與結晶行為影響，在特定加工與法規條件下亦存在明確技術邊界。
+                    </p>
+                </div>
+
+                <div class="grid lg:grid-cols-2 gap-8 mt-10">
+                    <!-- 左欄：四大技術與合規優勢 -->
+                    <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-6 sm:p-7">
+                        <div class="flex items-center gap-3 pb-4 border-b border-slate-100">
+                            <div class="w-10 h-10 rounded-xl bg-emerald-50 text-emerald-700 border border-emerald-200 flex items-center justify-center font-bold shrink-0">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/></svg>
+                            </div>
+                            <div>
+                                <h3 class="text-lg font-bold text-slate-900">技術與法規優勢</h3>
+                                <p class="text-xs text-slate-500">分子倍增與氫鍵結構帶來之合規與牢度表現</p>
+                            </div>
+                        </div>
+
+                        <div class="mt-5 space-y-5">
+                            <div class="flex gap-3.5">
+                                <span class="flex-shrink-0 w-6 h-6 rounded-md bg-slate-900 text-white text-xs font-bold flex items-center justify-center mt-0.5">1</span>
+                                <div>
+                                    <h4 class="font-bold text-slate-900 text-sm sm:text-base">同步滿足無鋇、非 CMR 與非 PFAS 架構</h4>
+                                    <p class="text-sm text-slate-600 mt-1 leading-relaxed">分子不含重金屬鋇且非歐盟統一分類致癌物；同時不含氟原子，可避免含雙 -CF₃ 基團之 <a href="/PR242" class="inline-product-link">PR 242</a> 觸及歐盟新玩具法與 PPWR（食品包裝總氟 ≤ 50 mg/kg）之 PFAS 限制。</p>
+                                </div>
+                            </div>
+
+                            <div class="flex gap-3.5">
+                                <span class="flex-shrink-0 w-6 h-6 rounded-md bg-slate-900 text-white text-xs font-bold flex items-center justify-center mt-0.5">2</span>
+                                <div>
+                                    <h4 class="font-bold text-slate-900 text-sm sm:text-base">單組分還原純正黃光猩紅色相</h4>
+                                    <p class="text-sm text-slate-600 mt-1 leading-relaxed">平價無鋇鈣色澱（PR 57:1、PR 48:2）色光偏藍，須混拼黃或橙色顏料，易引發同色異譜與批次分散色差。PR 166 得以單一色料精準對標 PR 53:1 暖紅區間。</p>
+                                </div>
+                            </div>
+
+                            <div class="flex gap-3.5">
+                                <span class="flex-shrink-0 w-6 h-6 rounded-md bg-slate-900 text-white text-xs font-bold flex items-center justify-center mt-0.5">3</span>
+                                <div>
+                                    <h4 class="font-bold text-slate-900 text-sm sm:text-base">耐熱、耐光與抗遷移牢度顯著提升</h4>
+                                    <div class="grid grid-cols-3 gap-2 mt-2 text-center">
+                                        <div class="bg-slate-50 rounded-lg p-2 border border-slate-200">
+                                            <div class="text-[11px] text-slate-500">HDPE 耐熱</div>
+                                            <div class="font-extrabold text-slate-900 text-sm">300°C</div>
+                                        </div>
+                                        <div class="bg-slate-50 rounded-lg p-2 border border-slate-200">
+                                            <div class="text-[11px] text-slate-500">沖淡耐光</div>
+                                            <div class="font-extrabold text-slate-900 text-sm">7–8 級</div>
+                                            <div class="text-[10px] text-slate-500">PR 53:1 為 2–3 級</div>
+                                        </div>
+                                        <div class="bg-slate-50 rounded-lg p-2 border border-slate-200">
+                                            <div class="text-[11px] text-slate-500">軟 PVC 遷移</div>
+                                            <div class="font-extrabold text-slate-900 text-sm">5 級</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="flex gap-3.5">
+                                <span class="flex-shrink-0 w-6 h-6 rounded-md bg-slate-900 text-white text-xs font-bold flex items-center justify-center mt-0.5">4</span>
+                                <div>
+                                    <h4 class="font-bold text-slate-900 text-sm sm:text-base">廣泛相容於蒸煮油墨、原液紡絲與多元樹脂</h4>
+                                    <p class="text-sm text-slate-600 mt-1 leading-relaxed">耐酸、鹼、水及醇類普遍達 4.5–5 級，適用 200°C 高溫蒸煮殺菌（Retort）與金屬印鐵烘烤；亦適用於 PP、PET、PA 原液紡絲及軟質 PVC。</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 右欄：四大工程與合規限制 -->
+                    <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-6 sm:p-7">
+                        <div class="flex items-center gap-3 pb-4 border-b border-slate-100">
+                            <div class="w-10 h-10 rounded-xl bg-amber-50 text-amber-700 border border-amber-200 flex items-center justify-center font-bold shrink-0">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"/></svg>
+                            </div>
+                            <div>
+                                <h3 class="text-lg font-bold text-slate-900">工程與合規限制（導入前檢核項目）</h3>
+                                <p class="text-xs text-slate-500">選型與驗證階段須納入評估之物理及法規邊界</p>
+                            </div>
+                        </div>
+
+                        <div class="mt-5 space-y-5">
+                            <div class="flex gap-3.5">
+                                <span class="flex-shrink-0 w-6 h-6 rounded-md bg-amber-600 text-white text-xs font-bold flex items-center justify-center mt-0.5">1</span>
+                                <div>
+                                    <h4 class="font-bold text-slate-900 text-sm sm:text-base">HDPE 射出成型具高翹曲傾向 (High Warpage)</h4>
+                                    <p class="text-sm text-slate-600 mt-1 leading-relaxed">與低翹曲之 PR 53:1 相異，PR 166 易於半結晶聚烯烴中作為成核劑影響各向異性收縮。<strong>不建議用於大型物流周轉箱、扁平盒蓋或精密防盜瓶蓋</strong>，導入前須進行實模尺寸驗證。</p>
+                                </div>
+                            </div>
+
+                            <div class="flex gap-3.5">
+                                <span class="flex-shrink-0 w-6 h-6 rounded-md bg-amber-600 text-white text-xs font-bold flex items-center justify-center mt-0.5">2</span>
+                                <div>
+                                    <h4 class="font-bold text-slate-900 text-sm sm:text-base">分子含共價氯 17.85%：受電子業無鹵標準制約</h4>
+                                    <p class="text-sm text-slate-600 mt-1 leading-relaxed">依 IEC 61249-2-21 無鹵規範（氯 ≤ 900 ppm），PR 166 於塑膠成品中之理論添加上限僅為 <strong>0.504%</strong>，不適用於高濃度深紅色之無鹵電子外殼、連接器或線材。</p>
+                                </div>
+                            </div>
+
+                            <div class="flex gap-3.5">
+                                <span class="flex-shrink-0 w-6 h-6 rounded-md bg-amber-600 text-white text-xs font-bold flex items-center justify-center mt-0.5">3</span>
+                                <div>
+                                    <h4 class="font-bold text-slate-900 text-sm sm:text-base">長期戶外耐候有限 &amp; 須控管微量 iPCBs</h4>
+                                    <p class="text-sm text-slate-600 mt-1 leading-relaxed">HDPE 暴露 3,000 小時之耐候評級為 3–4 級（沖淡色更低），不適用長期戶外暴曬產品。另因二氯苯胺縮合製程特性，進料驗收應檢附 <strong>ISO 787-28 檢測總 PCB &lt; 10 ppm</strong> 報告。</p>
+                                </div>
+                            </div>
+
+                            <div class="flex gap-3.5">
+                                <span class="flex-shrink-0 w-6 h-6 rounded-md bg-amber-600 text-white text-xs font-bold flex items-center justify-center mt-0.5">4</span>
+                                <div>
+                                    <h4 class="font-bold text-slate-900 text-sm sm:text-base">美國 FDA 21 CFR § 178.3297(e) 未直接列名</h4>
+                                    <p class="text-sm text-slate-600 mt-1 leading-relaxed">查核現行美國聯邦法典正文，PR 166 與 PR 53:1 <strong>均未表列於 § 178.3297(e)</strong>（原請願書已於 1996 年撤回）。銷美食品接觸產品須向製造商確認專屬 FCN 核准或完成無遷移舉證建檔。</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 第四節：適用邊界評估 — 適用條件與不建議取代情境 -->
+        <section id="decision-guide" class="scroll-mt-32 py-14 sm:py-20 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-3xl mx-auto">
+                    <span class="text-xs font-bold tracking-wider uppercase text-scarlet-600">04 / 適用邊界評估</span>
+                    <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-2">
+                        PR 166 適用導入條件與不建議直接取代之情境
+                    </h2>
+                    <p class="text-slate-600 mt-3 text-sm sm:text-base">
+                        實務替代決策取決於「法規強制性」、「物性不可替代性」以及「顏料價差占成品毛利之權重」三項交集。
+                    </p>
+                </div>
+
+                <!-- 雙欄決策總覽 -->
+                <div class="grid lg:grid-cols-2 gap-6 mt-10">
+                    <!-- 適合用 -->
+                    <div class="rounded-3xl border border-emerald-200 bg-emerald-50/30 p-6 sm:p-7">
+                        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-emerald-700 text-white text-xs font-bold mb-4">
+                            適用導入 PR 166 之四類條件
+                        </div>
+                        <div class="space-y-4">
+                            <div class="bg-white rounded-2xl p-4 border border-emerald-100 shadow-sm">
+                                <div class="flex items-start justify-between gap-2">
+                                    <h3 class="font-bold text-slate-900 text-sm sm:text-base">1. 出口歐盟／德語區／中國之食品接觸油墨與耐蒸煮包裝</h3>
+                                    <span class="shrink-0 px-2 py-0.5 rounded bg-sky-100 text-sky-800 text-[11px] font-semibold">建議：高透明型</span>
+                                </div>
+                                <p class="text-xs sm:text-sm text-slate-600 mt-1.5 leading-relaxed">
+                                    列名德國 21st BedGgstV 表 1 第 487 號、瑞士條例及中國 GB 9685，且具備 200°C 耐蒸煮殺菌與印鐵烘烤穩定性，符合平價鈣色澱無法滿足之耐性門檻。
+                                </p>
+                            </div>
+
+                            <div class="bg-white rounded-2xl p-4 border border-emerald-100 shadow-sm">
+                                <div class="flex items-start justify-between gap-2">
+                                    <h3 class="font-bold text-slate-900 text-sm sm:text-base">2. 出口歐美台之中高單價玩具、嬰童用品與食品容器</h3>
+                                    <span class="shrink-0 px-2 py-0.5 rounded bg-amber-100 text-amber-800 text-[11px] font-semibold">建議：經濟遮蓋型</span>
+                                </div>
+                                <p class="text-xs sm:text-sm text-slate-600 mt-1.5 leading-relaxed">
+                                    同步滿足 ASTM/CNS 酸溶鋇、歐盟 CMR 2 及無 PFAS 要求。於淺至中度著色（≤ 0.2%）條件下，顏料增量成本約占單件毛利 <strong>0.1%–2.1%</strong>，合規效益大於成本增幅。
+                                </p>
+                            </div>
+
+                            <div class="bg-white rounded-2xl p-4 border border-emerald-100 shadow-sm">
+                                <div class="flex items-start justify-between gap-2">
+                                    <h3 class="font-bold text-slate-900 text-sm sm:text-base">3. 軟質 PVC 抗遷移製品、高溫原液紡絲與耐光升級件</h3>
+                                    <span class="shrink-0 px-2 py-0.5 rounded bg-amber-100 text-amber-800 text-[11px] font-semibold">建議：經濟遮蓋型</span>
+                                </div>
+                                <p class="text-xs sm:text-sm text-slate-600 mt-1.5 leading-relaxed">
+                                    具軟質 PVC 5 級抗遷移（避開 <a href="/PR170" class="inline-product-link">PR 170</a> 低濃度噴霜風險）、7–8 級耐光與 300°C 耐熱表現，適用於合成革、軟管、線纜護套及 PP/PET/PA 原液紡絲。
+                                </p>
+                            </div>
+
+                            <div class="bg-white rounded-2xl p-4 border border-emerald-100 shadow-sm">
+                                <div class="flex items-start justify-between gap-2">
+                                    <h3 class="font-bold text-slate-900 text-sm sm:text-base">4. 規範單組分純淨暖猩紅之品牌專色系統</h3>
+                                    <span class="shrink-0 px-2 py-0.5 rounded bg-slate-100 text-slate-700 text-[11px] font-semibold">依底材擇定規格</span>
+                                </div>
+                                <p class="text-xs sm:text-sm text-slate-600 mt-1.5 leading-relaxed">
+                                    針對無法接受多組分拼色引發之同色異譜或批次色差之品牌專色，單組分 <a href="/PR166" class="inline-product-link">PR 166</a> 可提供穩定之黃光猩紅色光重現性。
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 不適合用 -->
+                    <div class="rounded-3xl border border-slate-200 bg-slate-50 p-6 sm:p-7">
+                        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-slate-800 text-white text-xs font-bold mb-4">
+                            受成本或技術限制、不建議直接取代之情境
+                        </div>
+                        <div class="space-y-4">
+                            <div class="bg-white rounded-2xl p-4 border border-slate-200 shadow-sm">
+                                <div class="flex items-start justify-between gap-2">
+                                    <h3 class="font-bold text-slate-900 text-sm sm:text-base">1. 大宗高濃縮色母粒 (30%) 與一般非蒸煮包裝油墨 (14%)</h3>
+                                    <span class="shrink-0 px-2 py-0.5 rounded bg-rose-100 text-rose-700 text-[11px] font-semibold">成本受阻</span>
+                                </div>
+                                <p class="text-xs sm:text-sm text-slate-600 mt-1.5 leading-relaxed">
+                                    單價倍率疊加 HDPE 等色深須多添加 21.2% 劑量，CIU 達 7.2–14.3 倍，模型推估毛利侵蝕達 <strong>453%–3,066%</strong>。
+                                    <span class="block mt-1 text-slate-800 font-medium">建議替代方向：PR 48:2 + <a href="/PY191" class="inline-product-link">PY 191</a> (1.44x) 或 PR 57:1 + <a href="/PO64" class="inline-product-link">PO 64</a> (1.92x)。</span>
+                                </p>
+                            </div>
+
+                            <div class="bg-white rounded-2xl p-4 border border-slate-200 shadow-sm">
+                                <div class="flex items-start justify-between gap-2">
+                                    <h3 class="font-bold text-slate-900 text-sm sm:text-base">2. 低單價深色一次性包材 (≥ 1% 添加) 與薄利通用日用件</h3>
+                                    <span class="shrink-0 px-2 py-0.5 rounded bg-rose-100 text-rose-700 text-[11px] font-semibold">經濟性不足</span>
+                                </div>
+                                <p class="text-xs sm:text-sm text-slate-600 mt-1.5 leading-relaxed">
+                                    以 10g 深紅一次性 PP 杯蓋為例，直接切換將侵蝕 <strong>108%–233% 毛利</strong>；於非敏感市場中亦屬過度設計（Over-engineering）。
+                                    <span class="block mt-1 text-slate-800 font-medium">建議替代方向：PR 48:3 鍶鹽 (1.47x) 或 <a href="/PR254" class="inline-product-link">PR 254</a> 調色 (3.25x)。</span>
+                                </p>
+                            </div>
+
+                            <div class="bg-white rounded-2xl p-4 border border-slate-200 shadow-sm">
+                                <div class="flex items-start justify-between gap-2">
+                                    <h3 class="font-bold text-slate-900 text-sm sm:text-base">3. 大型或精密 HDPE 射出成型件（周轉箱、防盜瓶蓋）</h3>
+                                    <span class="shrink-0 px-2 py-0.5 rounded bg-amber-100 text-amber-800 text-[11px] font-semibold">高翹曲受阻</span>
+                                </div>
+                                <p class="text-xs sm:text-sm text-slate-600 mt-1.5 leading-relaxed">
+                                    PR 166 高翹曲特性易引發尺寸公差超標與額外修模成本。
+                                    <span class="block mt-1 text-slate-800 font-medium">建議替代方向：高規件選低翹曲無鹵 PR 255；經濟件選低翹曲 PR 48:3 或 PR 48:2 拼色。</span>
+                                </p>
+                            </div>
+
+                            <div class="bg-white rounded-2xl p-4 border border-slate-200 shadow-sm">
+                                <div class="flex items-start justify-between gap-2">
+                                    <h3 class="font-bold text-slate-900 text-sm sm:text-base">4. 無鹵電子外殼 (&gt; 0.5% 添加)、長期戶外件、銷美 FDA 直列件</h3>
+                                    <span class="shrink-0 px-2 py-0.5 rounded bg-amber-100 text-amber-800 text-[11px] font-semibold">物性/法規受阻</span>
+                                </div>
+                                <p class="text-xs sm:text-sm text-slate-600 mt-1.5 leading-relaxed">
+                                    受限於共價氯 17.85%、耐候 3–4 級及未直接列名 FDA § 178.3297(e)。
+                                    <span class="block mt-1 text-slate-800 font-medium">建議替代方向：無鹵選 <a href="/PR170" class="inline-product-link">PR 170</a> / <a href="/Pigmentred176" class="inline-product-link">PR 176</a> / PR 255；戶外件及銷美 FDA 建議優先評估 <a href="/PR254" class="inline-product-link">PR 254</a>（直接列名且 CIU 低於 PR 166 一半）。</span>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 第五節：互動選型評估工具（條件判定 + 單位毛利試算） -->
+        <section id="calculator" class="scroll-mt-32 py-14 sm:py-20 bg-slate-100 border-y border-slate-200">
+            <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-2xl mx-auto">
+                    <span class="text-xs font-bold tracking-wider uppercase text-scarlet-600">05 / 選型評估與成本試算工具</span>
+                    <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-2">
+                        應用條件判定與單位毛利敏感度試算
+                    </h2>
+                    <p class="text-slate-600 mt-2 text-sm sm:text-base">
+                        依據「單件毛利侵蝕 ≤ 3%」之產業財務篩選基準，量化評估不同規格導入之可行性。
+                    </p>
+                </div>
+
+                <!-- 工具切換頁籤 -->
+                <div class="flex justify-center mt-8">
+                    <div class="inline-flex p-1.5 rounded-2xl bg-white border border-slate-200 shadow-sm">
+                        <button type="button" id="tool-tab-quiz" onclick="switchToolTab('quiz')" class="px-5 py-2.5 rounded-xl text-sm font-bold bg-slate-900 text-white transition">
+                            應用條件快速判定
+                        </button>
+                        <button type="button" id="tool-tab-calc" onclick="switchToolTab('calc')" class="px-5 py-2.5 rounded-xl text-sm font-bold text-slate-600 hover:text-slate-900 transition">
+                            單位毛利敏感度試算
+                        </button>
+                    </div>
+                </div>
+
+                <!-- 面板 A：應用條件快速判定 -->
+                <div id="panel-quiz" class="tab-panel mt-6 bg-white rounded-3xl border border-slate-200 shadow-sm p-6 sm:p-8">
+                    <p class="text-sm font-bold text-slate-700 mb-3">選擇對應之終端應用條件：</p>
+                    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-3" id="scenario-buttons">
+                        <button type="button" onclick="showScenario('food_ink', this)" class="sc-btn text-left p-4 rounded-2xl border-2 border-scarlet-500 bg-scarlet-50/50 transition">
+                            <div class="font-bold text-slate-900 text-sm">出口歐德食品油墨 / 蒸煮袋</div>
+                            <div class="text-xs text-slate-500 mt-1">高透明光澤、耐 200°C 蒸煮</div>
+                        </button>
+                        <button type="button" onclick="showScenario('toy_box', this)" class="sc-btn text-left p-4 rounded-2xl border border-slate-200 hover:border-slate-400 transition">
+                            <div class="font-bold text-slate-900 text-sm">中高單價玩具 / 食品容器</div>
+                            <div class="text-xs text-slate-500 mt-1">淺至中色、出口歐美台市場</div>
+                        </button>
+                        <button type="button" onclick="showScenario('pvc_fiber', this)" class="sc-btn text-left p-4 rounded-2xl border border-slate-200 hover:border-slate-400 transition">
+                            <div class="font-bold text-slate-900 text-sm">軟質 PVC 製品 / 高溫原液紡絲</div>
+                            <div class="text-xs text-slate-500 mt-1">要求 5 級抗遷移、耐光 7–8 級</div>
+                        </button>
+                        <button type="button" onclick="showScenario('hdpe_large', this)" class="sc-btn text-left p-4 rounded-2xl border border-slate-200 hover:border-slate-400 transition">
+                            <div class="font-bold text-slate-900 text-sm">大型 HDPE 周轉箱 / 精密瓶蓋</div>
+                            <div class="text-xs text-slate-500 mt-1">對尺寸收縮與翹曲高度敏感</div>
+                        </button>
+                        <button type="button" onclick="showScenario('us_fda_outdoor', this)" class="sc-btn text-left p-4 rounded-2xl border border-slate-200 hover:border-slate-400 transition">
+                            <div class="font-bold text-slate-900 text-sm">銷美 FDA 容器 / 長期戶外塑膠</div>
+                            <div class="text-xs text-slate-500 mt-1">須 21 CFR 178.3297 或高耐候</div>
+                        </button>
+                        <button type="button" onclick="showScenario('mass_cheap', this)" class="sc-btn text-left p-4 rounded-2xl border border-slate-200 hover:border-slate-400 transition">
+                            <div class="font-bold text-slate-900 text-sm">大宗色母粒 / 深色一次性杯蓋</div>
+                            <div class="text-xs text-slate-500 mt-1">高添加量、薄利價格敏感型</div>
+                        </button>
+                    </div>
+
+                    <!-- 診斷結果輸出區 -->
+                    <div id="scenario-result" class="mt-6 rounded-2xl p-5 sm:p-6 border bg-slate-50 transition-all">
+                        <!-- JS 動態填充 -->
+                    </div>
+                </div>
+
+                <!-- 面板 B：單位毛利敏感度試算 -->
+                <div id="panel-calc" class="tab-panel hidden mt-6 bg-white rounded-3xl border border-slate-200 shadow-sm p-6 sm:p-8">
+                    <div class="grid md:grid-cols-12 gap-8">
+                        <!-- 左側輸入參數 -->
+                        <div class="md:col-span-7 space-y-4">
+                            <div class="flex flex-wrap items-center justify-between gap-2 pb-2 border-b border-slate-100">
+                                <span class="text-sm font-bold text-slate-800">輸入成品參數（或載入基準情境）</span>
+                                <div class="flex flex-wrap gap-1.5">
+                                    <button type="button" onclick="loadPreset('container')" class="px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-slate-200 text-xs font-semibold text-slate-700 transition">80g 食品容器</button>
+                                    <button type="button" onclick="loadPreset('toy')" class="px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-slate-200 text-xs font-semibold text-slate-700 transition">50g 兒童玩具</button>
+                                    <button type="button" onclick="loadPreset('lid')" class="px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-slate-200 text-xs font-semibold text-slate-700 transition">10g 一次性杯蓋</button>
+                                </div>
+                            </div>
+
+                            <!-- 選擇 PR 166 規格 -->
+                            <div>
+                                <span class="block text-xs font-bold text-slate-600 mb-1.5">評估規格等級</span>
+                                <div class="grid grid-cols-2 gap-3">
+                                    <label class="cursor-pointer">
+                                        <input type="radio" name="grade" value="31" checked onchange="calculateCIU()" class="peer sr-only">
+                                        <div class="p-3 rounded-xl border-2 border-slate-200 peer-checked:border-amber-500 peer-checked:bg-amber-50/40 transition">
+                                            <div class="text-sm font-bold text-slate-900">經濟遮蓋型 PR 166</div>
+                                            <div class="text-xs text-slate-500 mt-0.5">參考基準 ~$31 / kg</div>
+                                        </div>
+                                    </label>
+                                    <label class="cursor-pointer">
+                                        <input type="radio" name="grade" value="62" onchange="calculateCIU()" class="peer sr-only">
+                                        <div class="p-3 rounded-xl border-2 border-slate-200 peer-checked:border-sky-500 peer-checked:bg-sky-50/40 transition">
+                                            <div class="text-sm font-bold text-slate-900">高透明認證型 PR 166</div>
+                                            <div class="text-xs text-slate-500 mt-0.5">參考基準 ~$62 / kg</div>
+                                        </div>
+                                    </label>
+                                </div>
+                            </div>
+
+                            <div class="grid grid-cols-2 gap-4">
+                                <div>
+                                    <label for="calc-weight" class="block text-xs font-bold text-slate-600 mb-1">單件成品重量 (g)</label>
+                                    <input id="calc-weight" type="number" min="1" step="1" value="80" oninput="calculateCIU()" class="hs-guide-input w-full px-3.5 py-2.5 border border-slate-300 outline-none text-sm font-semibold">
+                                </div>
+                                <div>
+                                    <label for="calc-dosage" class="block text-xs font-bold text-slate-600 mb-1">原 PR 53:1 添加量 (%)</label>
+                                    <input id="calc-dosage" type="number" min="0.01" max="40" step="0.01" value="0.165" oninput="calculateCIU()" class="hs-guide-input w-full px-3.5 py-2.5 border border-slate-300 outline-none text-sm font-semibold">
+                                    <span class="text-[11px] text-slate-400">已計入 +21.2% 等色深著色力補償</span>
+                                </div>
+                                <div>
+                                    <label for="calc-price" class="block text-xs font-bold text-slate-600 mb-1">成品出廠單價 (USD)</label>
+                                    <input id="calc-price" type="number" min="0.005" step="0.01" value="1.50" oninput="calculateCIU()" class="hs-guide-input w-full px-3.5 py-2.5 border border-slate-300 outline-none text-sm font-semibold">
+                                </div>
+                                <div>
+                                    <label for="calc-margin" class="block text-xs font-bold text-slate-600 mb-1">原有毛利率 (%)</label>
+                                    <input id="calc-margin" type="number" min="1" max="90" step="1" value="30" oninput="calculateCIU()" class="hs-guide-input w-full px-3.5 py-2.5 border border-slate-300 outline-none text-sm font-semibold">
+                                </div>
+                            </div>
+                            <p class="text-[11px] text-slate-400 leading-relaxed">
+                                * 模型假設：基準 PR 53:1 亞洲主流工業價 $5.25/kg，依 DIN 53235 於 HDPE 達 SD 1/3 標準深度之用量比為 2.00 / 1.65 (1.212x)。實際成本依合約採購價與配方添加比為準。
+                            </p>
+                        </div>
+
+                        <!-- 右側即時試算結果 -->
+                        <div class="md:col-span-5 flex flex-col justify-between rounded-2xl bg-slate-900 text-white p-6">
+                            <div>
+                                <div class="text-xs font-bold uppercase tracking-wider text-slate-400">試算輸出結果</div>
+                                <div class="mt-4 space-y-3.5">
+                                    <div class="flex justify-between items-baseline border-b border-slate-800 pb-2.5">
+                                        <span class="text-xs text-slate-300">單件顏料增量成本</span>
+                                        <span id="out-delta-cost" class="text-lg font-extrabold text-white">$0.0042</span>
+                                    </div>
+                                    <div class="flex justify-between items-baseline border-b border-slate-800 pb-2.5">
+                                        <span class="text-xs text-slate-300">占成品出廠價比例</span>
+                                        <span id="out-price-pct" class="text-lg font-extrabold text-slate-100">0.28%</span>
+                                    </div>
+                                    <div class="flex justify-between items-baseline">
+                                        <span class="text-xs text-slate-300">占原有毛利侵蝕率</span>
+                                        <span id="out-margin-pct" class="text-2xl font-extrabold text-emerald-400">0.94%</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div id="calc-verdict-box" class="mt-6 p-4 rounded-xl bg-emerald-500/15 border border-emerald-500/40">
+                                <div id="calc-verdict-title" class="text-sm font-bold text-emerald-300">判定：具導入經濟性</div>
+                                <p id="calc-verdict-desc" class="text-xs text-slate-200 mt-1 leading-relaxed">
+                                    毛利影響低於 3% 篩選門檻，具備直接切換之財務可行性。
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 第六節：2026-2027 實務切換程序 & 技術資料申請 -->
+        <section class="py-14 sm:py-20 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid lg:grid-cols-12 gap-10 items-start">
+                    <!-- 左側：實務行動清單 -->
+                    <div class="lg:col-span-7">
+                        <span class="text-xs font-bold tracking-wider uppercase text-scarlet-600">06 / 導入驗證程序</span>
+                        <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-2">
+                            2026–2027 合規切換檢核步驟
+                        </h2>
+                        <div class="mt-6 space-y-4">
+                            <div class="flex gap-4 p-4 rounded-2xl bg-slate-50 border border-slate-200/80">
+                                <div class="w-9 h-9 rounded-xl bg-slate-900 text-white font-extrabold flex items-center justify-center shrink-0 text-sm">01</div>
+                                <div>
+                                    <h3 class="font-bold text-slate-900 text-sm sm:text-base">盤點 PR 53:1 料號曝險分級</h3>
+                                    <p class="text-xs sm:text-sm text-slate-600 mt-1 leading-relaxed">依出口歐德食品接觸、歐美台玩具、銷美 FDA 與一般工業內銷進行配方分流，優先安排 2026 年底前須完成切換之高曝險料號，並確認德國條例 2026/12/31 前投放市場庫存之過渡規範。</p>
+                                </div>
+                            </div>
+                            <div class="flex gap-4 p-4 rounded-2xl bg-slate-50 border border-slate-200/80">
+                                <div class="w-9 h-9 rounded-xl bg-slate-900 text-white font-extrabold flex items-center justify-center shrink-0 text-sm">02</div>
+                                <div>
+                                    <h3 class="font-bold text-slate-900 text-sm sm:text-base">依光學與合規等級區分雙規格採購</h3>
+                                    <p class="text-xs sm:text-sm text-slate-600 mt-1 leading-relaxed">僅對具高透明度需求之鋁箔蒸煮油墨與德規直接食品接觸應用配置高透明認證級 PR 166；其餘實色塑膠與工業升級品項則優先評估經濟遮蓋型 PR 166，以平衡採購成本。</p>
+                                </div>
+                            </div>
+                            <div class="flex gap-4 p-4 rounded-2xl bg-slate-50 border border-slate-200/80">
+                                <div class="w-9 h-9 rounded-xl bg-slate-900 text-white font-extrabold flex items-center justify-center shrink-0 text-sm">03</div>
+                                <div>
+                                    <h3 class="font-bold text-slate-900 text-sm sm:text-base">設定財務門檻以分流階梯替代方案</h3>
+                                    <p class="text-xs sm:text-sm text-slate-600 mt-1 leading-relaxed">針對毛利侵蝕超過 10% 之色母粒、一般包裝油墨與薄利包材，建議直接轉向評估 <a href="/PR254" class="inline-product-link">PR 254</a> 調色或無鋇鈣/鍶色澱拼色體系，縮短無效打樣週期。</p>
+                                </div>
+                            </div>
+                            <div class="flex gap-4 p-4 rounded-2xl bg-slate-50 border border-slate-200/80">
+                                <div class="w-9 h-9 rounded-xl bg-slate-900 text-white font-extrabold flex items-center justify-center shrink-0 text-sm">04</div>
+                                <div>
+                                    <h3 class="font-bold text-slate-900 text-sm sm:text-base">量產前執行三項技術驗證</h3>
+                                    <p class="text-xs sm:text-sm text-slate-600 mt-1 leading-relaxed">(1) HDPE 實模收縮率與翹曲測試；(2) 核對 ISO 787-28 低 PCB (&lt; 10 ppm) 報告及目標市場 DoC / 美國專屬 FCN 文件；(3) 涉及無鹵規範之電子件核算總氯負荷，確保添加量低於 0.50% 上限。</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 右側：技術資料與樣品申請卡片 -->
+                    <div class="lg:col-span-5">
+                        <div class="rounded-3xl bg-slate-900 text-white p-6 sm:p-8 shadow-lg border border-slate-800 relative overflow-hidden">
+                            <span class="inline-block px-3 py-1 rounded bg-slate-800 border border-slate-700 text-slate-200 text-xs font-semibold tracking-wide">華翔興業 · 應用工程支援</span>
+                            <h3 class="text-xl sm:text-2xl font-bold mt-4 leading-snug">
+                                技術資料與實驗室樣品申請
+                            </h3>
+                            <p class="text-sm text-slate-300 mt-3 leading-relaxed">
+                                請提供您現行使用之基材樹脂或油墨體系、加工溫度、目標法規轄區及透明度要求，<strong>華翔興業技術團隊</strong>將提供對應規格之 PR 166 實驗室測試樣品與技術文件（TDS、低 PCB 檢測報告及合規說明）。若經評估屬成本或翹曲受限應用，亦可同步提供其他無鋇替代色號參考。
+                            </p>
+
+                            <div class="mt-6 space-y-3">
+                                <button type="button" onclick="openSampleModal()" class="w-full py-3.5 px-5 rounded-xl bg-scarlet-600 hover:bg-scarlet-700 text-white font-semibold text-sm sm:text-base transition flex items-center justify-center gap-2">
+                                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"/></svg>
+                                    申請 PR 166 規格樣品與 TDS
+                                </button>
+                                <button type="button" onclick="copySummaryBrief()" class="w-full py-3 px-5 rounded-xl bg-slate-800 hover:bg-slate-700 border border-slate-700 text-slate-200 font-medium text-xs sm:text-sm transition flex items-center justify-center gap-2">
+                                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 5H6a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2v-1M8 5a2 2 0 002 2h2a2 2 0 002-2M8 5a2 2 0 012-2h2a2 2 0 012 2m0 0h2a2 2 0 012 2v3m2 4H10m0 0l3-3m-3 3l3 3"/></svg>
+                                    複製技術評估摘要（純文字）
+                                </button>
+                                <div class="grid grid-cols-2 gap-2.5 pt-1">
+                                    <a href="/PR166" class="py-2.5 px-3 rounded-xl bg-white/5 hover:bg-white/10 border border-slate-700 text-center text-xs font-semibold transition" style="color:#e2e8f0;text-decoration:none;">
+                                        PR 166 物性與結構頁 →
+                                    </a>
+                                    <a href="/contact?type=replace&product=PR166" class="py-2.5 px-3 rounded-xl bg-white/5 hover:bg-white/10 border border-slate-700 text-center text-xs font-semibold transition" style="color:#7dd3fc;text-decoration:none;">
+                                        前往聯絡表單諮詢 →
+                                    </a>
+                                </div>
+                            </div>
+
+                            <div class="mt-6 pt-5 border-t border-slate-800 grid grid-cols-2 gap-3 text-xs text-slate-400">
+                                <div>
+                                    <div class="text-slate-200 font-semibold">可申請對照規格</div>
+                                    <div>經濟遮蓋型 / 高透明型</div>
+                                </div>
+                                <div>
+                                    <div class="text-slate-200 font-semibold">檢附技術文件</div>
+                                    <div>TDS / ISO 787-28 / 法規摘要</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 相關產品與延伸閱讀 -->
+                <div class="mt-14 pt-10 border-t border-slate-200">
+                    <h2 class="text-xl font-extrabold text-slate-900 mb-5">相關產品與延伸閱讀</h2>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                        <a href="/PR166" class="hs-card p-5 block" style="text-decoration:none;">
+                            <span class="text-xs font-mono text-scarlet-600 font-bold">PRODUCT SPEC</span>
+                            <h3 class="text-base font-bold text-slate-900 mt-1 mb-1">顏料紅 166 (PR166)</h3>
+                            <p class="text-xs text-slate-500 m-0 leading-relaxed">完整物性參數、應用樹脂建議與 2D 化學分子結構圖 →</p>
+                        </a>
+                        <a href="/PR254" class="hs-card p-5 block" style="text-decoration:none;">
+                            <span class="text-xs font-mono text-sky-600 font-bold">BENCHMARK</span>
+                            <h3 class="text-base font-bold text-slate-900 mt-1 mb-1">顏料紅 254 (PR254)</h3>
+                            <p class="text-xs text-slate-500 m-0 leading-relaxed">DPP 正紅，8 級戶外耐候與美國 FDA § 178.3297(e) 參考 →</p>
+                        </a>
+                        <a href="/red-pigment-guide" class="hs-card p-5 block" style="text-decoration:none;">
+                            <span class="text-xs font-mono text-emerald-600 font-bold">COLOR GUIDE</span>
+                            <h3 class="text-base font-bold text-slate-900 mt-1 mb-1">紅色有機顏料選型指南</h3>
+                            <p class="text-xs text-slate-500 m-0 leading-relaxed">PR122, PR144, PR149, PR166, PR168, PR254 等 13 款比較 →</p>
+                        </a>
+                        <a href="/pfas-regulation-pigment" class="hs-card p-5 block" style="text-decoration:none;">
+                            <span class="text-xs font-mono text-amber-600 font-bold">REGULATION</span>
+                            <h3 class="text-base font-bold text-slate-900 mt-1 mb-1">PFAS 顏料替代攻略</h3>
+                            <p class="text-xs text-slate-500 m-0 leading-relaxed">PY154、PY128、PR242 無氟合規解決方案與法規解析 →</p>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 法律與技術免責聲明 -->
+                <aside class="hs-disclaimer-box !mt-10 !mb-0" aria-label="法律與技術免責聲明">
+                    <strong>法律與技術免責聲明：</strong>本頁所載之法規時程與標準解析（含歐盟 CLP (EU) 2025/1222、德國 21st BedGgstV、歐盟玩具法 (EU) 2025/2509、美國 FDA 21 CFR § 178.3297、中國 GB 9685 及台灣 CNS 4797-2 等）、顏料物化牢度數據與單位使用成本（CIU）試算模型，均屬公開法規文件、業界測試基準與估算參考值，僅供配方研發與前期選型評估之用，不構成法律意見、規格保證或自動合規認證。實際著色力、翹曲行為、總 PCB 殘留量與法規適格性會因特定供應商牌號、批次純度、樹脂配方及加工條件而異；正式量產前請務必索取對應批次之檢驗報告（COA）、安全資料表（SDS）、合規聲明（DoC）並完成終端基材實測與第三方遷移驗證。
+                </aside>
+            </div>
+        </section>
+    </main>
+
+    <!-- 全站統一頁尾 -->
+    <custom-footer></custom-footer>
+
+    <!-- 索取樣品互動視窗（串接 Formspree 並含個資法告知） -->
+    <div id="sample-modal" class="fixed inset-0 z-[1050] hidden items-center justify-center bg-slate-950/70 backdrop-blur-sm p-4" role="dialog" aria-modal="true" aria-labelledby="sample-modal-title">
+        <div class="bg-white rounded-3xl max-w-md w-full p-6 sm:p-7 shadow-2xl border border-slate-200 relative tab-panel max-h-[92vh] overflow-y-auto">
+            <button type="button" onclick="closeSampleModal()" aria-label="關閉視窗" class="absolute top-4 right-4 w-8 h-8 rounded-full bg-slate-100 hover:bg-slate-200 flex items-center justify-center text-slate-600 transition">
+                ✕
+            </button>
+            <h3 id="sample-modal-title" class="text-xl font-bold text-slate-900">實驗室樣品與技術文件申請</h3>
+            <p class="text-xs text-slate-500 mt-1">請選擇預計評估之規格並填寫基材資訊，華翔興業技術專員將儘速與您對接。</p>
+            <form id="sample-form" action="https://formspree.io/f/xblrnwnz" method="POST" class="mt-5 space-y-3.5">
+                <input type="text" name="_gotcha" style="display:none !important" tabindex="-1" autocomplete="off">
+                <input type="hidden" name="subject" value="PR 166 取代 PR 53:1 樣品與 TDS 申請">
+                <input type="hidden" name="source_page" value="https://hwashine.tw/pr166-replace-pr53-1-guide">
+                <div>
+                    <span class="block text-xs font-bold text-slate-700 mb-1.5">評估規格（可複選）</span>
+                    <div class="grid grid-cols-2 gap-2.5">
+                        <label class="flex items-center gap-2 p-2.5 rounded-xl border border-slate-200 bg-slate-50 cursor-pointer text-xs font-semibold text-slate-800">
+                            <input type="checkbox" name="spec" value="經濟遮蓋型 PR166" checked class="hs-guide-check accent-scarlet-600">
+                            <span>經濟遮蓋型 PR 166</span>
+                        </label>
+                        <label class="flex items-center gap-2 p-2.5 rounded-xl border border-slate-200 bg-slate-50 cursor-pointer text-xs font-semibold text-slate-800">
+                            <input type="checkbox" name="spec" value="高透明型 PR166" class="hs-guide-check accent-scarlet-600">
+                            <span>高透明型 PR 166</span>
+                        </label>
+                    </div>
+                </div>
+                <div>
+                    <label for="req-app" class="block text-xs font-bold text-slate-700 mb-1">基材體系與目標法規（例：PP 食品容器、耐蒸煮凹印油墨、軟質 PVC）</label>
+                    <textarea id="req-app" name="message" rows="2" required placeholder="請填寫樹脂/油墨體系、加工溫度與出口轄區" class="hs-guide-input w-full px-3.5 py-2 border border-slate-300 text-sm outline-none"></textarea>
+                </div>
+                <div class="grid grid-cols-2 gap-3">
+                    <div>
+                        <label for="req-name" class="block text-xs font-bold text-slate-700 mb-1">聯絡人</label>
+                        <input id="req-name" name="name" type="text" required placeholder="姓名與部門" class="hs-guide-input w-full px-3.5 py-2 border border-slate-300 text-sm outline-none">
+                    </div>
+                    <div>
+                        <label for="req-phone" class="block text-xs font-bold text-slate-700 mb-1">聯絡電話（選填）</label>
+                        <input id="req-phone" name="phone" type="tel" placeholder="02-xxxx-xxxx" class="hs-guide-input w-full px-3.5 py-2 border border-slate-300 text-sm outline-none">
+                    </div>
+                </div>
+                <div>
+                    <label for="req-email" class="block text-xs font-bold text-slate-700 mb-1">企業電子信箱</label>
+                    <input id="req-email" name="email" type="email" required placeholder="name@company.com" class="hs-guide-input w-full px-3.5 py-2 border border-slate-300 text-sm outline-none">
+                </div>
+                <div class="bg-slate-50 border border-slate-200 rounded-xl p-3 text-[11px] leading-relaxed text-slate-600">
+                    <p class="m-0 mb-2"><strong>個人資料蒐集告知（依個資法第 8 條）：</strong>華翔興業有限公司為回覆申請、寄送樣品與技術文件（TDS／SDS／COA），將蒐集您填寫之聯絡資訊，經加密表單服務 Formspree Inc. 轉寄本公司信箱，不作他途或轉售；詳見<a href="/privacy" target="_blank" rel="noopener" class="inline-product-link">隱私權與 Cookie 政策</a>。</p>
+                    <label for="privacy-consent" class="flex items-start gap-2 font-semibold cursor-pointer text-slate-800 m-0">
+                        <input type="checkbox" id="privacy-consent" required class="hs-guide-check accent-scarlet-600 mt-0.5">
+                        <span>我已閱讀並同意華翔興業依據《隱私權政策》處理上述資料。</span>
+                    </label>
+                </div>
+                <button type="submit" id="sample-submit-btn" class="w-full py-3 rounded-xl bg-slate-900 hover:bg-slate-800 disabled:opacity-60 text-white font-semibold text-sm transition shadow-sm">
+                    提交樣品與 TDS 申請
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- 全域輕提示 (Toast Notification) -->
+    <div id="toast" class="fixed bottom-5 right-5 z-[1060] hidden max-w-sm bg-slate-900 text-white px-4 py-3 rounded-2xl shadow-xl border border-slate-700 text-sm font-medium items-center gap-2.5" role="status" aria-live="polite">
+        <span id="toast-dot" class="w-2 h-2 rounded-full bg-emerald-400 shrink-0"></span>
+        <span id="toast-msg">訊息提示</span>
+    </div>
+
+    <!-- 互動邏輯腳本 -->
+    <script>
+        /**
+         * 1. 展會樣片資料庫與互動切換邏輯
+         * 對應實測展板四張樣片：經濟型 PR166、PR53:1、高透明 PR166、PR254
+         */
+        const specimenData = {
+            eco166: {
+                badge: '規格 A · 經濟遮蓋型',
+                badgeClass: 'bg-amber-400/15 text-amber-300 border-amber-400/35',
+                title: '經濟遮蓋型 PR 166（較高遮蓋力、成本優化）',
+                summary: '由黑白格遮蓋測試可見，此規格遮蓋力較高（底層黑格遮蔽程度明顯高於傳統 PR 53:1 與高透明版），色相維持純正黃光猩紅。在滿足無鋇、非 CMR、非 PFAS 及 300°C 耐熱條件下，單價顯著低於高透明規格，適用於不具透底光澤要求之實色應用。',
+                metrics: [
+                    { label: '光學遮蓋表現', value: '中高遮蓋（較遮蔽底材）' },
+                    { label: '相對成本級距', value: '經濟合規級（約高透明型半價）' },
+                    { label: '耐熱 / 耐光', value: 'HDPE 300°C / 耐光 7–8 級' },
+                    { label: '主要適用範圍', value: '實色食品容器、出口玩具、軟質 PVC、遮蓋型油墨' }
+                ],
+                tip: '品管檢核：導入食品接觸或玩具體系時，須向供應商確認批次重金屬 COA 與 ISO 787-28 低 PCB (<10 ppm) 檢測報告。',
+                linkUrl: '/PR166',
+                linkLabel: '檢視 PR 166 完整物性與 2D 結構 →'
+            },
+            pr531: {
+                badge: '對照基準 · 法規受限',
+                badgeClass: 'bg-red-500/15 text-red-300 border-red-500/35',
+                title: '傳統金光紅 PR 53:1（受限對照基準）',
+                summary: '半透明黃光猩紅，著色力高且價格極低。惟結構含 15.45% 鋇元素，歐盟將於 2027/02 強制歸類為 Carc. 2（懷疑致癌），且耐光僅 2–3 級、耐酸鹼性弱，於食品包裝、歐盟出口與玩具體系已不具長期合規條件。',
+                metrics: [
+                    { label: '光學遮蓋表現', value: '半透明高光澤' },
+                    { label: '相對成本級距', value: '基準成本 (1x)' },
+                    { label: '耐熱 / 耐光', value: '油墨約 190°C / 耐光 2–3 級' },
+                    { label: '主要合規限制', value: '2027 德規禁用、EU Carc. 2、美台玩具酸溶鋇超標風險' }
+                ],
+                tip: '適用現況：僅限非食品接觸、非玩具、無出口歐美法規限制且無長效耐光要求之低單價工業品。',
+                linkUrl: '/red-pigment-guide',
+                linkLabel: '瀏覽其他紅色有機顏料替代方案 →'
+            },
+            trans166: {
+                badge: '規格 B · 高透明型',
+                badgeClass: 'bg-sky-400/15 text-sky-300 border-sky-400/35',
+                title: '高透明型 PR 166（高透光高光澤、單價較高）',
+                summary: '黑白格測試下底層黑格清晰透出，光澤與清透度最貼近傳統 PR 53:1，能完整維持高飽和度黃光猩紅表現。因粒徑控制與純化工藝成本較高，單價顯著高於經濟遮蓋型，建議精準配置於具透明度規範之高附加價值體系。',
+                metrics: [
+                    { label: '光學遮蓋表現', value: '高透明、高光澤' },
+                    { label: '相對成本級距', value: '高單價特規（CIU 較高）' },
+                    { label: '耐熱 / 耐溶劑', value: '耐 200°C 蒸煮殺菌與印鐵烘烤' },
+                    { label: '主要適用範圍', value: '歐德食品接觸柔凹印、鋁箔複合膜、金屬印鐵、品牌專色' }
+                ],
+                tip: '選型備註：若終端基材為不透明白色塑膠或實色印刷，無須選用高透明規格，改採經濟遮蓋型可顯著降低單位著色成本。',
+                linkUrl: '/PR166',
+                linkLabel: '檢視 PR 166 完整物性與 2D 結構 →'
+            },
+            pr254: {
+                badge: '延伸對照 · DPP 正紅',
+                badgeClass: 'bg-zinc-600/35 text-zinc-200 border-zinc-500/40',
+                title: 'PR 254（DPP 標準正紅 — 戶外與美規替代參考）',
+                summary: '作為展板右側之對照色號：PR 254 色相為標準正紅（較 PR 53:1 與 PR 166 偏藍），但具備 8 級戶外耐候性、直接列名美國 FDA 21 CFR § 178.3297(e)，且單位使用成本（CIU）不到 PR 166 之一半。',
+                metrics: [
+                    { label: '色相定位', value: '標準正紅（須微調黃/橙方近暖紅）' },
+                    { label: '相對成本級距', value: '中階高性能（CIU 約 3.25x）' },
+                    { label: '耐熱 / 戶外耐候', value: '300°C / 8 級優異耐候' },
+                    { label: '適用替代情境', value: '銷美 FDA 塑膠、長期戶外製品、預算受限之高牢度需求' }
+                ],
+                tip: '技術備註：標準型 PR 254 於 HDPE 中同樣具翹曲風險，且分子含氯 19.85%，不適用於大型無鹵電子外殼。',
+                linkUrl: '/PR254',
+                linkLabel: '檢視 PR 254 完整物性與規格頁 →'
+            }
+        };
+
+        function selectSpecimen(key) {
+            try {
+                const data = specimenData[key];
+                if (!data) return;
+
+                // 更新卡片選中樣式
+                document.querySelectorAll('.specimen-card').forEach(el => {
+                    el.classList.remove('border-scarlet-500', 'ring-4', 'ring-scarlet-500/20', 'bg-zinc-800/70');
+                    el.classList.add('border-zinc-700/80', 'bg-zinc-800/40');
+                });
+                const activeCard = document.getElementById('card-' + key);
+                if (activeCard) {
+                    activeCard.classList.remove('border-zinc-700/80', 'bg-zinc-800/40');
+                    activeCard.classList.add('border-scarlet-500', 'ring-4', 'ring-scarlet-500/20', 'bg-zinc-800/70');
+                }
+
+                // 渲染詳情面板
+                const box = document.getElementById('specimen-detail-box');
+                const metricsHtml = data.metrics.map(m => `
+                    <div class="p-3 rounded-xl bg-zinc-900 border border-zinc-800">
+                        <div class="text-[11px] text-zinc-400">${m.label}</div>
+                        <div class="text-xs sm:text-sm font-semibold text-white mt-1">${m.value}</div>
+                    </div>
+                `).join('');
+
+                box.innerHTML = `
+                    <div class="tab-panel">
+                        <div class="flex flex-wrap items-center justify-between gap-2.5">
+                            <div class="flex flex-wrap items-center gap-2.5">
+                                <span class="px-2.5 py-1 rounded text-xs font-semibold border ${data.badgeClass}">${data.badge}</span>
+                                <h4 class="text-lg sm:text-xl font-bold text-white m-0">${data.title}</h4>
+                            </div>
+                            <a href="${data.linkUrl}" class="dark-inline-link text-xs shrink-0">${data.linkLabel}</a>
+                        </div>
+                        <p class="text-sm text-zinc-300 mt-3 leading-relaxed">${data.summary}</p>
+                        <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mt-4">${metricsHtml}</div>
+                        <div class="mt-4 pt-3 border-t border-zinc-800 text-xs text-zinc-300">
+                            ${data.tip}
+                        </div>
+                    </div>
+                `;
+            } catch (err) {
+                console.error('Specimen switch error:', err);
+            }
+        }
+
+        // 切換黑白格測試底圖 vs 純白底色相模式
+        function setSwatchView(mode) {
+            const bases = document.querySelectorAll('.swatch-base');
+            const btnChecker = document.getElementById('view-checker-btn');
+            const btnWhite = document.getElementById('view-white-btn');
+
+            if (mode === 'checker') {
+                bases.forEach(b => {
+                    b.classList.add('checkerboard-bg');
+                    b.classList.remove('bg-white');
+                });
+                btnChecker.className = 'px-3.5 py-2 rounded-lg text-xs font-semibold bg-scarlet-600 text-white transition';
+                btnWhite.className = 'px-3.5 py-2 rounded-lg text-xs font-semibold text-zinc-400 hover:text-white transition';
+            } else {
+                bases.forEach(b => {
+                    b.classList.remove('checkerboard-bg');
+                    b.classList.add('bg-white');
+                });
+                btnWhite.className = 'px-3.5 py-2 rounded-lg text-xs font-semibold bg-scarlet-600 text-white transition';
+                btnChecker.className = 'px-3.5 py-2 rounded-lg text-xs font-semibold text-zinc-400 hover:text-white transition';
+            }
+        }
+
+        /**
+         * 2. 法規對照表區域篩選
+         */
+        function filterReg(region, btnEl) {
+            document.querySelectorAll('.reg-btn').forEach(b => {
+                b.className = 'reg-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-800 text-slate-300 hover:bg-slate-700 transition';
+            });
+            btnEl.className = 'reg-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-scarlet-600 text-white transition';
+
+            const rows = document.querySelectorAll('#reg-table-body tr');
+            rows.forEach(row => {
+                const r = row.getAttribute('data-region') || '';
+                if (region === 'all' || r.includes(region)) {
+                    row.style.display = '';
+                } else {
+                    row.style.display = 'none';
+                }
+            });
+        }
+
+        /**
+         * 3. 互動評估工具（頁籤切換 + 情境快速診斷）
+         */
+        function switchToolTab(tab) {
+            const pQuiz = document.getElementById('panel-quiz');
+            const pCalc = document.getElementById('panel-calc');
+            const tQuiz = document.getElementById('tool-tab-quiz');
+            const tCalc = document.getElementById('tool-tab-calc');
+
+            if (tab === 'quiz') {
+                pQuiz.classList.remove('hidden');
+                pCalc.classList.add('hidden');
+                tQuiz.className = 'px-5 py-2.5 rounded-xl text-sm font-bold bg-slate-900 text-white transition';
+                tCalc.className = 'px-5 py-2.5 rounded-xl text-sm font-bold text-slate-600 hover:text-slate-900 transition';
+            } else {
+                pCalc.classList.remove('hidden');
+                pQuiz.classList.add('hidden');
+                tCalc.className = 'px-5 py-2.5 rounded-xl text-sm font-bold bg-slate-900 text-white transition';
+                tQuiz.className = 'px-5 py-2.5 rounded-xl text-sm font-bold text-slate-600 hover:text-slate-900 transition';
+                calculateCIU();
+            }
+        }
+
+        const scenarioVerdicts = {
+            food_ink: {
+                status: '建議規格：高透明型 PR 166',
+                style: 'bg-emerald-50/70 border-emerald-200 text-emerald-950',
+                badgeBg: 'bg-emerald-700 text-white',
+                reason: 'PR 166 明確列名德國 BedGgstV 表 1 第 487 號、瑞士條例及中國 GB 9685，可耐受 200°C 蒸煮殺菌與溶劑體系；高透明規格可銜接 PR 53:1 之印刷通透與光澤表現。',
+                action: '驗證要點：確認原廠食品接觸符合性聲明 (DoC) 及 ISO 787-28 低 PCB (<10 ppm) 批次檢測報告。'
+            },
+            toy_box: {
+                status: '建議規格：優先評估「經濟遮蓋型 PR 166」',
+                style: 'bg-emerald-50/70 border-emerald-200 text-emerald-950',
+                badgeBg: 'bg-emerald-700 text-white',
+                reason: '可同步符合無鋇、非歐盟 Carc. 2 及無 PFAS 規範。於中高單價、淺至中度著色（≤ 0.2%）製品中，價差約占毛利 0.1%–2.1%；實色塑膠件採用經濟遮蓋型即可有效控制採購成本。',
+                action: '驗證要點：若為大型 HDPE 結構件須進行實模翹曲確認；僅透明容器須升級高透明規格。'
+            },
+            pvc_fiber: {
+                status: '建議規格：經濟遮蓋型 PR 166（視透光需求擇定）',
+                style: 'bg-emerald-50/70 border-emerald-200 text-emerald-950',
+                badgeBg: 'bg-emerald-700 text-white',
+                reason: '具軟質 PVC 5 級抗遷移（避免 PR 170 低濃度噴霜）、耐光 7–8 級與 300°C 耐熱特性，於原液紡絲及軟質 PVC 製品中兼具法規合規與牢度提升效益。',
+                action: '驗證要點：應用於 PA6、PET、ABS 等工程塑膠前，須針對特定供應商牌號進行高溫停留變色驗證（PC 樹脂須另行實測）。'
+            },
+            hdpe_large: {
+                status: '技術受限：不建議直接導入 PR 166',
+                style: 'bg-amber-50/80 border-amber-300 text-amber-950',
+                badgeBg: 'bg-amber-700 text-white',
+                reason: 'PR 166 於 HDPE 射出成型中具高翹曲傾向 (High Warpage)，易導致大型周轉箱變形或精密瓶蓋尺寸超差，衍生模具修調成本。',
+                action: '建議替代方向：高規無鹵需求選用低翹曲 PR 255；中低規非歐盟玩具件可評估低翹曲 PR 48:3 或 PR 48:2 + PY 191。'
+            },
+            us_fda_outdoor: {
+                status: '條件受限：建議優先對比 PR 254',
+                style: 'bg-amber-50/80 border-amber-300 text-amber-950',
+                badgeBg: 'bg-amber-700 text-white',
+                reason: '受限於兩項條件：(1) PR 166 未直接列名美國 FDA 21 CFR § 178.3297(e)，須查核原廠專屬 FCN；(2) PR 166 長期戶外耐候（3,000h）評級為 3–4 級，不適用長期戶外暴曬件。',
+                action: '建議替代方向：PR 254 已直接列名 FDA § 178.3297(e)（≤ 1%）、戶外耐候達 8 級且 CIU 不到 PR 166 一半，若接受標準正紅或微調暖相，綜合效益較高。'
+            },
+            mass_cheap: {
+                status: '成本受限：不建議直接導入 PR 166',
+                style: 'bg-slate-100 border-slate-300 text-slate-900',
+                badgeBg: 'bg-slate-800 text-white',
+                reason: '受單價倍率與 +21.2% 著色力用量疊加影響，CIU 上升至 7.2–14.3 倍，於大宗色母粒 (30%) 與深色一次性薄利包材中將侵蝕 108% 至逾 3,000% 毛利，商業模型難以成立。',
+                action: '建議替代方向：改採無鋇鈣/鍶色澱拼色體系，如 PR 48:2 + PY 191 (1.44x)、PR 57:1 + PO 64 (1.92x) 或 PR 48:3 (1.47x)。'
+            }
+        };
+
+        function showScenario(key, btnEl) {
+            const v = scenarioVerdicts[key];
+            if (!v) return;
+
+            document.querySelectorAll('.sc-btn').forEach(b => {
+                b.className = 'sc-btn text-left p-4 rounded-2xl border border-slate-200 hover:border-slate-400 transition';
+            });
+            if (btnEl) {
+                btnEl.className = 'sc-btn text-left p-4 rounded-2xl border-2 border-scarlet-500 bg-scarlet-50/50 transition';
+            }
+
+            const resBox = document.getElementById('scenario-result');
+            resBox.className = `mt-6 rounded-2xl p-5 sm:p-6 border transition-all tab-panel ${v.style}`;
+            resBox.innerHTML = `
+                <div class="inline-flex px-3 py-1 rounded-full text-xs font-bold ${v.badgeBg}">${v.status}</div>
+                <p class="text-sm font-medium mt-3 leading-relaxed">${v.reason}</p>
+                <div class="mt-3 pt-3 border-t border-black/10 text-xs sm:text-sm font-bold">${v.action}</div>
+            `;
+        }
+
+        /**
+         * 4. 單件毛利衝擊計算機
+         */
+        function loadPreset(type) {
+            const w = document.getElementById('calc-weight');
+            const d = document.getElementById('calc-dosage');
+            const p = document.getElementById('calc-price');
+            const m = document.getElementById('calc-margin');
+
+            if (type === 'container') {
+                w.value = 80; d.value = 0.165; p.value = 1.50; m.value = 30;
+            } else if (type === 'toy') {
+                w.value = 50; d.value = 0.05; p.value = 3.00; m.value = 35;
+            } else if (type === 'lid') {
+                w.value = 10; d.value = 1.00; p.value = 0.025; m.value = 12;
+            }
+            calculateCIU();
+        }
+
+        function calculateCIU() {
+            try {
+                const weightG = parseFloat(document.getElementById('calc-weight').value) || 0;
+                const dosagePct = parseFloat(document.getElementById('calc-dosage').value) || 0;
+                const exPrice = parseFloat(document.getElementById('calc-price').value) || 0;
+                const marginPct = parseFloat(document.getElementById('calc-margin').value) || 0;
+                const gradeEl = document.querySelector('input[name="grade"]:checked');
+                const pr166PricePerKg = gradeEl ? parseFloat(gradeEl.value) : 31;
+
+                // 原 PR 53:1 亞洲主流中位價 $5.25/kg，著色力補償 1.212x (2.00 / 1.65)
+                const pr531PricePerKg = 5.25;
+                const dosagePenalty = 2.00 / 1.65;
+
+                // 單件原 PR 53:1 用量 (kg)
+                const weightKg = weightG / 1000;
+                const pr531MassKg = weightKg * (dosagePct / 100);
+                const pr166MassKg = pr531MassKg * dosagePenalty;
+
+                const oldPigmentCost = pr531MassKg * pr531PricePerKg;
+                const newPigmentCost = pr166MassKg * pr166PricePerKg;
+                const deltaCost = Math.max(0, newPigmentCost - oldPigmentCost);
+
+                const pricePct = exPrice > 0 ? (deltaCost / exPrice) * 100 : 0;
+                const unitMargin = exPrice * (marginPct / 100);
+                const marginErosionPct = unitMargin > 0 ? (deltaCost / unitMargin) * 100 : 0;
+
+                // 格式化輸出
+                document.getElementById('out-delta-cost').textContent = '$' + (deltaCost < 0.01 ? deltaCost.toFixed(5) : deltaCost.toFixed(4));
+                document.getElementById('out-price-pct').textContent = pricePct.toFixed(2) + '%';
+
+                const marginOutEl = document.getElementById('out-margin-pct');
+                marginOutEl.textContent = marginErosionPct.toFixed(2) + '%';
+
+                const verdictBox = document.getElementById('calc-verdict-box');
+                const verdictTitle = document.getElementById('calc-verdict-title');
+                const verdictDesc = document.getElementById('calc-verdict-desc');
+
+                if (marginErosionPct <= 3) {
+                    marginOutEl.className = 'text-2xl font-extrabold text-emerald-400';
+                    verdictBox.className = 'mt-6 p-4 rounded-xl bg-emerald-500/15 border border-emerald-500/40';
+                    verdictTitle.className = 'text-sm font-bold text-emerald-300';
+                    verdictTitle.textContent = '判定：具導入經濟性（毛利影響 ≤ 3%）';
+                    verdictDesc.textContent = '顏料價差占原有毛利低於 3% 財務篩選線，具備直接切換 PR 166 以滿足法規與牢度要求之可行性。';
+                } else if (marginErosionPct <= 10) {
+                    marginOutEl.className = 'text-2xl font-extrabold text-amber-400';
+                    verdictBox.className = 'mt-6 p-4 rounded-xl bg-amber-500/15 border border-amber-500/40';
+                    verdictTitle.className = 'text-sm font-bold text-amber-300';
+                    verdictTitle.textContent = '判定：邊際區間（毛利影響 3%–10%）';
+                    verdictDesc.textContent = '建議優先確認是否可由高透明規格降階至「經濟遮蓋型 PR 166」，或評估終端報價之合規成本轉嫁空間。';
+                } else {
+                    marginOutEl.className = 'text-2xl font-extrabold text-rose-400';
+                    verdictBox.className = 'mt-6 p-4 rounded-xl bg-rose-500/15 border border-rose-500/40';
+                    verdictTitle.className = 'text-sm font-bold text-rose-300';
+                    verdictTitle.textContent = '判定：成本過高（毛利影響 > 10%）';
+                    verdictDesc.textContent = '直接替換對毛利衝擊顯著。除非終端客戶全額吸收法規價差，否則建議改行評估 PR 254 調色或無鋇色澱（PR 48:2+PY 191 / PR 48:3）替代方案。';
+                }
+            } catch (err) {
+                console.error('Calculation error:', err);
+            }
+        }
+
+        /**
+         * 5. Modal（Formspree 真實送出）、複製摘要與 Toast 提示
+         */
+        function openSampleModal() {
+            const modal = document.getElementById('sample-modal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function closeSampleModal() {
+            const modal = document.getElementById('sample-modal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        function submitSampleForm(e) {
+            e.preventDefault();
+            const form = e.target;
+            const submitBtn = document.getElementById('sample-submit-btn');
+            const originalText = submitBtn.textContent;
+            const checkedSpecs = Array.from(form.querySelectorAll('input[name="spec"]:checked')).map(el => el.value);
+            const specText = checkedSpecs.length ? checkedSpecs.join('、') : 'PR 166 技術評估';
+
+            const formData = new FormData(form);
+            formData.delete('spec');
+            formData.set('product', specText);
+
+            submitBtn.disabled = true;
+            submitBtn.textContent = '送出中...';
+
+            fetch(form.action, {
+                method: 'POST',
+                body: formData,
+                headers: { 'Accept': 'application/json' }
+            }).then(res => {
+                if (res.ok) {
+                    closeSampleModal();
+                    form.reset();
+                    showToast(`已收到「${specText}」樣品與 TDS 申請，華翔技術團隊將儘速聯繫。`, false);
+                } else {
+                    showToast('送出失敗，請稍後再試或來信 info@hwashine.tw / 02-77337581。', true);
+                }
+            }).catch(() => {
+                showToast('網路連線異常，請來信 info@hwashine.tw 或致電 02-77337581。', true);
+            }).finally(() => {
+                submitBtn.disabled = false;
+                submitBtn.textContent = originalText;
+            });
+        }
+
+        function fallbackCopyText(text) {
+            try {
+                const textarea = document.createElement('textarea');
+                textarea.value = text;
+                textarea.style.position = 'fixed';
+                textarea.style.opacity = '0';
+                document.body.appendChild(textarea);
+                textarea.select();
+                document.execCommand('copy');
+                document.body.removeChild(textarea);
+                showToast('已複製純文字技術評估摘要至剪貼簿。', false);
+            } catch (err) {
+                showToast('複製操作未完成，請手動選取內容。', true);
+            }
+        }
+
+        function copySummaryBrief() {
+            const briefText = [
+                '【PR 53:1 法規限制與 PR 166 雙規格替代評估摘要 — 華翔興業 Hwa Shine】',
+                '1. PR 53:1 主要限制：2027/01 德國食品接觸油墨條例 (21st BedGgstV) 生效；2027/02 歐盟 CLP 歸類 Carc. 2 (H351)；美台玩具可刮除塗層酸溶鋇限值 ≤ 1,000 mg/kg；歐盟新玩具法 2030/08 禁 CMR 2 與 PFAS。',
+                '2. PR 166 雙規格定位：',
+                '   - 經濟遮蓋型：遮蓋力較高、單位成本較低，適用實色食品容器、出口玩具、軟質 PVC 與不透明印刷。',
+                '   - 高透明型：透光性與光澤貼近 PR 53:1、單價較高，專用於歐德食品接觸耐蒸煮油墨、鋁箔複合膜與印鐵專色。',
+                '3. 適用與限制邊界：',
+                '   - 適用條件：毛利侵蝕 ≤ 3% 之歐盟食品接觸油墨/容器、出口玩具、軟質 PVC 5 級抗遷移與 300°C 原液紡絲。',
+                '   - 限制條件：大型精密 HDPE 件（高翹曲）、添加量 > 0.5% 之無鹵電子件（含氯 17.85%）、長期戶外件（耐候 3–4 級）、大宗色母粒與薄利深色包材（建議改評 PR 254 或無鋇色澱拼色）。',
+                '   - 驗收要點：銷美 FDA § 178.3297(e) 須查核專屬 FCN；進料檢附 ISO 787-28 低 PCB (<10 ppm) 報告。',
+                '4. 參考頁面：https://hwashine.tw/pr166-replace-pr53-1-guide'
+            ].join('\n');
+
+            if (navigator.clipboard && window.isSecureContext) {
+                navigator.clipboard.writeText(briefText)
+                    .then(() => showToast('已複製純文字技術評估摘要至剪貼簿。', false))
+                    .catch(() => fallbackCopyText(briefText));
+            } else {
+                fallbackCopyText(briefText);
+            }
+        }
+
+        let toastTimer = null;
+        function showToast(msg, isError) {
+            const toast = document.getElementById('toast');
+            const msgEl = document.getElementById('toast-msg');
+            const dotEl = document.getElementById('toast-dot');
+            msgEl.textContent = msg;
+            dotEl.className = isError ? 'w-2 h-2 rounded-full bg-rose-400 shrink-0' : 'w-2 h-2 rounded-full bg-emerald-400 shrink-0';
+            toast.classList.remove('hidden');
+            toast.classList.add('flex');
+            if (toastTimer) clearTimeout(toastTimer);
+            toastTimer = setTimeout(() => {
+                toast.classList.add('hidden');
+                toast.classList.remove('flex');
+            }, 4200);
+        }
+
+        // 初始化事件與預設渲染（使用 DOMContentLoaded 避免覆寫 components.js 行為）
+        document.addEventListener('DOMContentLoaded', function () {
+            selectSpecimen('eco166');
+            showScenario('food_ink', document.querySelector('#scenario-buttons .sc-btn'));
+            calculateCIU();
+
+            const sampleForm = document.getElementById('sample-form');
+            if (sampleForm) {
+                sampleForm.addEventListener('submit', submitSampleForm);
+            }
+
+            const sampleModal = document.getElementById('sample-modal');
+            if (sampleModal) {
+                sampleModal.addEventListener('click', function (e) {
+                    if (e.target === this) closeSampleModal();
+                });
+            }
+
+            document.addEventListener('keydown', function (e) {
+                if (e.key === 'Escape' && sampleModal && !sampleModal.classList.contains('hidden')) {
+                    closeSampleModal();
+                }
+            });
+        });
+    </script>
+</body>
+</html>
