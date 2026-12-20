@@ -164,7 +164,6 @@
     'solvent-violet-13',
     'solvent-blue-35','solvent-blue-67','solvent-blue-78','solvent-blue-97','solvent-blue-104',
     'sg5','solvent-green-3','solvent-green-28','solvent-black-27',
-    'titanium-dioxide-showcase',
     'test-standards-guide',
     'privacy'
   ]);
@@ -177,7 +176,6 @@
       if (path === '/en' || path === '/en/' || path === '/en/index' || path === '/en/index.html') return '/';
       if (path === '/en/fluorescent' || path === '/en/fluorescent.html') return '/fluorescent/';
       if (path.startsWith('/en/fluorescent/')) return rawPath.replace(/^\/en/i, '');
-      if (path === '/en/pa-mxd6/indexmxd6' || path === '/en/pa-mxd6/indexmxd6.html') return '/PA-MXD6/indexMXD6';
       const stripped = rawPath.replace(/^\/en/i, '');
       return (stripped || '/') + search;
     } else {
@@ -187,7 +185,6 @@
       if (path === '/contact' || path === '/contact.html') return '/en/contact' + search;
       if (path === '/fluorescent/' || path.startsWith('/fluorescent/')) return '/en' + rawPath;
       if (path === '/fluorescent' || path === '/fluorescent.html') return '/en/fluorescent/';
-      if (path === '/pa-mxd6/indexmxd6' || path === '/pa-mxd6/indexmxd6.html') return '/en/PA-MXD6/indexMXD6';
       const slug = path.replace(/^\//, '').replace(/\.html$/, '');
       if (BILINGUAL_SLUGS.has(slug)) return '/en' + rawPath;
       return '/en/';
@@ -413,10 +410,9 @@
                 <h4>Product Lines</h4>
                 <ul>
                   <li><a href="/en/products?category=organic">Organic Pigments (44 Grades)</a></li>
-                  <li><a href="/en/titanium-dioxide-showcase">Titanium Dioxide TiO₂ (14 Grades)</a></li>
                   <li><a href="/en/solvent-dyes-showcase">Solvent Dyes (36 Grades)</a></li>
                   <li><a href="/en/fluorescent/">Optical Brighteners (5 Grades)</a></li>
-                  <li><a href="/en/PA-MXD6/indexMXD6">MXD6 High-Barrier Nylon</a></li>
+                  <li><a href="/en/products?category=other">MXD6 High-Barrier Nylon</a></li>
                 </ul>
               </div>
 
