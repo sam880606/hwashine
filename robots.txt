@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
-Disallow: /TT.html
 
 Sitemap: https://hwashine.tw/sitemap.xml

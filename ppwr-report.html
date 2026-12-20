@@ -400,25 +400,6 @@
         // 渲染 Icons
         lucide.createIcons();
 
-        // 處理手機版漢堡選單
-        const menuBtn = document.getElementById('mobile-menu-btn');
-        const mobileMenu = document.getElementById('mobile-menu');
-        const menuIcon = document.getElementById('menu-icon');
-
-        if (menuBtn && mobileMenu && menuIcon) { menuBtn.addEventListener('click', () => {
-            if (mobileMenu.classList.contains('menu-closed')) {
-                mobileMenu.classList.remove('menu-closed');
-                mobileMenu.classList.add('menu-open');
-                menuIcon.setAttribute('data-lucide', 'x');
-            } else {
-                mobileMenu.classList.remove('menu-open');
-                mobileMenu.classList.add('menu-closed');
-                menuIcon.setAttribute('data-lucide', 'menu');
-            }
-            lucide.createIcons(); // 重新渲染 icon
-        });
-
-        }
         // 動態生成目錄
         document.addEventListener('DOMContentLoaded', () => {
             const tocContainer = document.getElementById('toc-container');

@@ -1,26 +1,6 @@
 <!DOCTYPE html>
 <html lang="zh-Hant">
 <head>
-    <!-- Google tag (gtag.js) + Consent Mode v2 -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-CQFQG56RSK"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      (function () {
-        var saved = null;
-        try { saved = localStorage.getItem('hs_cookie_consent'); } catch (e) {}
-        gtag('consent', 'default', {
-          ad_storage: 'denied',
-          ad_user_data: 'denied',
-          ad_personalization: 'denied',
-          analytics_storage: saved === 'granted' ? 'granted' : 'denied',
-          wait_for_update: 500
-        });
-      })();
-      gtag('js', new Date());
-      gtag('config', 'G-CQFQG56RSK');
-    </script>
-
     <link rel="icon" href="/favicon.ico" type="image/x-icon">
     <title>華翔興業有限公司 - 專業有機顏料與溶劑染料供應商</title>
     <meta charset="UTF-8">
@@ -657,7 +637,7 @@
 
                 <div class="space-y-4" id="news-container">
                     <!-- 置頂互動工具橫幅 -->
-                    <a href="/tool.html" class="group block rounded-2xl bg-gradient-to-r from-slate-900 via-slate-800 to-sky-950 p-6 shadow-md hover:shadow-xl transition-all mb-6 border border-slate-700 no-underline">
+                    <a href="/tool" class="group block rounded-2xl bg-gradient-to-r from-slate-900 via-slate-800 to-sky-950 p-6 shadow-md hover:shadow-xl transition-all mb-6 border border-slate-700 no-underline">
                         <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
                             <div class="flex items-start sm:items-center gap-4">
                                 <div class="w-12 h-12 rounded-xl bg-sky-500/20 border border-sky-400/30 text-sky-300 flex items-center justify-center shrink-0 text-lg">
@@ -693,6 +673,77 @@
                         下一頁 <i class="fas fa-chevron-right ml-1"></i>
                     </button>
                 </div>
+                <!-- 靜態可爬取完整專欄索引（協助搜尋引擎索引所有技術文章） -->
+                <details class="mt-8 bg-white rounded-2xl border border-slate-200 shadow-sm p-5">
+                    <summary class="cursor-pointer font-bold text-slate-800 text-sm select-none hover:text-sky-600 transition-colors">展開全部技術專欄與研究報告目錄（共 65 篇）</summary>
+                    <ul class="mt-4 pt-3 border-t border-slate-100 list-none pl-0 m-0 grid grid-cols-1 md:grid-cols-2 gap-x-8">
+                        <li class="py-1.5 border-b border-slate-100 last:border-0 flex items-baseline justify-between gap-3"><a href="/pr166-replace-pr53-1-guide" class="text-sm text-slate-700 hover:text-sky-600 no-underline">PR 53:1 合規退場與 PR 166 雙規格替代評估與選型指南（含光學對比與應用條件判定）</a><span class="text-xs font-mono text-slate-400 shrink-0">2026-12-19</span></li>
+                        <li class="py-1.5 border-b border-slate-100 last:border-0 flex items-baseline justify-between gap-3"><a href="/masterbatch-polyolefin" class="text-sm text-slate-700 hover:text-sky-600 no-underline">PE / PP 聚烯烴色母選型指南：吹膜抗黃變、HDPE 低翹曲與抗遷移配方</a><span class="text-xs font-mono text-slate-400 shrink-0">2026-12-04</span></li>
+                        <li class="py-1.5 border-b border-slate-100 last:border-0 flex items-baseline justify-between gap-3"><a href="/masterbatch-pet" class="text-sm text-slate-700 hover:text-sky-600 no-underline">PET 聚酯色母選型指南：化纖原液紡絲、BOPET 薄膜、瓶胚與 rPET 提白</a><span class="text-xs font-mono text-slate-400 shrink-0">2026-12-04</span></li>
+                        <li class="py-1.5 border-b border-slate-100 last:border-0 flex items-baseline justify-between gap-3"><a href="/masterbatch-engineering-transparent" class="text-sm text-slate-700 hover:text-sky-600 no-underline">PC / PMMA / PS / ABS 透明與工程塑膠色母選型指南</a><span class="text-xs font-mono text-slate-400 shrink-0">2026-12-04</span></li>
+                        <li class="py-1.5 border-b border-slate-100 last:border-0 flex items-baseline justify-between gap-3"><a href="/masterbatch-polyamide" class="text-sm text-slate-700 hover:text-sky-600 no-underline">PA6 / PA66 / PA-MXD6 尼龍色母選型指南：耐高溫抗還原配方與避雷清單</a><span class="text-xs font-mono text-slate-400 shrink-0">2026-12-04</span></li>
+                        <li class="py-1.5 border-b border-slate-100 last:border-0 flex items-baseline justify-between gap-3"><a href="/masterbatch-pvc-elastomers" class="text-sm text-slate-700 hover:text-sky-600 no-underline">PVC 軟硬質、EVA 發泡與 TPR / 橡膠色母選型指南：5 級抗遷移配方</a><span class="text-xs font-mono text-slate-400 shrink-0">2026-12-04</span></li>
+                        <li class="py-1.5 border-b border-slate-100 last:border-0 flex items-baseline justify-between gap-3"><a href="/solvent-dye-intermediates-price-surge-2026" class="text-sm text-slate-700 hover:text-sky-600 no-underline">2026年中國大陸溶劑染料中間體暴漲之根本成因與受衝擊品種深度研究</a><span class="text-xs font-mono text-slate-400 shrink-0">2026-12-02</span></li>
+                        <li class="py-1.5 border-b border-slate-100 last:border-0 flex items-baseline justify-between gap-3"><a href="/yellow-pigment-guide" class="text-sm text-slate-700 hover:text-sky-600 no-underline">黃色有機顏料選型指南：PY74, PY83, PY110, PY138, PY150, PY175, PY180, PY192 等 16 款完整比較</a><span class="text-xs font-mono text-slate-400 shrink-0">2026-11-26</span></li>
+                        <li class="py-1.5 border-b border-slate-100 last:border-0 flex items-baseline justify-between gap-3"><a href="/red-pigment-guide" class="text-sm text-slate-700 hover:text-sky-600 no-underline">紅色有機顏料選型指南：PR122, PR144, PR149, PR168, PR242, PR254 等 13 款完整比較</a><span class="text-xs font-mono text-slate-400 shrink-0">2026-11-25</span></li>
+                        <li class="py-1.5 border-b border-slate-100 last:border-0 flex items-baseline justify-between gap-3"><a href="/exhibition-qicai-intermediates" class="text-sm text-slate-700 hover:text-sky-600 no-underline">七彩化學新材料中間體介紹</a><span class="text-xs font-mono text-slate-400 shrink-0">2026-11-17</span></li>
+                        <li class="py-1.5 border-b border-slate-100 last:border-0 flex items-baseline justify-between gap-3"><a href="/china-chemical-automation-report" class="text-sm text-slate-700 hover:text-sky-600 no-underline">中國精細化工產業自動化升級對有機顏料與溶劑染料中間體生產之影響與限制深度評估報告</a><span class="text-xs font-mono text-slate-400 shrink-0">2026-9-8</span></li>
+                        <li class="py-1.5 border-b border-slate-100 last:border-0 flex items-baseline justify-between gap-3"><a href="/organic-pigment-history" class="text-sm text-slate-700 hover:text-sky-600 no-underline">全球有機顏料巨頭演變史</a><span class="text-xs font-mono text-slate-400 shrink-0">2026-8-29</span></li>
+                        <li class="py-1.5 border-b border-slate-100 last:border-0 flex items-baseline justify-between gap-3"><a href="/ppwr-report" class="text-sm text-slate-700 hover:text-sky-600 no-underline">歐盟包裝與包裝廢棄物法規 (PPWR) 與有機顏料之關聯性研究</a><span class="text-xs font-mono text-slate-400 shrink-0">2026-8-16</span></li>
+                        <li class="py-1.5 border-b border-slate-100 last:border-0 flex items-baseline justify-between gap-3"><a href="/fda-pigment-report" class="text-sm text-slate-700 hover:text-sky-600 no-underline">FDA 食品接觸有機顏料法規白皮書 | FCN 認證顏料紅 122</a><span class="text-xs font-mono text-slate-400 shrink-0">2026-7-28</span></li>
+                        <li class="py-1.5 border-b border-slate-100 last:border-0 flex items-baseline justify-between gap-3"><a href="/solvent-blue-104" class="text-sm text-slate-700 hover:text-sky-600 no-underline">溶劑藍 104 (Solvent Blue 104) 台灣現貨供應與深度技術研究報告</a><span class="text-xs font-mono text-slate-400 shrink-0">2026-5-25</span></li>
+                        <li class="py-1.5 border-b border-slate-100 last:border-0 flex items-baseline justify-between gap-3"><a href="/red305" class="text-sm text-slate-700 hover:text-sky-600 no-underline">新品推廣PC/PMMA戶外耐候螢光大紅</a><span class="text-xs font-mono text-slate-400 shrink-0">2026-5-21</span></li>
+                        <li class="py-1.5 border-b border-slate-100 last:border-0 flex items-baseline justify-between gap-3"><a href="/Air%20blocking" class="text-sm text-slate-700 hover:text-sky-600 no-underline">為您的頂級產品打造延長保鮮的隱形護城河</a><span class="text-xs font-mono text-slate-400 shrink-0">2026-5-16</span></li>
+                        <li class="py-1.5 border-b border-slate-100 last:border-0 flex items-baseline justify-between gap-3"><a href="/titanium-dioxide-guide" class="text-sm text-slate-700 hover:text-sky-600 no-underline">鈦白粉 (二氧化鈦) 終極指南：用途、規格與採購推薦</a><span class="text-xs font-mono text-slate-400 shrink-0">2026-5-2</span></li>
+                        <li class="py-1.5 border-b border-slate-100 last:border-0 flex items-baseline justify-between gap-3"><a href="/Titanium" class="text-sm text-slate-700 hover:text-sky-600 no-underline">鈦白粉與硫磺價格連動解析</a><span class="text-xs font-mono text-slate-400 shrink-0">2026-5-2</span></li>
+                        <li class="py-1.5 border-b border-slate-100 last:border-0 flex items-baseline justify-between gap-3"><a href="/tio2-guide" class="text-sm text-slate-700 hover:text-sky-600 no-underline">鈦白粉 (TiO2) 規格怎麼選？打破萬用迷思，塗料/塑料/造紙/油墨選型指南</a><span class="text-xs font-mono text-slate-400 shrink-0">2026-4-26</span></li>
+                        <li class="py-1.5 border-b border-slate-100 last:border-0 flex items-baseline justify-between gap-3"><a href="/solvent-black-27" class="text-sm text-slate-700 hover:text-sky-600 no-underline">溶劑黑27 (Solvent Black 27) 塗料／油墨級金屬絡合染料現貨</a><span class="text-xs font-mono text-slate-400 shrink-0">2026-4-13</span></li>
+                        <li class="py-1.5 border-b border-slate-100 last:border-0 flex items-baseline justify-between gap-3"><a href="/pigment-photocatalysis-report" class="text-sm text-slate-700 hover:text-sky-600 no-underline">鈦白粉光催化對有機顏料的影響與防護策略研究</a><span class="text-xs font-mono text-slate-400 shrink-0">2026-4-3</span></li>
+                        <li class="py-1.5 border-b border-slate-100 last:border-0 flex items-baseline justify-between gap-3"><a href="/pigment-yellow-83" class="text-sm text-slate-700 hover:text-sky-600 no-underline">顏料黃83 (Pigment Yellow 83) 在凹版印刷中的「溶解-水解-重結晶」三階段動態相變循環</a><span class="text-xs font-mono text-slate-400 shrink-0">2026-3-22</span></li>
+                        <li class="py-1.5 border-b border-slate-100 last:border-0 flex items-baseline justify-between gap-3"><a href="/Influence" class="text-sm text-slate-700 hover:text-sky-600 no-underline">地緣政治與原物料波動對有機顏料供應鏈之衝擊</a><span class="text-xs font-mono text-slate-400 shrink-0">2026-3-15</span></li>
+                        <li class="py-1.5 border-b border-slate-100 last:border-0 flex items-baseline justify-between gap-3"><a href="/solvent-blue-35" class="text-sm text-slate-700 hover:text-sky-600 no-underline">溶劑藍35深度技術研究報告</a><span class="text-xs font-mono text-slate-400 shrink-0">2026-2-3</span></li>
+                        <li class="py-1.5 border-b border-slate-100 last:border-0 flex items-baseline justify-between gap-3"><a href="/dyeuse" class="text-sm text-slate-700 hover:text-sky-600 no-underline">溶劑染料核心性能指南</a><span class="text-xs font-mono text-slate-400 shrink-0">2026-2-3</span></li>
+                        <li class="py-1.5 border-b border-slate-100 last:border-0 flex items-baseline justify-between gap-3"><a href="/MXD6-PET" class="text-sm text-slate-700 hover:text-sky-600 no-underline">MXD6 高阻隔尼龍 - 包裝輕量化解決方案</a><span class="text-xs font-mono text-slate-400 shrink-0">2026-2-2</span></li>
+                        <li class="py-1.5 border-b border-slate-100 last:border-0 flex items-baseline justify-between gap-3"><a href="/caco3" class="text-sm text-slate-700 hover:text-sky-600 no-underline">高碳酸鈣對系統的負面影響</a><span class="text-xs font-mono text-slate-400 shrink-0">2026-2-2</span></li>
+                        <li class="py-1.5 border-b border-slate-100 last:border-0 flex items-baseline justify-between gap-3"><a href="/solvent-blue-97" class="text-sm text-slate-700 hover:text-sky-600 no-underline">溶劑藍97應用與性能</a><span class="text-xs font-mono text-slate-400 shrink-0">2026-1-25</span></li>
+                        <li class="py-1.5 border-b border-slate-100 last:border-0 flex items-baseline justify-between gap-3"><a href="/HIDE" class="text-sm text-slate-700 hover:text-sky-600 no-underline">一次粒徑與最終分散粒徑對塗料遮蓋力影響深度報告</a><span class="text-xs font-mono text-slate-400 shrink-0">2026-1-21</span></li>
+                        <li class="py-1.5 border-b border-slate-100 last:border-0 flex items-baseline justify-between gap-3"><a href="/blue-pigment-guide" class="text-sm text-slate-700 hover:text-sky-600 no-underline">藍色有機顏料選擇指南：PB15:0, 15:1, 15:3, 15:4, 15:6 與 PB60 比較</a><span class="text-xs font-mono text-slate-400 shrink-0">2026-1-20</span></li>
+                        <li class="py-1.5 border-b border-slate-100 last:border-0 flex items-baseline justify-between gap-3"><a href="/mxd6-technology-report" class="text-sm text-slate-700 hover:text-sky-600 no-underline">高光澤玻纖增強尼龍 MXD6 技術報告 | 消除浮纖與鏡面效果</a><span class="text-xs font-mono text-slate-400 shrink-0">2026-1-18</span></li>
+                        <li class="py-1.5 border-b border-slate-100 last:border-0 flex items-baseline justify-between gap-3"><a href="/organic-pigment-heat-stability" class="text-sm text-slate-700 hover:text-sky-600 no-underline">有機顏料耐熱性與濃度關係研究 | 稀釋穩定性悖論</a><span class="text-xs font-mono text-slate-400 shrink-0">2026-1-1</span></li>
+                        <li class="py-1.5 border-b border-slate-100 last:border-0 flex items-baseline justify-between gap-3"><a href="/solvent-red-195" class="text-sm text-slate-700 hover:text-sky-600 no-underline">溶劑紅195 (Solvent Red 195) 應用與性能</a><span class="text-xs font-mono text-slate-400 shrink-0">2025-12-31</span></li>
+                        <li class="py-1.5 border-b border-slate-100 last:border-0 flex items-baseline justify-between gap-3"><a href="/pfas-regulation-pigment" class="text-sm text-slate-700 hover:text-sky-600 no-underline">PFAS 顏料替代攻略：P.Y.154、128、P.R.242 合規解決方案</a><span class="text-xs font-mono text-slate-400 shrink-0">2025-12-31</span></li>
+                        <li class="py-1.5 border-b border-slate-100 last:border-0 flex items-baseline justify-between gap-3"><a href="/nylon-pigment-tech" class="text-sm text-slate-700 hover:text-sky-600 no-underline">尼龍為何會變色？探討還原性對有機顏料的影響</a><span class="text-xs font-mono text-slate-400 shrink-0">2025-12-31</span></li>
+                        <li class="py-1.5 border-b border-slate-100 last:border-0 flex items-baseline justify-between gap-3"><a href="/solvent-yellow-98" class="text-sm text-slate-700 hover:text-sky-600 no-underline">溶劑黃98 (Solvent Yellow 98) 螢光黃概述</a><span class="text-xs font-mono text-slate-400 shrink-0">2025-12-23</span></li>
+                        <li class="py-1.5 border-b border-slate-100 last:border-0 flex items-baseline justify-between gap-3"><a href="/SG5" class="text-sm text-slate-700 hover:text-sky-600 no-underline">溶劑綠5 (Solvent Green 5) 綜合技術研究報告</a><span class="text-xs font-mono text-slate-400 shrink-0">2025-12-21</span></li>
+                        <li class="py-1.5 border-b border-slate-100 last:border-0 flex items-baseline justify-between gap-3"><a href="/solvent-yellow-33" class="text-sm text-slate-700 hover:text-sky-600 no-underline">溶劑黃33 (Solvent Yellow 33) 深度技術研究報告</a><span class="text-xs font-mono text-slate-400 shrink-0">2025-12-21</span></li>
+                        <li class="py-1.5 border-b border-slate-100 last:border-0 flex items-baseline justify-between gap-3"><a href="/SR135" class="text-sm text-slate-700 hover:text-sky-600 no-underline">溶劑紅135 (Solvent Red 135) 綜合技術研究報告</a><span class="text-xs font-mono text-slate-400 shrink-0">2025-12-21</span></li>
+                        <li class="py-1.5 border-b border-slate-100 last:border-0 flex items-baseline justify-between gap-3"><a href="/solvent-orange-63" class="text-sm text-slate-700 hover:text-sky-600 no-underline">溶劑橙63 (Solvent Orange 63) 技術與應用報告</a><span class="text-xs font-mono text-slate-400 shrink-0">2025-12-20</span></li>
+                        <li class="py-1.5 border-b border-slate-100 last:border-0 flex items-baseline justify-between gap-3"><a href="/SO60" class="text-sm text-slate-700 hover:text-sky-600 no-underline">溶劑橙60 (Solvent Orange 60) 技術與應用報告</a><span class="text-xs font-mono text-slate-400 shrink-0">2025-12-20</span></li>
+                        <li class="py-1.5 border-b border-slate-100 last:border-0 flex items-baseline justify-between gap-3"><a href="/PY191NEWS" class="text-sm text-slate-700 hover:text-sky-600 no-underline">顏料黃191 (PY191) 耐水耐酸技術解析</a><span class="text-xs font-mono text-slate-400 shrink-0">2025-12-11</span></li>
+                        <li class="py-1.5 border-b border-slate-100 last:border-0 flex items-baseline justify-between gap-3"><a href="/crystallization" class="text-sm text-slate-700 hover:text-sky-600 no-underline">半結晶 vs 非結晶塑料特性比較 &amp; MXD6 應用指南</a><span class="text-xs font-mono text-slate-400 shrink-0">2025-12-4</span></li>
+                        <li class="py-1.5 border-b border-slate-100 last:border-0 flex items-baseline justify-between gap-3"><a href="/sudan" class="text-sm text-slate-700 hover:text-sky-600 no-underline">蘇丹紅(Sudan Red)化學特性、毒理機制與食安風險評估報告</a><span class="text-xs font-mono text-slate-400 shrink-0">2025-12-3</span></li>
+                        <li class="py-1.5 border-b border-slate-100 last:border-0 flex items-baseline justify-between gap-3"><a href="/masterbatch-guide" class="text-sm text-slate-700 hover:text-sky-600 no-underline">色母：定義、功能、限制</a><span class="text-xs font-mono text-slate-400 shrink-0">2025-10-21</span></li>
+                        <li class="py-1.5 border-b border-slate-100 last:border-0 flex items-baseline justify-between gap-3"><a href="/plastic-processing-guide" class="text-sm text-slate-700 hover:text-sky-600 no-underline">塑膠加工中顏料熱降解的預防與控制精要</a><span class="text-xs font-mono text-slate-400 shrink-0">2025-10-6</span></li>
+                        <li class="py-1.5 border-b border-slate-100 last:border-0 flex items-baseline justify-between gap-3"><a href="/tinctorial-strength-report" class="text-sm text-slate-700 hover:text-sky-600 no-underline">有機顏料著色力（Tinctorial Strength）數值詳解</a><span class="text-xs font-mono text-slate-400 shrink-0">2025-9-23</span></li>
+                        <li class="py-1.5 border-b border-slate-100 last:border-0 flex items-baseline justify-between gap-3"><a href="/mxd6m6400" class="text-sm text-slate-700 hover:text-sky-600 no-underline">MXD6 阻氣材料：延長產品保鮮期的最佳選擇</a><span class="text-xs font-mono text-slate-400 shrink-0">2025-8-1</span></li>
+                        <li class="py-1.5 border-b border-slate-100 last:border-0 flex items-baseline justify-between gap-3"><a href="/nl-mxd6" class="text-sm text-slate-700 hover:text-sky-600 no-underline">MXD6 高性能工程塑膠新選擇：MXD6 如何滿足您的多樣化需求</a><span class="text-xs font-mono text-slate-400 shrink-0">2025-8-1</span></li>
+                        <li class="py-1.5 border-b border-slate-100 last:border-0 flex items-baseline justify-between gap-3"><a href="/solventdyes" class="text-sm text-slate-700 hover:text-sky-600 no-underline">溶劑染料 (Solvent Dyes) 在塑膠著色中的應用：類型、限制與實務考量</a><span class="text-xs font-mono text-slate-400 shrink-0">2025-6-6</span></li>
+                        <li class="py-1.5 border-b border-slate-100 last:border-0 flex items-baseline justify-between gap-3"><a href="/performance" class="text-sm text-slate-700 hover:text-sky-600 no-underline">有機顏料性能與意義</a><span class="text-xs font-mono text-slate-400 shrink-0">2025-4-7</span></li>
+                        <li class="py-1.5 border-b border-slate-100 last:border-0 flex items-baseline justify-between gap-3"><a href="/pigmentin" class="text-sm text-slate-700 hover:text-sky-600 no-underline">有機顏料的使用注意事項與案例分析</a><span class="text-xs font-mono text-slate-400 shrink-0">2025-3-4</span></li>
+                        <li class="py-1.5 border-b border-slate-100 last:border-0 flex items-baseline justify-between gap-3"><a href="/mxd6" class="text-sm text-slate-700 hover:text-sky-600 no-underline">MXD6 高性能半芳香族聚醯胺材料指南</a><span class="text-xs font-mono text-slate-400 shrink-0">2025-3-4</span></li>
+                        <li class="py-1.5 border-b border-slate-100 last:border-0 flex items-baseline justify-between gap-3"><a href="/FWAs" class="text-sm text-slate-700 hover:text-sky-600 no-underline">螢光增白劑：種類、性能與應用指南</a><span class="text-xs font-mono text-slate-400 shrink-0">2025-3-3</span></li>
+                        <li class="py-1.5 border-b border-slate-100 last:border-0 flex items-baseline justify-between gap-3"><a href="/concealment" class="text-sm text-slate-700 hover:text-sky-600 no-underline">有機顏料的遮蔽性：粒徑大小的關鍵影響</a><span class="text-xs font-mono text-slate-400 shrink-0">2025-2-7</span></li>
+                        <li class="py-1.5 border-b border-slate-100 last:border-0 flex items-baseline justify-between gap-3"><a href="/PO72" class="text-sm text-slate-700 hover:text-sky-600 no-underline">高性能顏料橙 72（PO72）產品介紹</a><span class="text-xs font-mono text-slate-400 shrink-0">2025-2-5</span></li>
+                        <li class="py-1.5 border-b border-slate-100 last:border-0 flex items-baseline justify-between gap-3"><a href="/Pigment%20change%20suggestions" class="text-sm text-slate-700 hover:text-sky-600 no-underline">在工業應用中，替換有機顏料的挑戰與解決方案</a><span class="text-xs font-mono text-slate-400 shrink-0">2025-1-1</span></li>
+                        <li class="py-1.5 border-b border-slate-100 last:border-0 flex items-baseline justify-between gap-3"><a href="/pigment-migration" class="text-sm text-slate-700 hover:text-sky-600 no-underline">有機顏料遷移的成因與探討</a><span class="text-xs font-mono text-slate-400 shrink-0">2024-12-20</span></li>
+                        <li class="py-1.5 border-b border-slate-100 last:border-0 flex items-baseline justify-between gap-3"><a href="/benzidine-pigments" class="text-sm text-slate-700 hover:text-sky-600 no-underline">聯苯胺顏料與相關法律規範概述</a><span class="text-xs font-mono text-slate-400 shrink-0">2024-12-10</span></li>
+                        <li class="py-1.5 border-b border-slate-100 last:border-0 flex items-baseline justify-between gap-3"><a href="/fluorescent/" class="text-sm text-slate-700 hover:text-sky-600 no-underline">認識螢光增白劑</a><span class="text-xs font-mono text-slate-400 shrink-0">2024-12-5</span></li>
+                        <li class="py-1.5 border-b border-slate-100 last:border-0 flex items-baseline justify-between gap-3"><a href="/organic-pigments" class="text-sm text-slate-700 hover:text-sky-600 no-underline">什麼是有機顏料？</a><span class="text-xs font-mono text-slate-400 shrink-0">2024-11-18</span></li>
+                        <li class="py-1.5 border-b border-slate-100 last:border-0 flex items-baseline justify-between gap-3"><a href="/solvent-dyes" class="text-sm text-slate-700 hover:text-sky-600 no-underline">認識溶劑染料</a><span class="text-xs font-mono text-slate-400 shrink-0">2024-11-10</span></li>
+                        <li class="py-1.5 border-b border-slate-100 last:border-0 flex items-baseline justify-between gap-3"><a href="/有機顏料-環保" class="text-sm text-slate-700 hover:text-sky-600 no-underline">有機顏料替代重金屬顏料的解決方案</a><span class="text-xs font-mono text-slate-400 shrink-0">2024-10-5</span></li>
+                        <li class="py-1.5 border-b border-slate-100 last:border-0 flex items-baseline justify-between gap-3"><a href="/products" class="text-sm text-slate-700 hover:text-sky-600 no-underline">目前顏料主要銷售品種</a><span class="text-xs font-mono text-slate-400 shrink-0">2024-10-5</span></li>
+                    </ul>
+                </details>
             </div>
         </section>
 
@@ -887,10 +938,10 @@
             { date: "2025-3-3", link: "/FWAs", title: "螢光增白劑：種類、性能與應用指南", category: "functional" },
             { date: "2025-2-7", link: "/concealment", title: "有機顏料的遮蔽性：粒徑大小的關鍵影響", category: "pigment" },
             { date: "2025-2-5", link: "/PO72", title: "高性能顏料橙 72（PO72）產品介紹", category: "pigment" },
-            { date: "2025-1-1", link: "/Pigment change suggestions", title: "在工業應用中，替換有機顏料的挑戰與解決方案", category: "tech" },
+            { date: "2025-1-1", link: "/Pigment%20change%20suggestions", title: "在工業應用中，替換有機顏料的挑戰與解決方案", category: "tech" },
             { date: "2024-12-20", link: "/pigment-migration", title: "有機顏料遷移的成因與探討", category: "pigment" },
             { date: "2024-12-10", link: "/benzidine-pigments", title: "聯苯胺顏料與相關法律規範概述", category: "tech" },
-            { date: "2024-12-5", link: "/fluorescent", title: "認識螢光增白劑", category: "functional" },
+            { date: "2024-12-5", link: "/fluorescent/", title: "認識螢光增白劑", category: "functional" },
             { date: "2024-11-18", link: "/organic-pigments", title: "什麼是有機顏料？", category: "pigment" },
             { date: "2024-11-10", link: "/solvent-dyes", title: "認識溶劑染料", category: "pigment" },
             { date: "2024-10-5", link: "/有機顏料-環保", title: "有機顏料替代重金屬顏料的解決方案", category: "pigment" },

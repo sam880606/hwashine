@@ -194,11 +194,22 @@
   <script>
     document.addEventListener('DOMContentLoaded', () => {
       const params = new URLSearchParams(window.location.search);
-      const prod = params.get('product');
-      const type = params.get('type');
-      if (prod) document.getElementById('inq-product').value = prod;
-      if (type === 'sample') document.getElementById('inq-type').value = 'Lab Sample Request';
-      if (type === 'replace') document.getElementById('inq-type').value = 'Alternative / Regulatory Replacement';
+      const prod = (params.get('product') || '').trim();
+      const cas = (params.get('cas') || '').trim();
+      const type = (params.get('type') || '').toLowerCase();
+      const prodInput = document.getElementById('inq-product');
+      const typeSelect = document.getElementById('inq-type');
+      if (prodInput) {
+        if (prod && cas) prodInput.value = `${prod} (CAS: ${cas})`;
+        else if (prod) prodInput.value = prod;
+        else if (cas) prodInput.value = `CAS: ${cas}`;
+      }
+      if (typeSelect) {
+        if (type === 'sample') typeSelect.value = 'Lab Sample Request';
+        else if (type === 'replace' || type === 'compliance') typeSelect.value = 'Alternative / Regulatory Replacement';
+        else if (type === 'quote' || type === 'tds') typeSelect.value = 'Quotation & TDS';
+        else if (type === 'consult') typeSelect.value = 'General Technical Support';
+      }
 
       const form = document.getElementById('en-inquiry-form');
       const statusBox = document.getElementById('en-form-status');

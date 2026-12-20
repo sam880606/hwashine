@@ -510,6 +510,8 @@
                 <!-- 恢復為原生的 HTML 表單送出，target="_blank" 會開啟 Formspree 驗證頁面，避免被阻擋 -->
                 <form action="https://formspree.io/f/xblrnwnz" method="POST" target="_blank" class="space-y-6">
                     <input type="text" name="_gotcha" style="display:none !important" tabindex="-1" autocomplete="off">
+                    <input type="hidden" name="product" value="高純度螢光紅 305 (Fluorescent Red 305)">
+                    <input type="hidden" name="source_page" value="https://hwashine.tw/red305">
                     <div class="grid md:grid-cols-2 gap-6">
                         <div>
                             <label class="block text-sm font-medium text-textGray mb-2">公司名稱 *</label>
@@ -553,18 +555,13 @@
         </div>
     </section>
 
-        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
-        <div class="rounded-xl border border-white/10 bg-white/5 p-4 text-xs text-textGray leading-relaxed">
-            <strong class="text-white">法律與技術免責聲明：</strong>本頁所載之物化數據、耐熱／耐光／耐遷移評級、顏色參考及各國法規評估資訊（含 RoHS、REACH / SVHC、無鹵素、PFAS-Free、FDA 食品接觸與 EN 71 等），均彙整自公開化學文獻與業界標準典型值，僅供工程研發與前期選型參考，不構成具法律約束力之規格保證、特定用途擔保或法規認證。實際產品之雜質含量與法規合規性可能因具體供應牌號、添加比例、樹脂配方及加工條件而異；正式量產或涉食品接觸／醫療／玩具等法規應用前，請務必向本公司索取對應批次之檢驗報告（COA）、安全資料表（SDS）與合規聲明（DoC），並於實際產線條件下完成獨立驗證測試。
-        </div>
-    </div></main><custom-footer></custom-footer>
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
+                <aside class="hs-disclaimer-box" aria-label="法律與技術免責聲明">
+                    <strong>法律與技術免責聲明：</strong>本頁所載之物化數據、耐熱／耐光／耐遷移評級、顏色參考及各國法規評估資訊（含 RoHS、REACH / SVHC、無鹵素、PFAS-Free、FDA 食品接觸與 EN 71 等），均彙整自公開化學文獻與業界標準典型值，僅供工程研發與前期選型參考，不構成具法律約束力之規格保證、特定用途擔保或法規認證。實際產品之雜質含量與法規合規性可能因具體供應牌號、添加比例、樹脂配方及加工條件而異；正式量產或涉食品接觸／醫療／玩具等法規應用前，請務必向本公司索取對應批次之檢驗報告（COA）、安全資料表（SDS）與合規聲明（DoC），並於實際產線條件下完成獨立驗證測試。
+                </aside>
+            </div></main><custom-footer></custom-footer>
 
     <script>
-        // Mobile Menu Toggle
-        const btn = document.getElementById('mobile-menu-btn'); const menu = document.getElementById('mobile-menu'); if (btn && menu) btn.addEventListener('click', () => {
-            menu.classList.toggle('hidden');
-        });
-
         // 顯示 DIN EN ISO 4892-2 測試說明 Modal
         function showTestInfoModal() {
             const modalHtml = `

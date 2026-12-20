@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" href="/favicon.ico" type="image/x-icon">
+  <title>找不到頁面 (404) | 華翔興業有限公司 Hwa Shine</title>
+  <script>
+    (function () {
+      var p = (window.location.pathname || '').toLowerCase();
+      if (p === '/en' || p.indexOf('/en/') === 0) {
+        document.documentElement.lang = 'en';
+        document.title = 'Page Not Found (404) | Hwa Shine Co., Ltd.';
+      }
+    })();
+  </script>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="/assets/css/theme.css">
+  <script src="/components.js" defer></script>
+</head>
+<body class="hs-dark flex flex-col min-h-screen">
+  <custom-header compact="true"></custom-header>
+  <section class="hs-hero">
+    <div class="hs-hero-inner">
+      <div class="hs-hero-badge">HTTP 404 · NOT FOUND</div>
+      <h1 id="err-title">找不到您要造訪的頁面</h1>
+      <p id="err-subtitle">您輸入的網址可能已更名、移至新版專區，或大小寫格式有誤。</p>
+    </div>
+  </section>
+
+  <main class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12 w-full">
+    <div id="redirect-hint" class="hidden mb-6 rounded-2xl border border-sky-200 bg-sky-50 p-5 text-sky-950 shadow-sm">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+        <div class="text-sm leading-relaxed">
+          <strong id="redirect-hint-title">偵測到相似的正確網址：</strong>
+          <span id="redirect-hint-text" class="font-mono font-semibold text-sky-700"></span>
+        </div>
+        <a id="redirect-hint-link" href="/" class="hs-btn hs-btn-primary text-sm shrink-0">立即前往 →</a>
+      </div>
+    </div>
+
+    <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-8">
+      <h2 id="nav-heading" class="hs-section-title">快速前往常用專區</h2>
+      <div id="quick-links" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+        <a href="/products" class="p-4 rounded-xl border border-slate-200 hover:border-sky-400 hover:shadow-sm transition-all no-underline block">
+          <div class="text-sky-600 text-lg mb-1"><i class="fas fa-swatchbook"></i></div>
+          <div class="font-bold text-slate-900">產品總表 (48 項)</div>
+          <div class="text-xs text-slate-500 mt-0.5">44 款有機顏料與全產品線</div>
+        </a>
+        <a href="/solvent-dyes-showcase" class="p-4 rounded-xl border border-slate-200 hover:border-sky-400 hover:shadow-sm transition-all no-underline block">
+          <div class="text-sky-600 text-lg mb-1"><i class="fas fa-tint"></i></div>
+          <div class="font-bold text-slate-900">溶劑染料專區</div>
+          <div class="text-xs text-slate-500 mt-0.5">36 款塑膠可溶性染料規格</div>
+        </a>
+        <a href="/fluorescent/" class="p-4 rounded-xl border border-slate-200 hover:border-sky-400 hover:shadow-sm transition-all no-underline block">
+          <div class="text-sky-600 text-lg mb-1"><i class="fas fa-sun"></i></div>
+          <div class="font-bold text-slate-900">螢光增白劑專區</div>
+          <div class="text-xs text-slate-500 mt-0.5">OB / OB-1 / KCB / KSN / FP-127</div>
+        </a>
+        <a href="/titanium-dioxide-showcase" class="p-4 rounded-xl border border-slate-200 hover:border-sky-400 hover:shadow-sm transition-all no-underline block">
+          <div class="text-sky-600 text-lg mb-1"><i class="fas fa-cubes"></i></div>
+          <div class="font-bold text-slate-900">鈦白粉 TiO₂ 專區</div>
+          <div class="text-xs text-slate-500 mt-0.5">硫酸法 / 氯化法 / 高純 14 牌號</div>
+        </a>
+        <a href="/PA-MXD6/indexMXD6" class="p-4 rounded-xl border border-slate-200 hover:border-sky-400 hover:shadow-sm transition-all no-underline block">
+          <div class="text-sky-600 text-lg mb-1"><i class="fas fa-shield-alt"></i></div>
+          <div class="font-bold text-slate-900">PA-MXD6 阻氣尼龍</div>
+          <div class="text-xs text-slate-500 mt-0.5">M5800 / M5800H / M6100 / M6400</div>
+        </a>
+        <a href="/contact" class="p-4 rounded-xl border border-slate-200 hover:border-sky-400 hover:shadow-sm transition-all no-underline block">
+          <div class="text-sky-600 text-lg mb-1"><i class="fas fa-envelope"></i></div>
+          <div class="font-bold text-slate-900">聯絡我們 / 索樣</div>
+          <div class="text-xs text-slate-500 mt-0.5">TDS / SDS / COA 與打樣支援</div>
+        </a>
+      </div>
+      <div class="mt-6 pt-5 border-t border-slate-100 flex flex-wrap gap-3">
+        <a id="home-btn" href="/" class="hs-btn hs-btn-primary">返回首頁</a>
+        <a id="tool-btn" href="/tool" class="hs-btn hs-btn-outline">顏料 Hue &amp; Chroma 座標圖</a>
+      </div>
+    </div>
+  </main>
+
+  <custom-footer></custom-footer>
+
+  <script>
+    (function () {
+      var SLUG_MAP = {"/about":"/about","/air blocking":"/Air blocking","/benzidine-pigments":"/benzidine-pigments","/blue-pigment-guide":"/blue-pigment-guide","/caco3":"/caco3","/china-chemical-automation-report":"/china-chemical-automation-report","/concealment":"/concealment","/contact":"/contact","/crystallization":"/crystallization","/dyeuse":"/dyeuse","/exhibition-qicai-intermediates":"/exhibition-qicai-intermediates","/fda-pigment-report":"/fda-pigment-report","/fwas":"/FWAs","/hide":"/HIDE","/":"/","/influence":"/Influence","/masterbatch-engineering-transparent":"/masterbatch-engineering-transparent","/masterbatch-guide":"/masterbatch-guide","/masterbatch-pet":"/masterbatch-pet","/masterbatch-polyamide":"/masterbatch-polyamide","/masterbatch-polyolefin":"/masterbatch-polyolefin","/masterbatch-pvc-elastomers":"/masterbatch-pvc-elastomers","/mxd6-pet":"/MXD6-PET","/mxd6-technology-report":"/mxd6-technology-report","/mxd6":"/mxd6","/mxd6m6400":"/mxd6m6400","/nl-mxd6":"/nl-mxd6","/nylon-pigment-tech":"/nylon-pigment-tech","/organic-pigment-heat-stability":"/organic-pigment-heat-stability","/organic-pigment-history":"/organic-pigment-history","/organic-pigments":"/organic-pigments","/pb15-0":"/PB15-0","/pb15-1":"/PB15-1","/pb15-3":"/PB15-3","/pb15-4":"/PB15-4","/pb15-6":"/PB15-6","/pb60":"/PB60","/pbr25":"/PBr25","/performance":"/performance","/pfas-regulation-pigment":"/pfas-regulation-pigment","/pigment change suggestions":"/Pigment change suggestions","/pigment-migration":"/pigment-migration","/pigment-photocatalysis-report":"/pigment-photocatalysis-report","/pigment-yellow-83":"/pigment-yellow-83","/pigmentin":"/pigmentin","/pigmentred176":"/Pigmentred176","/plastic-processing-guide":"/plastic-processing-guide","/po13":"/PO13","/po34":"/PO34","/po36":"/PO36","/po43":"/PO43","/po64":"/PO64","/po72":"/PO72","/ppwr-report":"/ppwr-report","/pr122":"/PR122","/pr144":"/PR144","/pr146":"/PR146","/pr149":"/PR149","/pr166-replace-pr53-1-guide":"/pr166-replace-pr53-1-guide","/pr166":"/PR166","/pr168":"/PR168","/pr170":"/PR170","/pr177":"/PR177","/pr185":"/PR185","/pr208":"/PR208","/pr242":"/PR242","/pr254":"/PR254","/privacy":"/privacy","/products":"/products","/pv19":"/PV19","/pv23":"/PV23","/py110":"/PY110","/py128":"/PY128","/py138":"/PY138","/py139":"/PY139","/py14":"/PY14","/py150":"/PY150","/py151":"/PY151","/py154":"/PY154","/py155":"/PY155","/py175":"/PY175","/py180":"/PY180","/py181":"/PY181","/py191":"/PY191","/py191news":"/PY191NEWS","/py192":"/PY192","/py74":"/PY74","/py83":"/PY83","/red-pigment-guide":"/red-pigment-guide","/red305":"/red305","/sg5":"/SG5","/so60":"/SO60","/solvent-black-27":"/solvent-black-27","/solvent-blue-104":"/solvent-blue-104","/solvent-blue-35":"/solvent-blue-35","/solvent-blue-67":"/solvent-blue-67","/solvent-blue-78":"/solvent-blue-78","/solvent-blue-97":"/solvent-blue-97","/solvent-dye-intermediates-price-surge-2026":"/solvent-dye-intermediates-price-surge-2026","/solvent-dyes-showcase":"/solvent-dyes-showcase","/solvent-dyes":"/solvent-dyes","/solvent-green-28":"/solvent-green-28","/solvent-green-3":"/solvent-green-3","/solvent-orange-63":"/solvent-orange-63","/solvent-red-111":"/solvent-red-111","/solvent-red-149":"/solvent-red-149","/solvent-red-168":"/solvent-red-168","/solvent-red-179":"/solvent-red-179","/solvent-red-195":"/solvent-red-195","/solvent-red-207":"/solvent-red-207","/solvent-red-52":"/solvent-red-52","/solvent-violet-13":"/solvent-violet-13","/solvent-yellow-114":"/solvent-yellow-114","/solvent-yellow-133":"/solvent-yellow-133","/solvent-yellow-33":"/solvent-yellow-33","/solvent-yellow-98":"/solvent-yellow-98","/solventdyes":"/solventdyes","/sr135":"/SR135","/sudan":"/sudan","/test-standards-guide":"/test-standards-guide","/tinctorial-strength-report":"/tinctorial-strength-report","/tio2-guide":"/tio2-guide","/titanium-dioxide-guide":"/titanium-dioxide-guide","/titanium-dioxide-showcase":"/titanium-dioxide-showcase","/titanium":"/Titanium","/tool":"/tool","/yellow-pigment-guide":"/yellow-pigment-guide","/有機顏料-環保":"/有機顏料-環保","/en/about":"/en/about","/en/contact":"/en/contact","/en":"/en/","/en/pb15-0":"/en/PB15-0","/en/pb15-1":"/en/PB15-1","/en/pb15-3":"/en/PB15-3","/en/pb15-4":"/en/PB15-4","/en/pb15-6":"/en/PB15-6","/en/pb60":"/en/PB60","/en/pbr25":"/en/PBr25","/en/pigmentred176":"/en/Pigmentred176","/en/po13":"/en/PO13","/en/po34":"/en/PO34","/en/po36":"/en/PO36","/en/po43":"/en/PO43","/en/po64":"/en/PO64","/en/po72":"/en/PO72","/en/pr122":"/en/PR122","/en/pr144":"/en/PR144","/en/pr146":"/en/PR146","/en/pr149":"/en/PR149","/en/pr166":"/en/PR166","/en/pr168":"/en/PR168","/en/pr170":"/en/PR170","/en/pr177":"/en/PR177","/en/pr185":"/en/PR185","/en/pr208":"/en/PR208","/en/pr242":"/en/PR242","/en/pr254":"/en/PR254","/en/privacy":"/en/privacy","/en/products":"/en/products","/en/pv19":"/en/PV19","/en/pv23":"/en/PV23","/en/py110":"/en/PY110","/en/py128":"/en/PY128","/en/py138":"/en/PY138","/en/py139":"/en/PY139","/en/py14":"/en/PY14","/en/py150":"/en/PY150","/en/py151":"/en/PY151","/en/py154":"/en/PY154","/en/py155":"/en/PY155","/en/py175":"/en/PY175","/en/py180":"/en/PY180","/en/py181":"/en/PY181","/en/py191":"/en/PY191","/en/py192":"/en/PY192","/en/py74":"/en/PY74","/en/py83":"/en/PY83","/en/sg5":"/en/SG5","/en/so60":"/en/SO60","/en/solvent-black-27":"/en/solvent-black-27","/en/solvent-blue-104":"/en/solvent-blue-104","/en/solvent-blue-35":"/en/solvent-blue-35","/en/solvent-blue-67":"/en/solvent-blue-67","/en/solvent-blue-78":"/en/solvent-blue-78","/en/solvent-blue-97":"/en/solvent-blue-97","/en/solvent-dyes-showcase":"/en/solvent-dyes-showcase","/en/solvent-green-28":"/en/solvent-green-28","/en/solvent-green-3":"/en/solvent-green-3","/en/solvent-orange-63":"/en/solvent-orange-63","/en/solvent-red-111":"/en/solvent-red-111","/en/solvent-red-149":"/en/solvent-red-149","/en/solvent-red-168":"/en/solvent-red-168","/en/solvent-red-179":"/en/solvent-red-179","/en/solvent-red-195":"/en/solvent-red-195","/en/solvent-red-207":"/en/solvent-red-207","/en/solvent-red-52":"/en/solvent-red-52","/en/solvent-violet-13":"/en/solvent-violet-13","/en/solvent-yellow-114":"/en/solvent-yellow-114","/en/solvent-yellow-133":"/en/solvent-yellow-133","/en/solvent-yellow-33":"/en/solvent-yellow-33","/en/solvent-yellow-98":"/en/solvent-yellow-98","/en/sr135":"/en/SR135","/en/test-standards-guide":"/en/test-standards-guide","/en/fluorescent/127":"/en/fluorescent/127","/en/fluorescent":"/en/fluorescent/","/en/fluorescent/kcb":"/en/fluorescent/kcb","/en/fluorescent/ksn":"/en/fluorescent/ksn","/en/fluorescent/ob-1":"/en/fluorescent/ob-1","/en/fluorescent/ob":"/en/fluorescent/ob","/fluorescent/127":"/fluorescent/127","/fluorescent":"/fluorescent/","/fluorescent/kcb":"/fluorescent/kcb","/fluorescent/ksn":"/fluorescent/ksn","/fluorescent/ob-1":"/fluorescent/ob-1","/fluorescent/ob":"/fluorescent/ob","/intermediates/1-3-bac":"/intermediates/1-3-bac","/intermediates/1-3-h6xdi":"/intermediates/1-3-h6xdi","/intermediates/1-4-bac":"/intermediates/1-4-bac","/intermediates/1-4-h6xdi":"/intermediates/1-4-h6xdi","/intermediates/mxda":"/intermediates/mxda","/intermediates/ppdi":"/intermediates/ppdi","/intermediates/tcd-alcohol-dm":"/intermediates/tcd-alcohol-dm","/intermediates/tcd-alcohol-m":"/intermediates/tcd-alcohol-m","/intermediates/tcd-diamine":"/intermediates/tcd-diamine","/intermediates/xdi":"/intermediates/xdi","/pa-mxd6/about":"/PA-MXD6/about","/pa-mxd6/indexmxd6":"/PA-MXD6/indexMXD6","/pa-mxd6/products":"/PA-MXD6/products","/pa-mxd6/solution-drone":"/PA-MXD6/solution-drone","/pa-mxd6/solutions":"/PA-MXD6/solutions","/en/titanium-dioxide-showcase":"/en/titanium-dioxide-showcase","/en/pa-mxd6/indexmxd6":"/en/PA-MXD6/indexMXD6","/pr176":"/Pigmentred176","/en/pr176":"/en/Pigmentred176","/pfas":"/pfas-regulation-pigment","/po72new":"/PO72","/pa-mxd6":"/PA-MXD6/indexMXD6","/pa-mxd6/contact":"/contact","/en/pa-mxd6":"/en/PA-MXD6/indexMXD6"};
+      var rawPath = window.location.pathname || '/';
+      var decoded = rawPath;
+      try { decoded = decodeURIComponent(rawPath); } catch (_) {}
+      var normalized = decoded.replace(/\.html$/i, '').replace(/\/+$/, '').toLowerCase() || '/';
+      var isEn = normalized === '/en' || normalized.indexOf('/en/') === 0;
+
+      if (isEn) {
+        document.getElementById('err-title').textContent = 'Page Not Found';
+        document.getElementById('err-subtitle').textContent = 'The page you requested may have been moved, renamed, or typed with different capitalization.';
+        document.getElementById('nav-heading').textContent = 'Explore Our Key Hubs';
+        document.getElementById('redirect-hint-title').textContent = 'Did you mean: ';
+        document.getElementById('redirect-hint-link').textContent = 'Go Now →';
+        document.getElementById('home-btn').textContent = 'Back to Home';
+        document.getElementById('home-btn').href = '/en/';
+        document.getElementById('tool-btn').style.display = 'none';
+        document.getElementById('quick-links').innerHTML = [
+          ['<i class="fas fa-swatchbook"></i>', '/en/products', 'Product Catalog (48 Grades)', '44 organic pigments & specialty lines'],
+          ['<i class="fas fa-tint"></i>', '/en/solvent-dyes-showcase', 'Solvent Dyes', '36 polymer-soluble dye specs'],
+          ['<i class="fas fa-sun"></i>', '/en/fluorescent/', 'Optical Brighteners', 'OB / OB-1 / KCB / KSN / FP-127'],
+          ['<i class="fas fa-cubes"></i>', '/en/titanium-dioxide-showcase', 'Titanium Dioxide (TiO₂)', '14 sulfate, chloride & high-purity grades'],
+          ['<i class="fas fa-shield-alt"></i>', '/en/PA-MXD6/indexMXD6', 'PA-MXD6 Barrier Nylon', 'M5800 / M5800H / M6100 / M6400'],
+          ['<i class="fas fa-envelope"></i>', '/en/contact', 'Contact & Samples', 'TDS / SDS / COA & lab samples']
+        ].map(function (it) {
+          return '<a href="' + it[1] + '" class="p-4 rounded-xl border border-slate-200 hover:border-sky-400 hover:shadow-sm transition-all no-underline block">' +
+            '<div class="text-sky-600 text-lg mb-1">' + it[0] + '</div>' +
+            '<div class="font-bold text-slate-900">' + it[2] + '</div>' +
+            '<div class="text-xs text-slate-500 mt-0.5">' + it[3] + '</div></a>';
+        }).join('');
+      }
+
+      var match = SLUG_MAP[normalized];
+      if (match && match !== rawPath) {
+        var hint = document.getElementById('redirect-hint');
+        var target = match + (window.location.search || '') + (window.location.hash || '');
+        document.getElementById('redirect-hint-text').textContent = match;
+        document.getElementById('redirect-hint-link').href = target;
+        hint.classList.remove('hidden');
+        // Auto-redirect only on pure case/extension mismatch
+        if (decoded.toLowerCase().replace(/\.html$/i, '').replace(/\/+$/, '') === match.toLowerCase().replace(/\/+$/, '')) {
+          window.location.replace(target);
+        }
+      }
+    })();
+  </script>
+</body>
+</html>

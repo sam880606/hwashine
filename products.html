@@ -462,110 +462,7 @@
       color: #0369a1;
       border-color: rgba(2, 132, 199, 0.28);
     }
-
-    /* --- 4. Modal & Floating Contact --- */
-    .modal-overlay {
-      display: none;
-      position: fixed;
-      inset: 0;
-      background-color: rgba(5, 9, 17, 0.78);
-      backdrop-filter: blur(6px);
-      z-index: 2000;
-      justify-content: center;
-      align-items: center;
-    }
-
-    .modal-overlay.open { display: flex; }
-
-    .modal-card {
-      background: var(--hs-bg-card);
-      border: 1px solid var(--hs-border-default);
-      width: 92%;
-      max-width: 600px;
-      max-height: 88vh;
-      border-radius: 14px;
-      box-shadow: var(--hs-shadow-lg);
-      display: flex;
-      flex-direction: column;
-      overflow: hidden;
-    }
-
-    .modal-header {
-      background: linear-gradient(135deg, #0f172a, #1e3a5f);
-      border-bottom: 1px solid var(--hs-border-subtle);
-      padding: 1.4rem 1.6rem;
-      color: #ffffff;
-      display: flex;
-      justify-content: space-between;
-      align-items: start;
-    }
-
-    .modal-title h2 { margin: 0; font-size: 1.4rem; color: #ffffff; }
-    .modal-subtitle {
-      font-family: var(--hs-font-mono);
-      color: var(--hs-brand-primary);
-      font-size: 0.9rem;
-      margin-top: 0.25rem;
-      display: block;
-    }
-
-    .close-modal-btn {
-      background: rgba(255, 255, 255, 0.14);
-      border: 1px solid rgba(255, 255, 255, 0.22);
-      color: #ffffff;
-      width: 34px;
-      height: 34px;
-      border-radius: 50%;
-      font-size: 1.15rem;
-      cursor: pointer;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-    }
-
-    .close-modal-btn:hover { background: rgba(255, 255, 255, 0.28); }
-
-    .modal-body {
-      padding: 1.6rem;
-      overflow-y: auto;
-      color: var(--hs-text-secondary);
-      line-height: 1.75;
-    }
-
-    .modal-section-title {
-      font-weight: 700;
-      color: var(--hs-text-primary);
-      margin: 1.25rem 0 0.5rem;
-      display: block;
-      border-left: 3px solid var(--hs-brand-primary);
-      padding-left: 10px;
-    }
-
-    .modal-section-title:first-child { margin-top: 0; }
-    .modal-tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 0.5rem; }
-
-    .modal-footer {
-      padding: 1rem 1.6rem;
-      border-top: 1px solid var(--hs-border-subtle);
-      background: var(--hs-bg-surface);
-      text-align: right;
-    }
-
-    .contact-modal-btn {
-      display: inline-block;
-      background: var(--hs-brand-primary-strong);
-      color: #ffffff !important;
-      padding: 0.6rem 1.5rem;
-      border-radius: 8px;
-      text-decoration: none;
-      font-weight: 600;
-      border: 1px solid rgba(56, 189, 248, 0.45);
-    }
-
-    .contact-modal-btn:hover {
-      background: var(--hs-brand-primary);
-      color: #080d17 !important;
-    }
+    /* --- 4. Floating Contact --- */
 
     .float-btn {
       position: fixed;
@@ -744,14 +641,14 @@
   <!-- 3.5 測試標準基準說明 -->
   <div class="std-notice-bar">
     <div>
-      <strong>測試標準基準：</strong>有機顏料卡片之「綜合性能／耐光」採 <strong>1–8 級藍色羊毛尺</strong>，「耐溫」採 <strong>1–5 級塑膠加工相對刻度</strong>（DIN EN 12877 5 分鐘停留基準）。塗料有氧烘烤（20–30 分鐘）與耐候灰卡（1–5 級）評估條件不同，
+      <strong>測試標準基準：</strong>有機顏料卡片之「耐光性」採 <strong>1–8 級藍色羊毛尺</strong>，「耐溫」採 <strong>1–5 級塑膠加工相對刻度</strong>（DIN EN 12877 5 分鐘停留基準）。塗料有氧烘烤（20–30 分鐘）與耐候灰卡（1–5 級）評估條件不同，
     </div>
     <a href="/test-standards-guide">查看塑膠 vs. 塗料測試標準對照指南 →</a> · <a href="/masterbatch-guide">查看五大材質色母選型指南 →</a>
   </div>
 <div id="product-grid" class="product-grid">
 
     <!-- ==================== 有機顏料：藍色系 ==================== -->
-    <a href="https://hwashine.tw/PB15-0" target="_blank" rel="noopener" class="product-card" data-type="organic" data-color="藍色" data-apps="高耐候,無鹵素" data-search="pb15:0 顏料藍 15:0">
+    <a href="/PB15-0" class="product-card" data-type="organic" data-color="藍色" data-apps="高耐候,無鹵素" data-search="pb15:0 顏料藍 15:0 pigment blue 15:0 α-cupc 147-14-8 74160 銅酞菁">
       <div class="color-display">
         <div class="mass-tone" style="background-color: #1941E6;"><div class="color-tag">本色</div></div>
         <div class="tint-tone" style="background-color: #2A8CF5;"><div class="color-tag">沖淡</div></div>
@@ -760,7 +657,7 @@
         <div class="card-header"><span class="product-code">PB15:0</span><span class="ci-badge">Organic</span></div>
         <h2 class="product-name">顏料藍 15:0</h2>
         <div class="specs-container">
-          <div class="specs-row"><span class="spec-label">綜合性能</span><div class="visual-bar light v-8"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">8</span></div>
+          <div class="specs-row"><span class="spec-label">耐光性</span><div class="visual-bar light v-8"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">8</span></div>
           <div class="specs-row"><span class="spec-label">耐溫</span><div class="visual-bar heat v-2"><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">2</span></div>
           <div class="specs-row"><span class="spec-label">成本</span><div class="visual-bar cost v-1"><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">1</span></div>
         </div>
@@ -768,7 +665,7 @@
       </div>
     </a>
 
-    <a href="https://hwashine.tw/PB15-1" target="_blank" rel="noopener" class="product-card" data-type="organic" data-color="藍色" data-apps="高耐候" data-search="pb15:1 顏料藍 15:1">
+    <a href="/PB15-1" class="product-card" data-type="organic" data-color="藍色" data-apps="高耐候" data-search="pb15:1 顏料藍 15:1 pigment blue 15:1 stabilized α-cupc 12239-87-1 147-14-8 74160 銅酞菁">
       <div class="color-display">
         <div class="mass-tone" style="background-color: #1941E6;"><div class="color-tag">本色</div></div>
         <div class="tint-tone" style="background-color: #2A8CF5;"><div class="color-tag">沖淡</div></div>
@@ -777,7 +674,7 @@
         <div class="card-header"><span class="product-code">PB15:1</span><span class="ci-badge">Organic</span></div>
         <h2 class="product-name">顏料藍 15:1</h2>
         <div class="specs-container">
-          <div class="specs-row"><span class="spec-label">綜合性能</span><div class="visual-bar light v-8"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">8</span></div>
+          <div class="specs-row"><span class="spec-label">耐光性</span><div class="visual-bar light v-8"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">8</span></div>
           <div class="specs-row"><span class="spec-label">耐溫</span><div class="visual-bar heat v-4"><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">4</span></div>
           <div class="specs-row"><span class="spec-label">成本</span><div class="visual-bar cost v-1"><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">1</span></div>
         </div>
@@ -785,7 +682,7 @@
       </div>
     </a>
 
-    <a href="https://hwashine.tw/PB15-3" target="_blank" rel="noopener" class="product-card" data-type="organic" data-color="藍色" data-apps="尼龍,高耐候,無鹵素" data-search="pb15:3 顏料藍 15:3">
+    <a href="/PB15-3" class="product-card" data-type="organic" data-color="藍色" data-apps="尼龍,高耐候,無鹵素" data-search="pb15:3 顏料藍 15:3 pigment blue 15:3 β-cupc cyan 147-14-8 74160 銅酞菁">
       <div class="color-display">
         <div class="mass-tone" style="background-color: #1755DC;"><div class="color-tag">本色</div></div>
         <div class="tint-tone" style="background-color: #16A0E6;"><div class="color-tag">沖淡</div></div>
@@ -794,7 +691,7 @@
         <div class="card-header"><span class="product-code">PB15:3</span><span class="ci-badge">Organic</span></div>
         <h2 class="product-name">顏料藍 15:3</h2>
         <div class="specs-container">
-          <div class="specs-row"><span class="spec-label">綜合性能</span><div class="visual-bar light v-8"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">8</span></div>
+          <div class="specs-row"><span class="spec-label">耐光性</span><div class="visual-bar light v-8"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">8</span></div>
           <div class="specs-row"><span class="spec-label">耐溫</span><div class="visual-bar heat v-5"><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">5</span></div>
           <div class="specs-row"><span class="spec-label">成本</span><div class="visual-bar cost v-1"><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">1</span></div>
         </div>
@@ -802,7 +699,7 @@
       </div>
     </a>
 
-    <a href="https://hwashine.tw/PB15-4" target="_blank" rel="noopener" class="product-card" data-type="organic" data-color="藍色" data-apps="高耐候,無鹵素" data-search="pb15:4 顏料藍 15:4">
+    <a href="/PB15-4" class="product-card" data-type="organic" data-color="藍色" data-apps="高耐候,無鹵素" data-search="pb15:4 顏料藍 15:4 pigment blue 15:4 anti-flocculating β-cupc 147-14-8 74160 銅酞菁">
       <div class="color-display">
         <div class="mass-tone" style="background-color: #1755DC;"><div class="color-tag">本色</div></div>
         <div class="tint-tone" style="background-color: #16A0E6;"><div class="color-tag">沖淡</div></div>
@@ -811,7 +708,7 @@
         <div class="card-header"><span class="product-code">PB15:4</span><span class="ci-badge">Organic</span></div>
         <h2 class="product-name">顏料藍 15:4</h2>
         <div class="specs-container">
-          <div class="specs-row"><span class="spec-label">綜合性能</span><div class="visual-bar light v-8"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">8</span></div>
+          <div class="specs-row"><span class="spec-label">耐光性</span><div class="visual-bar light v-8"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">8</span></div>
           <div class="specs-row"><span class="spec-label">耐溫</span><div class="visual-bar heat v-3"><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">3</span></div>
           <div class="specs-row"><span class="spec-label">成本</span><div class="visual-bar cost v-2"><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">2</span></div>
         </div>
@@ -819,7 +716,7 @@
       </div>
     </a>
 
-    <a href="https://hwashine.tw/PB15-6" target="_blank" rel="noopener" class="product-card" data-type="organic" data-color="藍色" data-apps="高耐候,無鹵素" data-search="pb15:6 顏料藍 15:6">
+    <a href="/PB15-6" class="product-card" data-type="organic" data-color="藍色" data-apps="高耐候,無鹵素" data-search="pb15:6 顏料藍 15:6 pigment blue 15:6 ε-cupc reddish blue 147-14-8 74160 銅酞菁">
       <div class="color-display">
         <div class="mass-tone" style="background-color: #0235B2;"><div class="color-tag">本色</div></div>
         <div class="tint-tone" style="background-color: #3B76F6;"><div class="color-tag">沖淡</div></div>
@@ -828,7 +725,7 @@
         <div class="card-header"><span class="product-code">PB15:6</span><span class="ci-badge">Organic</span></div>
         <h2 class="product-name">顏料藍 15:6</h2>
         <div class="specs-container">
-          <div class="specs-row"><span class="spec-label">綜合性能</span><div class="visual-bar light v-8"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">8</span></div>
+          <div class="specs-row"><span class="spec-label">耐光性</span><div class="visual-bar light v-8"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">8</span></div>
           <div class="specs-row"><span class="spec-label">耐溫</span><div class="visual-bar heat v-5"><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">5</span></div>
           <div class="specs-row"><span class="spec-label">成本</span><div class="visual-bar cost v-5"><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">5</span></div>
         </div>
@@ -836,7 +733,7 @@
       </div>
     </a>
 
-    <a href="https://hwashine.tw/PB60" target="_blank" rel="noopener" class="product-card" data-type="organic" data-color="藍色" data-apps="高耐候,無鹵素" data-search="pb60 顏料藍 60">
+    <a href="/PB60" class="product-card" data-type="organic" data-color="藍色" data-apps="高耐候,無鹵素" data-search="pb60 顏料藍 60 pigment blue 60 indanthrone blue 81-77-6 69800 陰丹士林 蒽醌">
       <div class="color-display">
         <div class="mass-tone" style="background-color: #102A63;"><div class="color-tag">本色</div></div>
         <div class="tint-tone" style="background-color: #4a6fa5;"><div class="color-tag">沖淡</div></div>
@@ -845,7 +742,7 @@
         <div class="card-header"><span class="product-code">PB60</span><span class="ci-badge">Organic</span></div>
         <h2 class="product-name">顏料藍 60</h2>
         <div class="specs-container">
-          <div class="specs-row"><span class="spec-label">綜合性能</span><div class="visual-bar light v-8"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">8</span></div>
+          <div class="specs-row"><span class="spec-label">耐光性</span><div class="visual-bar light v-8"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">8</span></div>
           <div class="specs-row"><span class="spec-label">耐溫</span><div class="visual-bar heat v-5"><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">5</span></div>
           <div class="specs-row"><span class="spec-label">成本</span><div class="visual-bar cost v-5"><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">5</span></div>
         </div>
@@ -854,7 +751,7 @@
     </a>
 
     <!-- ==================== 有機顏料：橙色系 ==================== -->
-    <a href="https://hwashine.tw/PO13" target="_blank" rel="noopener" class="product-card" data-type="organic" data-color="橙色" data-apps="" data-search="po13 顏料橙 13">
+    <a href="/PO13" class="product-card" data-type="organic" data-color="橙色" data-apps="" data-search="po13 顏料橙 13 pigment orange 13 pyrazolone orange 3520-72-7 21110 雙偶氮 吡唑啉酮">
       <div class="color-display">
         <div class="mass-tone" style="background-color: #F2101A;"><div class="color-tag">本色</div></div>
         <div class="tint-tone" style="background-color: #FD583E;"><div class="color-tag">沖淡</div></div>
@@ -863,7 +760,7 @@
         <div class="card-header"><span class="product-code">PO13</span><span class="ci-badge">Organic</span></div>
         <h2 class="product-name">顏料橙 13</h2>
         <div class="specs-container">
-          <div class="specs-row"><span class="spec-label">綜合性能</span><div class="visual-bar light v-3"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">3</span></div>
+          <div class="specs-row"><span class="spec-label">耐光性</span><div class="visual-bar light v-3"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">3</span></div>
           <div class="specs-row"><span class="spec-label">耐溫</span><div class="visual-bar heat v-1"><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">1</span></div>
           <div class="specs-row"><span class="spec-label">成本</span><div class="visual-bar cost v-1"><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">1</span></div>
         </div>
@@ -871,7 +768,7 @@
       </div>
     </a>
 
-    <a href="https://hwashine.tw/PO34" target="_blank" rel="noopener" class="product-card" data-type="organic" data-color="橙色" data-apps="" data-search="po34 顏料橙 34">
+    <a href="/PO34" class="product-card" data-type="organic" data-color="橙色" data-apps="" data-search="po34 顏料橙 34 pigment orange 34 diarylide orange 15793-73-4 21115 雙偶氮">
       <div class="color-display">
         <div class="mass-tone" style="background-color: #EC2800;"><div class="color-tag">本色</div></div>
         <div class="tint-tone" style="background-color: #FF976A;"><div class="color-tag">沖淡</div></div>
@@ -880,7 +777,7 @@
         <div class="card-header"><span class="product-code">PO34</span><span class="ci-badge">Organic</span></div>
         <h2 class="product-name">顏料橙 34</h2>
         <div class="specs-container">
-          <div class="specs-row"><span class="spec-label">綜合性能</span><div class="visual-bar light v-5"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">5</span></div>
+          <div class="specs-row"><span class="spec-label">耐光性</span><div class="visual-bar light v-5"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">5</span></div>
           <div class="specs-row"><span class="spec-label">耐溫</span><div class="visual-bar heat v-3"><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">3</span></div>
           <div class="specs-row"><span class="spec-label">成本</span><div class="visual-bar cost v-2"><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">2</span></div>
         </div>
@@ -888,7 +785,7 @@
       </div>
     </a>
 
-    <a href="https://hwashine.tw/PO36" target="_blank" rel="noopener" class="product-card" data-type="organic" data-color="橙色" data-apps="高耐候" data-search="po36 顏料橙 36">
+    <a href="/PO36" class="product-card" data-type="organic" data-color="橙色" data-apps="高耐候" data-search="po36 顏料橙 36 pigment orange 36 benzimidazolone orange 12236-62-3 26576-46-5 11780 單偶氮 苯並咪唑酮 苯并咪唑酮">
       <div class="color-display">
         <div class="mass-tone" style="background-color: #D84012;"><div class="color-tag">本色</div></div>
         <div class="tint-tone" style="background-color: #FF7D4D;"><div class="color-tag">沖淡</div></div>
@@ -897,7 +794,7 @@
         <div class="card-header"><span class="product-code">PO36</span><span class="ci-badge">Organic</span></div>
         <h2 class="product-name">顏料橙 36</h2>
         <div class="specs-container">
-          <div class="specs-row"><span class="spec-label">綜合性能</span><div class="visual-bar light v-8"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">8</span></div>
+          <div class="specs-row"><span class="spec-label">耐光性</span><div class="visual-bar light v-8"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">8</span></div>
           <div class="specs-row"><span class="spec-label">耐溫</span><div class="visual-bar heat v-2"><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">2</span></div>
           <div class="specs-row"><span class="spec-label">成本</span><div class="visual-bar cost v-3"><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">3</span></div>
         </div>
@@ -905,7 +802,7 @@
       </div>
     </a>
 
-    <a href="https://hwashine.tw/PO43" target="_blank" rel="noopener" class="product-card" data-type="organic" data-color="橙色" data-apps="高耐候,無鹵素" data-search="po43 顏料橙 43">
+    <a href="/PO43" class="product-card" data-type="organic" data-color="橙色" data-apps="高耐候,無鹵素" data-search="po43 顏料橙 43 pigment orange 43 perinone orange 4216-02-8 4424-06-0 71100 紫環酮 苝酮">
       <div class="color-display">
         <div class="mass-tone" style="background-color: #E84A1A;"><div class="color-tag">本色</div></div>
         <div class="tint-tone" style="background-color: #FBA67A;"><div class="color-tag">沖淡</div></div>
@@ -914,7 +811,7 @@
         <div class="card-header"><span class="product-code">PO43</span><span class="ci-badge">Organic</span></div>
         <h2 class="product-name">顏料橙 43</h2>
         <div class="specs-container">
-          <div class="specs-row"><span class="spec-label">綜合性能</span><div class="visual-bar light v-8"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">8</span></div>
+          <div class="specs-row"><span class="spec-label">耐光性</span><div class="visual-bar light v-8"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">8</span></div>
           <div class="specs-row"><span class="spec-label">耐溫</span><div class="visual-bar heat v-4"><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">4</span></div>
           <div class="specs-row"><span class="spec-label">成本</span><div class="visual-bar cost v-5"><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">5</span></div>
         </div>
@@ -922,7 +819,7 @@
       </div>
     </a>
 
-    <a href="https://hwashine.tw/PO64" target="_blank" rel="noopener" class="product-card" data-type="organic" data-color="橙色" data-apps="無鹵素" data-search="po64 顏料橙 64">
+    <a href="/PO64" class="product-card" data-type="organic" data-color="橙色" data-apps="無鹵素" data-search="po64 顏料橙 64 pigment orange 64 benzimidazolone orange 72102-84-2 12760 苯并咪唑酮 苯並咪唑酮">
       <div class="color-display">
         <div class="mass-tone" style="background-color: #E84A05;"><div class="color-tag">本色</div></div>
         <div class="tint-tone" style="background-color: #FF9E5E;"><div class="color-tag">沖淡</div></div>
@@ -931,7 +828,7 @@
         <div class="card-header"><span class="product-code">PO64</span><span class="ci-badge">Organic</span></div>
         <h2 class="product-name">顏料橙 64</h2>
         <div class="specs-container">
-          <div class="specs-row"><span class="spec-label">綜合性能</span><div class="visual-bar light v-7"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">7</span></div>
+          <div class="specs-row"><span class="spec-label">耐光性</span><div class="visual-bar light v-7"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">7</span></div>
           <div class="specs-row"><span class="spec-label">耐溫</span><div class="visual-bar heat v-5"><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">5</span></div>
           <div class="specs-row"><span class="spec-label">成本</span><div class="visual-bar cost v-4"><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">4</span></div>
         </div>
@@ -939,7 +836,7 @@
       </div>
     </a>
 
-    <a href="https://hwashine.tw/PO72" target="_blank" rel="noopener" class="product-card" data-type="organic" data-color="橙色" data-apps="高耐候,無鹵素" data-search="po72 顏料橙 72">
+    <a href="/PO72" class="product-card" data-type="organic" data-color="橙色" data-apps="高耐候,無鹵素" data-search="po72 顏料橙 72 pigment orange 72 high-heat benzimidazolone 78245-94-0 苯并咪唑酮 苯並咪唑酮">
       <div class="color-display">
         <div class="mass-tone" style="background-color: #EF6C00;"><div class="color-tag">本色</div></div>
         <div class="tint-tone" style="background-color: #FFCC80;"><div class="color-tag">沖淡</div></div>
@@ -948,7 +845,7 @@
         <div class="card-header"><span class="product-code">PO72</span><span class="ci-badge">Organic</span></div>
         <h2 class="product-name">顏料橙 72</h2>
         <div class="specs-container">
-          <div class="specs-row"><span class="spec-label">綜合性能</span><div class="visual-bar light v-8"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">8</span></div>
+          <div class="specs-row"><span class="spec-label">耐光性</span><div class="visual-bar light v-8"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">8</span></div>
           <div class="specs-row"><span class="spec-label">耐溫</span><div class="visual-bar heat v-5"><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">5</span></div>
           <div class="specs-row"><span class="spec-label">成本</span><div class="visual-bar cost v-5"><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">5</span></div>
         </div>
@@ -957,7 +854,7 @@
     </a>
 
     <!-- ==================== 有機顏料：紅色系 ==================== -->
-    <a href="https://hwashine.tw/PR122" target="_blank" rel="noopener" class="product-card" data-type="organic" data-color="紅色" data-apps="尼龍,高耐候,無鹵素" data-search="pr122 顏料紅 122">
+    <a href="/PR122" class="product-card" data-type="organic" data-color="紅色" data-apps="尼龍,高耐候,無鹵素" data-search="pr122 顏料紅 122 pigment red 122 quinacridone magenta 980-26-7 73915 喹吖啶酮">
       <div class="color-display">
         <div class="mass-tone" style="background-color: #5B0011;"><div class="color-tag">本色</div></div>
         <div class="tint-tone" style="background-color: #E88FD3;"><div class="color-tag">沖淡</div></div>
@@ -966,7 +863,7 @@
         <div class="card-header"><span class="product-code">PR122</span><span class="ci-badge">Organic</span></div>
         <h2 class="product-name">顏料紅 122</h2>
         <div class="specs-container">
-          <div class="specs-row"><span class="spec-label">綜合性能</span><div class="visual-bar light v-8"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">8</span></div>
+          <div class="specs-row"><span class="spec-label">耐光性</span><div class="visual-bar light v-8"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">8</span></div>
           <div class="specs-row"><span class="spec-label">耐溫</span><div class="visual-bar heat v-5"><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">5</span></div>
           <div class="specs-row"><span class="spec-label">成本</span><div class="visual-bar cost v-4"><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">4</span></div>
         </div>
@@ -974,7 +871,7 @@
       </div>
     </a>
 
-        <a href="https://hwashine.tw/PR144" target="_blank" rel="noopener" class="product-card" data-type="organic" data-color="紅色" data-apps="" data-search="pr144 顏料紅 144 雙偶氮縮合">
+        <a href="/PR144" class="product-card" data-type="organic" data-color="紅色" data-apps="" data-search="pr144 顏料紅 144 雙偶氮縮合 pigment red 144 disazo condensation red 5280-78-4 20735 縮合偶氮">
       <div class="color-display">
         <div class="mass-tone" style="background-color: #B81420;"><span class="color-tag">本色</span></div>
         <div class="tint-tone" style="background-color: #F28B9E;"><span class="color-tag">沖淡</span></div>
@@ -983,7 +880,7 @@
         <div class="card-header"><span class="product-code">PR144</span><span class="ci-badge">Organic</span></div>
         <h2 class="product-name">顏料紅 144</h2>
         <div class="specs-container">
-          <div class="specs-row"><span class="spec-label">綜合性能</span><div class="visual-bar light v-8"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">8</span></div>
+          <div class="specs-row"><span class="spec-label">耐光性</span><div class="visual-bar light v-8"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">8</span></div>
           <div class="specs-row"><span class="spec-label">耐溫</span><div class="visual-bar heat v-5"><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">5</span></div>
           <div class="specs-row"><span class="spec-label">成本</span><div class="visual-bar cost v-3"><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">3</span></div>
         </div>
@@ -991,7 +888,7 @@
       </div>
     </a>
 
-    <a href="https://hwashine.tw/PR149" target="_blank" rel="noopener" class="product-card" data-type="organic" data-color="紅色" data-apps="尼龍,高耐候,無鹵素" data-search="pr149 顏料紅 149 苝紅 無鹵 尼龍">
+    <a href="/PR149" class="product-card" data-type="organic" data-color="紅色" data-apps="尼龍,高耐候,無鹵素" data-search="pr149 顏料紅 149 苝紅 無鹵 尼龍 pigment red 149 halogen-free perylene red 4948-15-6 71137 苝系">
       <div class="color-display">
         <div class="mass-tone" style="background-color: #D91E26;"><span class="color-tag">本色</span></div>
         <div class="tint-tone" style="background-color: #F87171;"><span class="color-tag">沖淡</span></div>
@@ -1000,14 +897,14 @@
         <div class="card-header"><span class="product-code">PR149</span><span class="ci-badge">Organic</span></div>
         <h2 class="product-name">顏料紅 149</h2>
         <div class="specs-container">
-          <div class="specs-row"><span class="spec-label">綜合性能</span><div class="visual-bar light v-8"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">8</span></div>
+          <div class="specs-row"><span class="spec-label">耐光性</span><div class="visual-bar light v-8"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">8</span></div>
           <div class="specs-row"><span class="spec-label">耐溫</span><div class="visual-bar heat v-5"><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">5</span></div>
           <div class="specs-row"><span class="spec-label">成本</span><div class="visual-bar cost v-5"><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">5</span></div>
         </div>
         <div class="app-tags"><span class="tag highlight">尼龍 (PA6 有限)</span><span class="tag highlight">無鹵素</span><span class="tag highlight">高耐候</span><span class="tag">PP/PET 紡絲</span></div>
       </div>
     </a>
-<a href="https://hwashine.tw/PR146" target="_blank" rel="noopener" class="product-card" data-type="organic" data-color="紅色" data-apps="" data-search="pr146 顏料紅 146">
+<a href="/PR146" class="product-card" data-type="organic" data-color="紅色" data-apps="" data-search="pr146 顏料紅 146 pigment red 146 naphthol as bluish red 5280-68-2 12485 單偶氮 色酚">
       <div class="color-display">
         <div class="mass-tone" style="background-color: #B81D4F;"><div class="color-tag">本色</div></div>
         <div class="tint-tone" style="background-color: #E89FC1;"><div class="color-tag">沖淡</div></div>
@@ -1016,7 +913,7 @@
         <div class="card-header"><span class="product-code">PR146</span><span class="ci-badge">Organic</span></div>
         <h2 class="product-name">顏料紅 146</h2>
         <div class="specs-container">
-          <div class="specs-row"><span class="spec-label">綜合性能</span><div class="visual-bar light v-6"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">6</span></div>
+          <div class="specs-row"><span class="spec-label">耐光性</span><div class="visual-bar light v-6"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">6</span></div>
           <div class="specs-row"><span class="spec-label">耐溫</span><div class="visual-bar heat v-3"><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">3</span></div>
           <div class="specs-row"><span class="spec-label">成本</span><div class="visual-bar cost v-2"><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">2</span></div>
         </div>
@@ -1024,7 +921,7 @@
       </div>
     </a>
 
-    <a href="https://hwashine.tw/PR166" target="_blank" rel="noopener" class="product-card" data-type="organic" data-color="紅色" data-apps="" data-search="pr166 顏料紅 166">
+    <a href="/PR166" class="product-card" data-type="organic" data-color="紅色" data-apps="" data-search="pr166 顏料紅 166 pigment red 166 disazo condensation scarlet 3905-19-9 20730 縮合偶氮">
       <div class="color-display">
         <div class="mass-tone" style="background-color: #E34234;"><div class="color-tag">本色</div></div>
         <div class="tint-tone" style="background-color: #FF7F7F;"><div class="color-tag">沖淡</div></div>
@@ -1033,7 +930,7 @@
         <div class="card-header"><span class="product-code">PR166</span><span class="ci-badge">Organic</span></div>
         <h2 class="product-name">顏料紅 166</h2>
         <div class="specs-container">
-          <div class="specs-row"><span class="spec-label">綜合性能</span><div class="visual-bar light v-8"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">8</span></div>
+          <div class="specs-row"><span class="spec-label">耐光性</span><div class="visual-bar light v-8"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">8</span></div>
           <div class="specs-row"><span class="spec-label">耐溫</span><div class="visual-bar heat v-5"><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">5</span></div>
           <div class="specs-row"><span class="spec-label">成本</span><div class="visual-bar cost v-3"><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">3</span></div>
         </div>
@@ -1041,7 +938,7 @@
       </div>
     </a>
 
-    <a href="https://hwashine.tw/PR168" target="_blank" rel="noopener" class="product-card" data-type="organic" data-color="紅色" data-apps="高耐候" data-search="pr168 顏料紅 168">
+    <a href="/PR168" class="product-card" data-type="organic" data-color="紅色" data-apps="高耐候" data-search="pr168 顏料紅 168 pigment red 168 dibromoanthanthrone red 4378-61-4 641-13-4 59300 蒽醌 二溴蒽嵌蒽二酮">
       <div class="color-display">
         <div class="mass-tone" style="background-color: #DC2626;"><div class="color-tag">本色</div></div>
         <div class="tint-tone" style="background-color: #FCA5A5;"><div class="color-tag">沖淡</div></div>
@@ -1050,7 +947,7 @@
         <div class="card-header"><span class="product-code">PR168</span><span class="ci-badge">Organic</span></div>
         <h2 class="product-name">顏料紅 168</h2>
         <div class="specs-container">
-          <div class="specs-row"><span class="spec-label">綜合性能</span><div class="visual-bar light v-8"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">8</span></div>
+          <div class="specs-row"><span class="spec-label">耐光性</span><div class="visual-bar light v-8"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">8</span></div>
           <div class="specs-row"><span class="spec-label">耐溫</span><div class="visual-bar heat v-3"><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">3</span></div>
           <div class="specs-row"><span class="spec-label">成本</span><div class="visual-bar cost v-5"><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">5</span></div>
         </div>
@@ -1058,7 +955,7 @@
       </div>
     </a>
 
-    <a href="https://hwashine.tw/PR170" target="_blank" rel="noopener" class="product-card" data-type="organic" data-color="紅色" data-apps="無鹵素" data-search="pr170 顏料紅 170">
+    <a href="/PR170" class="product-card" data-type="organic" data-color="紅色" data-apps="無鹵素" data-search="pr170 顏料紅 170 pigment red 170 naphthol as red 2786-76-7 12475 色酚">
       <div class="color-display">
         <div class="mass-tone" style="background-color: #C21807;"><div class="color-tag">本色</div></div>
         <div class="tint-tone" style="background-color: #FF5252;"><div class="color-tag">沖淡</div></div>
@@ -1067,7 +964,7 @@
         <div class="card-header"><span class="product-code">PR170</span><span class="ci-badge">Organic</span></div>
         <h2 class="product-name">顏料紅 170</h2>
         <div class="specs-container">
-          <div class="specs-row"><span class="spec-label">綜合性能</span><div class="visual-bar light v-7"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">7</span></div>
+          <div class="specs-row"><span class="spec-label">耐光性</span><div class="visual-bar light v-7"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">7</span></div>
           <div class="specs-row"><span class="spec-label">耐溫</span><div class="visual-bar heat v-3"><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">3</span></div>
           <div class="specs-row"><span class="spec-label">成本</span><div class="visual-bar cost v-2"><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">2</span></div>
         </div>
@@ -1075,7 +972,7 @@
       </div>
     </a>
 
-    <a href="https://hwashine.tw/Pigmentred176.html" target="_blank" rel="noopener" class="product-card" data-type="organic" data-color="紅色" data-apps="無鹵素" data-search="pr176 顏料紅 176">
+    <a href="/Pigmentred176" class="product-card" data-type="organic" data-color="紅色" data-apps="無鹵素" data-search="pr176 顏料紅 176 pigment red 176 benzimidazolone carmine 12225-06-8 12515 苯并咪唑酮 苯並咪唑酮">
       <div class="color-display">
         <div class="mass-tone" style="background-color: #A91438;"><div class="color-tag">本色</div></div>
         <div class="tint-tone" style="background-color: #FF6B88;"><div class="color-tag">沖淡</div></div>
@@ -1084,7 +981,7 @@
         <div class="card-header"><span class="product-code">PR176</span><span class="ci-badge">Organic</span></div>
         <h2 class="product-name">顏料紅 176</h2>
         <div class="specs-container">
-          <div class="specs-row"><span class="spec-label">綜合性能</span><div class="visual-bar light v-7"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">7</span></div>
+          <div class="specs-row"><span class="spec-label">耐光性</span><div class="visual-bar light v-7"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">7</span></div>
           <div class="specs-row"><span class="spec-label">耐溫</span><div class="visual-bar heat v-4"><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">4</span></div>
           <div class="specs-row"><span class="spec-label">成本</span><div class="visual-bar cost v-4"><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">4</span></div>
         </div>
@@ -1092,7 +989,7 @@
       </div>
     </a>
 
-    <a href="https://hwashine.tw/PR177" target="_blank" rel="noopener" class="product-card" data-type="organic" data-color="紅色" data-apps="高耐候,無鹵素" data-search="pr177 顏料紅 177">
+    <a href="/PR177" class="product-card" data-type="organic" data-color="紅色" data-apps="高耐候,無鹵素" data-search="pr177 顏料紅 177 pigment red 177 anthraquinone red 4051-63-2 65300 蒽醌">
       <div class="color-display">
         <div class="mass-tone" style="background-color: #89010F;"><div class="color-tag">本色</div></div>
         <div class="tint-tone" style="background-color: #DA3555;"><div class="color-tag">沖淡</div></div>
@@ -1101,7 +998,7 @@
         <div class="card-header"><span class="product-code">PR177</span><span class="ci-badge">Organic</span></div>
         <h2 class="product-name">顏料紅 177</h2>
         <div class="specs-container">
-          <div class="specs-row"><span class="spec-label">綜合性能</span><div class="visual-bar light v-7"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">7</span></div>
+          <div class="specs-row"><span class="spec-label">耐光性</span><div class="visual-bar light v-7"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">7</span></div>
           <div class="specs-row"><span class="spec-label">耐溫</span><div class="visual-bar heat v-4"><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">4</span></div>
           <div class="specs-row"><span class="spec-label">成本</span><div class="visual-bar cost v-5"><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">5</span></div>
         </div>
@@ -1109,7 +1006,7 @@
       </div>
     </a>
 
-    <a href="https://hwashine.tw/PR185" target="_blank" rel="noopener" class="product-card" data-type="organic" data-color="紅色" data-apps="無鹵素" data-search="pr185 顏料紅 185">
+    <a href="/PR185" class="product-card" data-type="organic" data-color="紅色" data-apps="無鹵素" data-search="pr185 顏料紅 185 pigment red 185 benzimidazolone magenta 26848-40-8 51920-12-8 12516 單偶氮 苯並咪唑酮 苯并咪唑酮">
       <div class="color-display">
         <div class="mass-tone" style="background-color: #B00D23;"><div class="color-tag">本色</div></div>
         <div class="tint-tone" style="background-color: #FF4081;"><div class="color-tag">沖淡</div></div>
@@ -1118,7 +1015,7 @@
         <div class="card-header"><span class="product-code">PR185</span><span class="ci-badge">Organic</span></div>
         <h2 class="product-name">顏料紅 185</h2>
         <div class="specs-container">
-          <div class="specs-row"><span class="spec-label">綜合性能</span><div class="visual-bar light v-7"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">7</span></div>
+          <div class="specs-row"><span class="spec-label">耐光性</span><div class="visual-bar light v-7"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">7</span></div>
           <div class="specs-row"><span class="spec-label">耐溫</span><div class="visual-bar heat v-4"><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">4</span></div>
           <div class="specs-row"><span class="spec-label">成本</span><div class="visual-bar cost v-4"><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">4</span></div>
         </div>
@@ -1126,7 +1023,7 @@
       </div>
     </a>
 
-    <a href="https://hwashine.tw/PR208" target="_blank" rel="noopener" class="product-card" data-type="organic" data-color="紅色" data-apps="無鹵素" data-search="pr208 顏料紅 208">
+    <a href="/PR208" class="product-card" data-type="organic" data-color="紅色" data-apps="無鹵素" data-search="pr208 顏料紅 208 pigment red 208 benzimidazolone medium red 31778-10-6 12514 苯并咪唑酮 苯並咪唑酮">
       <div class="color-display">
         <div class="mass-tone" style="background-color: #EC2523;"><div class="color-tag">本色</div></div>
         <div class="tint-tone" style="background-color: #FF7291;"><div class="color-tag">沖淡</div></div>
@@ -1135,7 +1032,7 @@
         <div class="card-header"><span class="product-code">PR208</span><span class="ci-badge">Organic</span></div>
         <h2 class="product-name">顏料紅 208</h2>
         <div class="specs-container">
-          <div class="specs-row"><span class="spec-label">綜合性能</span><div class="visual-bar light v-7"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">7</span></div>
+          <div class="specs-row"><span class="spec-label">耐光性</span><div class="visual-bar light v-7"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">7</span></div>
           <div class="specs-row"><span class="spec-label">耐溫</span><div class="visual-bar heat v-4"><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">4</span></div>
           <div class="specs-row"><span class="spec-label">成本</span><div class="visual-bar cost v-5"><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">5</span></div>
         </div>
@@ -1143,7 +1040,7 @@
       </div>
     </a>
 
-    <a href="https://hwashine.tw/PR242" target="_blank" rel="noopener" class="product-card" data-type="organic" data-color="紅色" data-apps="高耐候" data-search="pr242 顏料紅 242">
+    <a href="/PR242" class="product-card" data-type="organic" data-color="紅色" data-apps="高耐候" data-search="pr242 顏料紅 242 pigment red 242 disazo condensation red 52238-92-3 20067 偶氮縮合 縮合偶氮">
       <div class="color-display">
         <div class="mass-tone" style="background-color: #D50000;"><div class="color-tag">本色</div></div>
         <div class="tint-tone" style="background-color: #FF5131;"><div class="color-tag">沖淡</div></div>
@@ -1152,7 +1049,7 @@
         <div class="card-header"><span class="product-code">PR242</span><span class="ci-badge">Organic</span></div>
         <h2 class="product-name">顏料紅 242</h2>
         <div class="specs-container">
-          <div class="specs-row"><span class="spec-label">綜合性能</span><div class="visual-bar light v-8"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">8</span></div>
+          <div class="specs-row"><span class="spec-label">耐光性</span><div class="visual-bar light v-8"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">8</span></div>
           <div class="specs-row"><span class="spec-label">耐溫</span><div class="visual-bar heat v-5"><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">5</span></div>
           <div class="specs-row"><span class="spec-label">成本</span><div class="visual-bar cost v-5"><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">5</span></div>
         </div>
@@ -1160,7 +1057,7 @@
       </div>
     </a>
 
-    <a href="https://hwashine.tw/PR254" target="_blank" rel="noopener" class="product-card" data-type="organic" data-color="紅色" data-apps="高耐候" data-search="pr254 顏料紅 254">
+    <a href="/PR254" class="product-card" data-type="organic" data-color="紅色" data-apps="高耐候" data-search="pr254 顏料紅 254 pigment red 254 dpp ferrari red 84632-65-5 56110 吡咯並吡咯二酮 吡咯并吡咯二酮">
       <div class="color-display">
         <div class="mass-tone" style="background-color: #C40202;"><div class="color-tag">本色</div></div>
         <div class="tint-tone" style="background-color: #FF4545;"><div class="color-tag">沖淡</div></div>
@@ -1169,7 +1066,7 @@
         <div class="card-header"><span class="product-code">PR254</span><span class="ci-badge">Organic</span></div>
         <h2 class="product-name">顏料紅 254</h2>
         <div class="specs-container">
-          <div class="specs-row"><span class="spec-label">綜合性能</span><div class="visual-bar light v-8"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">8</span></div>
+          <div class="specs-row"><span class="spec-label">耐光性</span><div class="visual-bar light v-8"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">8</span></div>
           <div class="specs-row"><span class="spec-label">耐溫</span><div class="visual-bar heat v-5"><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">5</span></div>
           <div class="specs-row"><span class="spec-label">成本</span><div class="visual-bar cost v-2"><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">2</span></div>
         </div>
@@ -1178,7 +1075,7 @@
     </a>
 
     <!-- ==================== 有機顏料：紫色系 ==================== -->
-    <a href="https://hwashine.tw/PV19" target="_blank" rel="noopener" class="product-card" data-type="organic" data-color="紫色" data-apps="尼龍,高耐候,無鹵素" data-search="pv19 顏料紫 19">
+    <a href="/PV19" class="product-card" data-type="organic" data-color="紫色" data-apps="尼龍,高耐候,無鹵素" data-search="pv19 顏料紫 19 pigment violet 19 quinacridone red/violet 1047-16-1 73900 喹吖啶酮">
       <div class="color-display">
         <div class="mass-tone" style="background-color: #6A1B4D;"><div class="color-tag">本色</div></div>
         <div class="tint-tone" style="background-color: #C46D9E;"><div class="color-tag">沖淡</div></div>
@@ -1187,7 +1084,7 @@
         <div class="card-header"><span class="product-code">PV19</span><span class="ci-badge">Organic</span></div>
         <h2 class="product-name">顏料紫 19</h2>
         <div class="specs-container">
-          <div class="specs-row"><span class="spec-label">綜合性能</span><div class="visual-bar light v-8"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">8</span></div>
+          <div class="specs-row"><span class="spec-label">耐光性</span><div class="visual-bar light v-8"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">8</span></div>
           <div class="specs-row"><span class="spec-label">耐溫</span><div class="visual-bar heat v-5"><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">5</span></div>
           <div class="specs-row"><span class="spec-label">成本</span><div class="visual-bar cost v-5"><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">5</span></div>
         </div>
@@ -1195,7 +1092,7 @@
       </div>
     </a>
 
-    <a href="https://hwashine.tw/PV23" target="_blank" rel="noopener" class="product-card" data-type="organic" data-color="紫色" data-apps="" data-search="pv23 顏料紫 23">
+    <a href="/PV23" class="product-card" data-type="organic" data-color="紫色" data-apps="" data-search="pv23 顏料紫 23 pigment violet 23 dioxazine violet 215247-95-3 6358-30-1 51319 二噁嗪">
       <div class="color-display">
         <div class="mass-tone" style="background-color: #1E0A2E;"><div class="color-tag">本色</div></div>
         <div class="tint-tone" style="background-color: #5200BC;"><div class="color-tag">沖淡</div></div>
@@ -1204,7 +1101,7 @@
         <div class="card-header"><span class="product-code">PV23</span><span class="ci-badge">Organic</span></div>
         <h2 class="product-name">顏料紫 23</h2>
         <div class="specs-container">
-          <div class="specs-row"><span class="spec-label">綜合性能</span><div class="visual-bar light v-7"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">7</span></div>
+          <div class="specs-row"><span class="spec-label">耐光性</span><div class="visual-bar light v-7"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">7</span></div>
           <div class="specs-row"><span class="spec-label">耐溫</span><div class="visual-bar heat v-4"><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">4</span></div>
           <div class="specs-row"><span class="spec-label">成本</span><div class="visual-bar cost v-4"><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">4</span></div>
         </div>
@@ -1213,7 +1110,7 @@
     </a>
 
     <!-- ==================== 有機顏料：黃色系 ==================== -->
-    <a href="https://hwashine.tw/PY14" target="_blank" rel="noopener" class="product-card" data-type="organic" data-color="黃色" data-apps="" data-search="py14 顏料黃 14">
+    <a href="/PY14" class="product-card" data-type="organic" data-color="黃色" data-apps="" data-search="py14 顏料黃 14 pigment yellow 14 diarylide yellow 5468-75-7 21095 雙偶氮">
       <div class="color-display">
         <div class="mass-tone" style="background-color: #FDD835;"><div class="color-tag">本色</div></div>
         <div class="tint-tone" style="background-color: #FFF59D;"><div class="color-tag">沖淡</div></div>
@@ -1222,7 +1119,7 @@
         <div class="card-header"><span class="product-code">PY14</span><span class="ci-badge">Organic</span></div>
         <h2 class="product-name">顏料黃 14</h2>
         <div class="specs-container">
-          <div class="specs-row"><span class="spec-label">綜合性能</span><div class="visual-bar light v-3"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">3</span></div>
+          <div class="specs-row"><span class="spec-label">耐光性</span><div class="visual-bar light v-3"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">3</span></div>
           <div class="specs-row"><span class="spec-label">耐溫</span><div class="visual-bar heat v-2"><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">2</span></div>
           <div class="specs-row"><span class="spec-label">成本</span><div class="visual-bar cost v-1"><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">1</span></div>
         </div>
@@ -1230,7 +1127,7 @@
       </div>
     </a>
 
-    <a href="https://hwashine.tw/PY74" target="_blank" rel="noopener" class="product-card" data-type="organic" data-color="黃色" data-apps="無鹵素" data-search="py74 顏料黃 74">
+    <a href="/PY74" class="product-card" data-type="organic" data-color="黃色" data-apps="無鹵素" data-search="py74 顏料黃 74 pigment yellow 74 monoazo yellow 6358-31-2 11741 單偶氮">
       <div class="color-display">
         <div class="mass-tone" style="background-color: #FEEA3B;"><div class="color-tag">本色</div></div>
         <div class="tint-tone" style="background-color: #FFFF8D;"><div class="color-tag">沖淡</div></div>
@@ -1239,7 +1136,7 @@
         <div class="card-header"><span class="product-code">PY74</span><span class="ci-badge">Organic</span></div>
         <h2 class="product-name">顏料黃 74</h2>
         <div class="specs-container">
-          <div class="specs-row"><span class="spec-label">綜合性能</span><div class="visual-bar light v-7"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">7</span></div>
+          <div class="specs-row"><span class="spec-label">耐光性</span><div class="visual-bar light v-7"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">7</span></div>
           <div class="specs-row"><span class="spec-label">耐溫</span><div class="visual-bar heat v-1"><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">1</span></div>
           <div class="specs-row"><span class="spec-label">成本</span><div class="visual-bar cost v-1"><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">1</span></div>
         </div>
@@ -1247,7 +1144,7 @@
       </div>
     </a>
 
-    <a href="https://hwashine.tw/PY83" target="_blank" rel="noopener" class="product-card" data-type="organic" data-color="黃色" data-apps="" data-search="py83 顏料黃 83">
+    <a href="/PY83" class="product-card" data-type="organic" data-color="黃色" data-apps="" data-search="py83 顏料黃 83 pigment yellow 83 diarylide reddish yellow 5567-15-7 21108 雙偶氮">
       <div class="color-display">
         <div class="mass-tone" style="background-color: #FFB300;"><div class="color-tag">本色</div></div>
         <div class="tint-tone" style="background-color: #FFE082;"><div class="color-tag">沖淡</div></div>
@@ -1256,7 +1153,7 @@
         <div class="card-header"><span class="product-code">PY83</span><span class="ci-badge">Organic</span></div>
         <h2 class="product-name">顏料黃 83</h2>
         <div class="specs-container">
-          <div class="specs-row"><span class="spec-label">綜合性能</span><div class="visual-bar light v-7"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">7</span></div>
+          <div class="specs-row"><span class="spec-label">耐光性</span><div class="visual-bar light v-7"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">7</span></div>
           <div class="specs-row"><span class="spec-label">耐溫</span><div class="visual-bar heat v-3"><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">3</span></div>
           <div class="specs-row"><span class="spec-label">成本</span><div class="visual-bar cost v-2"><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">2</span></div>
         </div>
@@ -1264,7 +1161,7 @@
       </div>
     </a>
 
-    <a href="https://hwashine.tw/PY110" target="_blank" rel="noopener" class="product-card" data-type="organic" data-color="黃色" data-apps="高耐候" data-search="py110 顏料黃 110">
+    <a href="/PY110" class="product-card" data-type="organic" data-color="黃色" data-apps="高耐候" data-search="py110 顏料黃 110 pigment yellow 110 isoindolinone yellow 5590-18-1 56280 異吲哚啉酮">
       <div class="color-display">
         <div class="mass-tone" style="background-color: #FB8C00;"><div class="color-tag">本色</div></div>
         <div class="tint-tone" style="background-color: #FFCC80;"><div class="color-tag">沖淡</div></div>
@@ -1273,7 +1170,7 @@
         <div class="card-header"><span class="product-code">PY110</span><span class="ci-badge">Organic</span></div>
         <h2 class="product-name">顏料黃 110</h2>
         <div class="specs-container">
-          <div class="specs-row"><span class="spec-label">綜合性能</span><div class="visual-bar light v-8"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">8</span></div>
+          <div class="specs-row"><span class="spec-label">耐光性</span><div class="visual-bar light v-8"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">8</span></div>
           <div class="specs-row"><span class="spec-label">耐溫</span><div class="visual-bar heat v-5"><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">5</span></div>
           <div class="specs-row"><span class="spec-label">成本</span><div class="visual-bar cost v-5"><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">5</span></div>
         </div>
@@ -1281,7 +1178,7 @@
       </div>
     </a>
 
-    <a href="https://hwashine.tw/PY128" target="_blank" rel="noopener" class="product-card" data-type="organic" data-color="黃色" data-apps="高耐候" data-search="py128 顏料黃 128">
+    <a href="/PY128" class="product-card" data-type="organic" data-color="黃色" data-apps="高耐候" data-search="py128 顏料黃 128 pigment yellow 128 disazo condensation yellow 79953-85-8 20037 偶氮縮合 縮合偶氮">
       <div class="color-display">
         <div class="mass-tone" style="background-color: #FFEE58;"><div class="color-tag">本色</div></div>
         <div class="tint-tone" style="background-color: #FFF9C4;"><div class="color-tag">沖淡</div></div>
@@ -1290,7 +1187,7 @@
         <div class="card-header"><span class="product-code">PY128</span><span class="ci-badge">Organic</span></div>
         <h2 class="product-name">顏料黃 128</h2>
         <div class="specs-container">
-          <div class="specs-row"><span class="spec-label">綜合性能</span><div class="visual-bar light v-8"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">8</span></div>
+          <div class="specs-row"><span class="spec-label">耐光性</span><div class="visual-bar light v-8"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">8</span></div>
           <div class="specs-row"><span class="spec-label">耐溫</span><div class="visual-bar heat v-3"><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">3</span></div>
           <div class="specs-row"><span class="spec-label">成本</span><div class="visual-bar cost v-5"><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">5</span></div>
         </div>
@@ -1298,7 +1195,7 @@
       </div>
     </a>
 
-    <a href="https://hwashine.tw/PY138" target="_blank" rel="noopener" class="product-card" data-type="organic" data-color="黃色" data-apps="高耐候" data-search="py138 顏料黃 138">
+    <a href="/PY138" class="product-card" data-type="organic" data-color="黃色" data-apps="高耐候" data-search="py138 顏料黃 138 pigment yellow 138 quinophthalone yellow 30125-47-4 56300 喹酞酮">
       <div class="color-display">
         <div class="mass-tone" style="background-color: #F9DA2E;"><div class="color-tag">本色</div></div>
         <div class="tint-tone" style="background-color: #FFF176;"><div class="color-tag">沖淡</div></div>
@@ -1307,7 +1204,7 @@
         <div class="card-header"><span class="product-code">PY138</span><span class="ci-badge">Organic</span></div>
         <h2 class="product-name">顏料黃 138</h2>
         <div class="specs-container">
-          <div class="specs-row"><span class="spec-label">綜合性能</span><div class="visual-bar light v-8"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">8</span></div>
+          <div class="specs-row"><span class="spec-label">耐光性</span><div class="visual-bar light v-8"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">8</span></div>
           <div class="specs-row"><span class="spec-label">耐溫</span><div class="visual-bar heat v-5"><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">5</span></div>
           <div class="specs-row"><span class="spec-label">成本</span><div class="visual-bar cost v-4"><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">4</span></div>
         </div>
@@ -1315,7 +1212,7 @@
       </div>
     </a>
 
-    <a href="https://hwashine.tw/PY139" target="_blank" rel="noopener" class="product-card" data-type="organic" data-color="黃色" data-apps="高耐候,無鹵素" data-search="py139 顏料黃 139">
+    <a href="/PY139" class="product-card" data-type="organic" data-color="黃色" data-apps="高耐候,無鹵素" data-search="py139 顏料黃 139 pigment yellow 139 isoindoline yellow 36888-99-0 56298 異吲哚啉">
       <div class="color-display">
         <div class="mass-tone" style="background-color: #FFA000;"><div class="color-tag">本色</div></div>
         <div class="tint-tone" style="background-color: #FFECB3;"><div class="color-tag">沖淡</div></div>
@@ -1324,7 +1221,7 @@
         <div class="card-header"><span class="product-code">PY139</span><span class="ci-badge">Organic</span></div>
         <h2 class="product-name">顏料黃 139</h2>
         <div class="specs-container">
-          <div class="specs-row"><span class="spec-label">綜合性能</span><div class="visual-bar light v-8"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">8</span></div>
+          <div class="specs-row"><span class="spec-label">耐光性</span><div class="visual-bar light v-8"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">8</span></div>
           <div class="specs-row"><span class="spec-label">耐溫</span><div class="visual-bar heat v-3"><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">3</span></div>
           <div class="specs-row"><span class="spec-label">成本</span><div class="visual-bar cost v-3"><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">3</span></div>
         </div>
@@ -1332,7 +1229,7 @@
       </div>
     </a>
 
-    <a href="https://hwashine.tw/PY150" target="_blank" rel="noopener" class="product-card" data-type="organic" data-color="黃色" data-apps="高耐候" data-search="py150 顏料黃 150">
+    <a href="/PY150" class="product-card" data-type="organic" data-color="黃色" data-apps="高耐候" data-search="py150 顏料黃 150 pigment yellow 150 nickel azo complex 68511-62-6 12764 鎳絡合">
       <div class="color-display">
         <div class="mass-tone" style="background-color: #9E7E08;"><div class="color-tag">本色</div></div>
         <div class="tint-tone" style="background-color: #FFD600;"><div class="color-tag">沖淡</div></div>
@@ -1341,7 +1238,7 @@
         <div class="card-header"><span class="product-code">PY150</span><span class="ci-badge">Organic</span></div>
         <h2 class="product-name">顏料黃 150</h2>
         <div class="specs-container">
-          <div class="specs-row"><span class="spec-label">綜合性能</span><div class="visual-bar light v-8"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">8</span></div>
+          <div class="specs-row"><span class="spec-label">耐光性</span><div class="visual-bar light v-8"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">8</span></div>
           <div class="specs-row"><span class="spec-label">耐溫</span><div class="visual-bar heat v-5"><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">5</span></div>
           <div class="specs-row"><span class="spec-label">成本</span><div class="visual-bar cost v-3"><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">3</span></div>
         </div>
@@ -1349,7 +1246,7 @@
       </div>
     </a>
 
-    <a href="https://hwashine.tw/PY151" target="_blank" rel="noopener" class="product-card" data-type="organic" data-color="黃色" data-apps="無鹵素" data-search="py151 顏料黃 151">
+    <a href="/PY151" class="product-card" data-type="organic" data-color="黃色" data-apps="無鹵素" data-search="py151 顏料黃 151 pigment yellow 151 benzimidazolone yellow 31837-42-0 13980 苯并咪唑酮 苯並咪唑酮">
       <div class="color-display">
         <div class="mass-tone" style="background-color: #FFEB3B;"><div class="color-tag">本色</div></div>
         <div class="tint-tone" style="background-color: #FFFF8D;"><div class="color-tag">沖淡</div></div>
@@ -1358,7 +1255,7 @@
         <div class="card-header"><span class="product-code">PY151</span><span class="ci-badge">Organic</span></div>
         <h2 class="product-name">顏料黃 151</h2>
         <div class="specs-container">
-          <div class="specs-row"><span class="spec-label">綜合性能</span><div class="visual-bar light v-8"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">8</span></div>
+          <div class="specs-row"><span class="spec-label">耐光性</span><div class="visual-bar light v-8"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">8</span></div>
           <div class="specs-row"><span class="spec-label">耐溫</span><div class="visual-bar heat v-4"><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">4</span></div>
           <div class="specs-row"><span class="spec-label">成本</span><div class="visual-bar cost v-3"><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">3</span></div>
         </div>
@@ -1366,7 +1263,7 @@
       </div>
     </a>
 
-    <a href="https://hwashine.tw/PY154" target="_blank" rel="noopener" class="product-card" data-type="organic" data-color="黃色" data-apps="高耐候" data-search="py154 顏料黃 154">
+    <a href="/PY154" class="product-card" data-type="organic" data-color="黃色" data-apps="高耐候" data-search="py154 顏料黃 154 pigment yellow 154 benzimidazolone yellow 68134-22-5 11781 苯并咪唑酮 苯並咪唑酮">
       <div class="color-display">
         <div class="mass-tone" style="background-color: #FFC107;"><div class="color-tag">本色</div></div>
         <div class="tint-tone" style="background-color: #FFE57F;"><div class="color-tag">沖淡</div></div>
@@ -1375,7 +1272,7 @@
         <div class="card-header"><span class="product-code">PY154</span><span class="ci-badge">Organic</span></div>
         <h2 class="product-name">顏料黃 154</h2>
         <div class="specs-container">
-          <div class="specs-row"><span class="spec-label">綜合性能</span><div class="visual-bar light v-8"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">8</span></div>
+          <div class="specs-row"><span class="spec-label">耐光性</span><div class="visual-bar light v-8"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">8</span></div>
           <div class="specs-row"><span class="spec-label">耐溫</span><div class="visual-bar heat v-2"><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">2</span></div>
           <div class="specs-row"><span class="spec-label">成本</span><div class="visual-bar cost v-3"><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">3</span></div>
         </div>
@@ -1383,7 +1280,7 @@
       </div>
     </a>
 
-    <a href="https://hwashine.tw/PY155" target="_blank" rel="noopener" class="product-card" data-type="organic" data-color="黃色" data-apps="無鹵素" data-search="py155 顏料黃 155">
+    <a href="/PY155" class="product-card" data-type="organic" data-color="黃色" data-apps="無鹵素" data-search="py155 顏料黃 155 pigment yellow 155 disazo greenish yellow 68516-73-4 雙偶氮">
       <div class="color-display">
         <div class="mass-tone" style="background-color: #FFCA28;"><div class="color-tag">本色</div></div>
         <div class="tint-tone" style="background-color: #FFF59D;"><div class="color-tag">沖淡</div></div>
@@ -1392,7 +1289,7 @@
         <div class="card-header"><span class="product-code">PY155</span><span class="ci-badge">Organic</span></div>
         <h2 class="product-name">顏料黃 155</h2>
         <div class="specs-container">
-          <div class="specs-row"><span class="spec-label">綜合性能</span><div class="visual-bar light v-7"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">7</span></div>
+          <div class="specs-row"><span class="spec-label">耐光性</span><div class="visual-bar light v-7"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">7</span></div>
           <div class="specs-row"><span class="spec-label">耐溫</span><div class="visual-bar heat v-3"><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">3</span></div>
           <div class="specs-row"><span class="spec-label">成本</span><div class="visual-bar cost v-3"><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">3</span></div>
         </div>
@@ -1400,7 +1297,7 @@
       </div>
     </a>
 
-    <a href="https://hwashine.tw/PY175" target="_blank" rel="noopener" class="product-card" data-type="organic" data-color="黃色" data-apps="塗料級,無鹵素,高耐候" data-search="py175 顏料黃 175 塗料級 遮蓋型 苯并咪唑酮 無鹵 極綠光 檸檬黃 35636-63-6">
+    <a href="/PY175" class="product-card" data-type="organic" data-color="黃色" data-apps="塗料級,無鹵素,高耐候" data-search="py175 顏料黃 175 塗料級 遮蓋型 苯并咪唑酮 無鹵 極綠光 檸檬黃 35636-63-6 pigment yellow 175 coating grade halogen-free lemon yellow 11784 苯並咪唑酮">
       <div class="color-display">
         <div class="mass-tone" style="background-color: #F2E205;"><div class="color-tag">本色</div></div>
         <div class="tint-tone" style="background-color: #F7F07A;"><div class="color-tag">沖淡</div></div>
@@ -1409,14 +1306,14 @@
         <div class="card-header"><span class="product-code">PY175</span><span class="ci-badge">Organic</span></div>
         <h2 class="product-name">顏料黃 175 (塗料級為主)</h2>
         <div class="specs-container">
-          <div class="specs-row"><span class="spec-label">綜合性能</span><div class="visual-bar light v-8"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">8</span></div>
+          <div class="specs-row"><span class="spec-label">耐光性</span><div class="visual-bar light v-8"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">8</span></div>
           <div class="specs-row"><span class="spec-label">耐溫</span><div class="visual-bar heat v-2"><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">2</span></div>
           <div class="specs-row"><span class="spec-label">成本</span><div class="visual-bar cost v-4"><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">4</span></div>
         </div>
         <div class="app-tags"><span class="tag highlight">塗料級為主</span><span class="tag highlight">無鹵素</span><span class="tag highlight">高耐候</span></div>
       </div>
     </a>
-    <a href="https://hwashine.tw/PY180" target="_blank" rel="noopener" class="product-card" data-type="organic" data-color="黃色" data-apps="無鹵素" data-search="py180 顏料黃 180">
+    <a href="/PY180" class="product-card" data-type="organic" data-color="黃色" data-apps="無鹵素" data-search="py180 顏料黃 180 pigment yellow 180 benzimidazolone yellow 77804-81-0 21290 苯并咪唑酮 苯並咪唑酮">
       <div class="color-display">
         <div class="mass-tone" style="background-color: #FDD835;"><div class="color-tag">本色</div></div>
         <div class="tint-tone" style="background-color: #FFF9C4;"><div class="color-tag">沖淡</div></div>
@@ -1425,7 +1322,7 @@
         <div class="card-header"><span class="product-code">PY180</span><span class="ci-badge">Organic</span></div>
         <h2 class="product-name">顏料黃 180</h2>
         <div class="specs-container">
-          <div class="specs-row"><span class="spec-label">綜合性能</span><div class="visual-bar light v-7"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">7</span></div>
+          <div class="specs-row"><span class="spec-label">耐光性</span><div class="visual-bar light v-7"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">7</span></div>
           <div class="specs-row"><span class="spec-label">耐溫</span><div class="visual-bar heat v-4"><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">4</span></div>
           <div class="specs-row"><span class="spec-label">成本</span><div class="visual-bar cost v-3"><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">3</span></div>
         </div>
@@ -1433,7 +1330,7 @@
       </div>
     </a>
 
-    <a href="https://hwashine.tw/PY181" target="_blank" rel="noopener" class="product-card" data-type="organic" data-color="黃色" data-apps="無鹵素" data-search="py181 顏料黃 181">
+    <a href="/PY181" class="product-card" data-type="organic" data-color="黃色" data-apps="無鹵素" data-search="py181 顏料黃 181 pigment yellow 181 high-heat benzimidazolone 74441-05-7 11777 苯并咪唑酮 苯並咪唑酮">
       <div class="color-display">
         <div class="mass-tone" style="background-color: #FFA722;"><div class="color-tag">本色</div></div>
         <div class="tint-tone" style="background-color: #FFCC76;"><div class="color-tag">沖淡</div></div>
@@ -1442,7 +1339,7 @@
         <div class="card-header"><span class="product-code">PY181</span><span class="ci-badge">Organic</span></div>
         <h2 class="product-name">顏料黃 181</h2>
         <div class="specs-container">
-          <div class="specs-row"><span class="spec-label">綜合性能</span><div class="visual-bar light v-8"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">8</span></div>
+          <div class="specs-row"><span class="spec-label">耐光性</span><div class="visual-bar light v-8"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">8</span></div>
           <div class="specs-row"><span class="spec-label">耐溫</span><div class="visual-bar heat v-5"><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">5</span></div>
           <div class="specs-row"><span class="spec-label">成本</span><div class="visual-bar cost v-5"><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">5</span></div>
         </div>
@@ -1450,7 +1347,7 @@
       </div>
     </a>
 
-    <a href="https://hwashine.tw/PY191" target="_blank" rel="noopener" class="product-card" data-type="organic" data-color="黃色" data-apps="" data-search="py191 顏料黃 191">
+    <a href="/PY191" class="product-card" data-type="organic" data-color="黃色" data-apps="" data-search="py191 顏料黃 191 pigment yellow 191 pyrazolone calcium lake 129423-54-7 18795 單偶氮 鈣鹽">
       <div class="color-display">
         <div class="mass-tone" style="background-color: #FFB300;"><div class="color-tag">本色</div></div>
         <div class="tint-tone" style="background-color: #FFE082;"><div class="color-tag">沖淡</div></div>
@@ -1459,7 +1356,7 @@
         <div class="card-header"><span class="product-code">PY191</span><span class="ci-badge">Organic</span></div>
         <h2 class="product-name">顏料黃 191</h2>
         <div class="specs-container">
-          <div class="specs-row"><span class="spec-label">綜合性能</span><div class="visual-bar light v-6"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">6</span></div>
+          <div class="specs-row"><span class="spec-label">耐光性</span><div class="visual-bar light v-6"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">6</span></div>
           <div class="specs-row"><span class="spec-label">耐溫</span><div class="visual-bar heat v-5"><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">5</span></div>
           <div class="specs-row"><span class="spec-label">成本</span><div class="visual-bar cost v-2"><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">2</span></div>
         </div>
@@ -1467,7 +1364,7 @@
       </div>
     </a>
 
-    <a href="https://hwashine.tw/PY192" target="_blank" rel="noopener" class="product-card" data-type="organic" data-color="黃色" data-apps="尼龍,無鹵素" data-search="py192 顏料黃 192">
+    <a href="/PY192" class="product-card" data-type="organic" data-color="黃色" data-apps="尼龍,無鹵素" data-search="py192 顏料黃 192 pigment yellow 192 heterocyclic nylon yellow 56279-27-7 雜環">
       <div class="color-display">
         <div class="mass-tone" style="background-color: #FBC02D;"><div class="color-tag">本色</div></div>
         <div class="tint-tone" style="background-color: #FFF176;"><div class="color-tag">沖淡</div></div>
@@ -1476,7 +1373,7 @@
         <div class="card-header"><span class="product-code">PY192</span><span class="ci-badge">Organic</span></div>
         <h2 class="product-name">顏料黃 192</h2>
         <div class="specs-container">
-          <div class="specs-row"><span class="spec-label">綜合性能</span><div class="visual-bar light v-7"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">7</span></div>
+          <div class="specs-row"><span class="spec-label">耐光性</span><div class="visual-bar light v-7"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">7</span></div>
           <div class="specs-row"><span class="spec-label">耐溫</span><div class="visual-bar heat v-5"><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">5</span></div>
           <div class="specs-row"><span class="spec-label">成本</span><div class="visual-bar cost v-3"><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">3</span></div>
         </div>
@@ -1485,7 +1382,7 @@
     </a>
 
     <!-- ==================== 有機顏料：棕色系 ==================== -->
-    <a href="https://hwashine.tw/PBr25" target="_blank" rel="noopener" class="product-card" data-type="organic" data-color="棕色" data-apps="高耐候" data-search="pbr25 顏料棕 25 苯并咪唑酮 高透明 紅相深棕 6992-11-6 12510">
+    <a href="/PBr25" class="product-card" data-type="organic" data-color="棕色" data-apps="高耐候" data-search="pbr25 顏料棕 25 苯并咪唑酮 高透明 紅相深棕 6992-11-6 12510 pigment brown 25 benzimidazolone reddish brown 單偶氮 苯並咪唑酮">
       <div class="color-display">
         <div class="mass-tone" style="background-color: #5C2318;"><div class="color-tag">本色</div></div>
         <div class="tint-tone" style="background-color: #B87A6A;"><div class="color-tag">沖淡</div></div>
@@ -1494,7 +1391,7 @@
         <div class="card-header"><span class="product-code">PBr25</span><span class="ci-badge">Organic</span></div>
         <h2 class="product-name">顏料棕 25</h2>
         <div class="specs-container">
-          <div class="specs-row"><span class="spec-label">綜合性能</span><div class="visual-bar light v-8"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">8</span></div>
+          <div class="specs-row"><span class="spec-label">耐光性</span><div class="visual-bar light v-8"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">8</span></div>
           <div class="specs-row"><span class="spec-label">耐溫</span><div class="visual-bar heat v-4"><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">4</span></div>
           <div class="specs-row"><span class="spec-label">成本</span><div class="visual-bar cost v-4"><i></i><i></i><i></i><i></i><i></i></div><span class="spec-value">4</span></div>
         </div>
@@ -1517,7 +1414,7 @@
     </a>
 
     <!-- 特殊尼龍 MXD6 -->
-    <a href="https://hwashine.tw/PA-MXD6/indexMXD6" target="_blank" rel="noopener" class="product-card" data-type="other" data-color="其他" data-apps="尼龍,無鹵素" data-search="mxd6 特殊尼龍 mxd6 高氣體阻隔性、高強度與耐熱性。">
+    <a href="/PA-MXD6/indexMXD6" class="product-card" data-type="other" data-color="其他" data-apps="尼龍,無鹵素" data-search="mxd6 特殊尼龍 mxd6 高氣體阻隔性、高強度與耐熱性。">
       <div class="color-display">
         <img src="/images/mxd6-card.jpg" alt="特殊尼龍 MXD6 高阻隔工程塑膠膠粒" loading="lazy">
       </div>
@@ -1530,7 +1427,7 @@
     </a>
 
     <!-- 溶劑染料系列 -->
-    <a href="/solvent-dyes-showcase" target="_blank" rel="noopener" class="product-card" data-type="solvent" data-color="溶劑染料" data-apps="尼龍" data-search="solvent 溶劑染料系列 pc pmma ps abs pet 尼龍 高透明度、高色彩強度。">
+    <a href="/solvent-dyes-showcase" class="product-card" data-type="solvent" data-color="溶劑染料" data-apps="尼龍" data-search="solvent 溶劑染料系列 pc pmma ps abs pet 尼龍 高透明度、高色彩強度。">
       <div class="color-display">
         <div class="color-full" style="background: linear-gradient(135deg, #ef4444, #eab308, #3b82f6);"></div>
       </div>
@@ -1543,7 +1440,7 @@
     </a>
 
     <!-- 螢光增白劑系列產品 -->
-    <a href="https://hwashine.tw/fluorescent/" target="_blank" rel="noopener" class="product-card" data-type="fluorescent" data-color="螢光增白劑" data-apps="OB,OB-1,KCB,KSN" data-search="series 螢光增白劑系列產品 包含 ob, ob-1, kcb, ksn, fp-127 等多種規格。適用於塑膠、化纖、油墨等領域，增白效果顯著。">
+    <a href="/fluorescent/" class="product-card" data-type="fluorescent" data-color="螢光增白劑" data-apps="OB,OB-1,KCB,KSN" data-search="series 螢光增白劑系列產品 包含 ob, ob-1, kcb, ksn, fp-127 等多種規格。適用於塑膠、化纖、油墨等領域，增白效果顯著。">
       <div class="color-display">
         <div class="color-full" style="background: linear-gradient(135deg, #e0f2f1, #80deea);"></div>
       </div>
@@ -1675,10 +1572,6 @@ document.addEventListener('DOMContentLoaded', () => {
     searchInput.value = '';
     syncActiveButtons();
     filterProducts();
-  });
-
-  document.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape') closeModal();
   });
 
   syncActiveButtons();

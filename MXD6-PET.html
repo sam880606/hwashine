@@ -255,11 +255,11 @@
                                     <!-- PET 26.5g -->
                                     <div class="flex flex-col items-center w-16 relative h-full justify-end">
                                         <div class="w-full bg-[#a6b6c1] h-[75%] rounded-t-sm flex justify-center pt-4 opacity-90 transition hover:opacity-100">
-                                            <span class="vertical-text text-white font-medium text-sm">PET monolayer</span>
+                                            <span class="vertical-text text-slate-900 font-bold text-sm">PET monolayer</span>
                                         </div>
                                         <div class="absolute -bottom-12 text-center w-full">
-                                            <p class="text-[10px] text-gray-400 mb-0">weight</p>
-                                            <p class="text-base font-bold text-gray-400">26.5g</p>
+                                            <p class="text-[10px] text-slate-600 mb-0">weight</p>
+                                            <p class="text-base font-bold text-slate-600">26.5g</p>
                                         </div>
                                     </div>
 
@@ -292,11 +292,11 @@
                                     <!-- PET 26.5g -->
                                     <div class="flex flex-col items-center w-16 relative h-full justify-end">
                                         <div class="w-full bg-[#a6b6c1] h-[75%] rounded-t-sm flex justify-center pt-4 opacity-90 transition hover:opacity-100">
-                                            <span class="vertical-text text-white font-medium text-sm">PET monolayer</span>
+                                            <span class="vertical-text text-slate-900 font-bold text-sm">PET monolayer</span>
                                         </div>
                                         <div class="absolute -bottom-12 text-center w-full">
-                                            <p class="text-[10px] text-gray-400 mb-0">weight</p>
-                                            <p class="text-base font-bold text-gray-400">26.5g</p>
+                                            <p class="text-[10px] text-slate-600 mb-0">weight</p>
+                                            <p class="text-base font-bold text-slate-600">26.5g</p>
                                         </div>
                                     </div>
 
@@ -312,7 +312,7 @@
                                             <span>KEEP</span>
                                         </div>
                                         <div class="w-full bg-[#6eb2a8] h-[75%] rounded-t-sm flex justify-center pt-4 transition hover:brightness-110">
-                                            <span class="vertical-text text-white font-medium text-xs leading-tight text-center">
+                                            <span class="vertical-text text-slate-900 font-bold text-xs leading-tight text-center">
                                                 + 5% PA-MXD6<br>blend monolayer
                                             </span>
                                         </div>
@@ -328,7 +328,7 @@
                                             <span>Shelf Life</span>
                                             <span>LONGER</span>
                                         </div>
-                                        <div class="w-full bg-[#0e807e] h-[100%] rounded-t-sm flex justify-center pt-4 transition hover:brightness-110">
+                                        <div class="w-full bg-[#0f6664] h-[100%] rounded-t-sm flex justify-center pt-4 transition hover:brightness-110">
                                             <span class="vertical-text text-white font-medium text-xs leading-tight text-center">
                                                 + 5% PA-MXD6<br>multilayer
                                             </span>
@@ -756,25 +756,6 @@
 
             // Initial calculation run
             calculateSavings();
-
-            // Mobile Menu Logic
-            const mobileMenuBtn = document.getElementById('mobile-menu-btn');
-            const mobileMenu = document.getElementById('mobile-menu');
-            const mobileLinks = document.querySelectorAll('.mobile-link');
-
-            if(mobileMenuBtn && mobileMenu) {
-                // Toggle menu on button click
-                mobileMenuBtn.addEventListener('click', () => {
-                    mobileMenu.classList.toggle('hidden');
-                });
-
-                // Close menu when a link is clicked
-                mobileLinks.forEach(link => {
-                    link.addEventListener('click', () => {
-                        mobileMenu.classList.add('hidden');
-                    });
-                });
-            }
         });
 
         // --- 2. Calculator Logic ---

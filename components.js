@@ -4,7 +4,7 @@
 // ==========================================================================
 
 (function () {
-  // 全站載入 Google Analytics 4 (GA4) 與 Google Consent Mode v2，排除內部儀表板 /TT，並避免與已嵌入頁面重複初始化
+  // 全站載入 Google Analytics 4 (GA4) 與 Google Consent Mode v2，並避免與已嵌入頁面重複初始化
   const CONSENT_KEY = 'hs_cookie_consent';
 
   function getSavedConsent() {
@@ -33,8 +33,6 @@
   }
 
   (function initGA4() {
-    const p = window.location.pathname.toLowerCase();
-    if (p === '/tt' || p === '/tt.html') return;
     if (document.querySelector('script[src*="googletagmanager.com/gtag/js"]')) return;
     ensureGtagFn();
     applyConsentState(getSavedConsent() || 'denied', false);
@@ -166,6 +164,7 @@
     'solvent-violet-13',
     'solvent-blue-35','solvent-blue-67','solvent-blue-78','solvent-blue-97','solvent-blue-104',
     'sg5','solvent-green-3','solvent-green-28','solvent-black-27',
+    'titanium-dioxide-showcase',
     'test-standards-guide',
     'privacy'
   ]);
@@ -178,6 +177,7 @@
       if (path === '/en' || path === '/en/' || path === '/en/index' || path === '/en/index.html') return '/';
       if (path === '/en/fluorescent' || path === '/en/fluorescent.html') return '/fluorescent/';
       if (path.startsWith('/en/fluorescent/')) return rawPath.replace(/^\/en/i, '');
+      if (path === '/en/pa-mxd6/indexmxd6' || path === '/en/pa-mxd6/indexmxd6.html') return '/PA-MXD6/indexMXD6';
       const stripped = rawPath.replace(/^\/en/i, '');
       return (stripped || '/') + search;
     } else {
@@ -187,6 +187,7 @@
       if (path === '/contact' || path === '/contact.html') return '/en/contact' + search;
       if (path === '/fluorescent/' || path.startsWith('/fluorescent/')) return '/en' + rawPath;
       if (path === '/fluorescent' || path === '/fluorescent.html') return '/en/fluorescent/';
+      if (path === '/pa-mxd6/indexmxd6' || path === '/pa-mxd6/indexmxd6.html') return '/en/PA-MXD6/indexMXD6';
       const slug = path.replace(/^\//, '').replace(/\.html$/, '');
       if (BILINGUAL_SLUGS.has(slug)) return '/en' + rawPath;
       return '/en/';
@@ -412,9 +413,10 @@
                 <h4>Product Lines</h4>
                 <ul>
                   <li><a href="/en/products?category=organic">Organic Pigments (44 Grades)</a></li>
+                  <li><a href="/en/titanium-dioxide-showcase">Titanium Dioxide TiO₂ (14 Grades)</a></li>
                   <li><a href="/en/solvent-dyes-showcase">Solvent Dyes (36 Grades)</a></li>
                   <li><a href="/en/fluorescent/">Optical Brighteners (5 Grades)</a></li>
-                  <li><a href="/en/products?category=other">MXD6 High-Barrier Nylon</a></li>
+                  <li><a href="/en/PA-MXD6/indexMXD6">MXD6 High-Barrier Nylon</a></li>
                 </ul>
               </div>
 
@@ -484,7 +486,7 @@
                 <li><a href="/products">產品中心</a></li>
                 <li><a href="/test-standards-guide">塑膠與塗料測試標準</a></li>
                 <li><a href="/masterbatch-guide">色母載體與配方指南</a></li>
-                <li><a href="/tool.html">顏料資料分析工具</a></li>
+                <li><a href="/tool">顏料資料分析工具</a></li>
                 <li><a href="/en/">English Version</a></li>
                 <li><a href="/contact">聯絡我們</a></li>
               </ul>
@@ -514,10 +516,8 @@
     customElements.define('custom-footer', CustomFooter);
   }
 
-  // Google Consent Mode v2 輕量雙語 Cookie 橫幅（排除 /TT）
+  // Google Consent Mode v2 輕量雙語 Cookie 橫幅
   function renderCookieBanner(forceOpen) {
-    const p = window.location.pathname.toLowerCase();
-    if (p === '/tt' || p === '/tt.html') return;
     if (!forceOpen && getSavedConsent()) return;
     const existing = document.getElementById('hs-cookie-banner');
     if (existing) existing.remove();
