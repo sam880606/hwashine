@@ -118,14 +118,16 @@
       }
 
       var match = SLUG_MAP[normalized];
-      if (match && match !== rawPath) {
+      var decodedClean = decoded.replace(/\/+$/, '');
+      var matchClean = match ? match.replace(/\/+$/, '') : '';
+      if (match && match !== decoded) {
         var hint = document.getElementById('redirect-hint');
-        var target = match + (window.location.search || '') + (window.location.hash || '');
+        var target = encodeURI(match) + (window.location.search || '') + (window.location.hash || '');
         document.getElementById('redirect-hint-text').textContent = match;
         document.getElementById('redirect-hint-link').href = target;
         hint.classList.remove('hidden');
-        // Auto-redirect only on pure case/extension mismatch
-        if (decoded.toLowerCase().replace(/\.html$/i, '').replace(/\/+$/, '') === match.toLowerCase().replace(/\/+$/, '')) {
+        // Auto-redirect only on pure case/extension/trailing-slash mismatch
+        if (decodedClean.replace(/\.html$/i, '').toLowerCase() === matchClean.toLowerCase() && target !== rawPath + (window.location.search || '') + (window.location.hash || '')) {
           window.location.replace(target);
         }
       }

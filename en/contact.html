@@ -248,7 +248,7 @@
             let errMsg = 'Submission failed. Please try again or email <a href="mailto:info@hwashine.tw" class="underline font-bold">info@hwashine.tw</a> directly.';
             try {
               const data = await response.json();
-              if (Object.hasOwn(data, 'errors') && Array.isArray(data.errors)) {
+              if (Object.prototype.hasOwnProperty.call(data, 'errors') && Array.isArray(data.errors)) {
                 errMsg = `${data.errors.map(err => escapeHtml(err.message || '')).join(', ')} — or email <a href="mailto:info@hwashine.tw" class="underline font-bold">info@hwashine.tw</a> directly.`;
               }
             } catch (_) { /* ignore JSON parse error */ }

@@ -262,7 +262,7 @@
             let errMsg = '發送失敗，請稍後再試，或直接來信 <a href="mailto:info@hwashine.tw" class="underline font-bold">info@hwashine.tw</a>。';
             try {
               const data = await response.json();
-              if (Object.hasOwn(data, 'errors') && Array.isArray(data.errors)) {
+              if (Object.prototype.hasOwnProperty.call(data, 'errors') && Array.isArray(data.errors)) {
                 errMsg = `${data.errors.map(err => escapeHtml(err.message || '')).join('、')} — 或直接來信 <a href="mailto:info@hwashine.tw" class="underline font-bold">info@hwashine.tw</a>。`;
               }
             } catch (_) {}
